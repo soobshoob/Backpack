@@ -896,6 +896,29 @@
   <data name="Mouse.HighlightHint" xml:space="preserve"><value>М’яке світіння, що завжди йде за вказівником, щоб глядачі його не губили.</value></data>
   <data name="Mouse.HighlightColor" xml:space="preserve"><value>Колір підсвічування</value></data>
   <data name="Mouse.HighlightSize" xml:space="preserve"><value>Розмір підсвічування</value></data>
+  <data name="Touch.Title" xml:space="preserve"><value>Дотики</value></data>
+  <data name="Touch.Hint" xml:space="preserve"><value>Коло під кожним пальцем на сенсорному екрані — кілька пальців одночасно.</value></data>
+  <data name="Touch.Enable" xml:space="preserve"><value>Показувати дотики</value></data>
+  <data name="Touch.EnableHint" xml:space="preserve"><value>Кола стежать за пальцями; дотики, як і раніше, надходять до програми.</value></data>
+  <data name="Touch.Size" xml:space="preserve"><value>Діаметр кола</value></data>
+  <data name="Touch.Fill" xml:space="preserve"><value>Колір заливки</value></data>
+  <data name="Touch.Outline" xml:space="preserve"><value>Колір контуру</value></data>
+  <data name="Touch.Fade" xml:space="preserve"><value>Згасання після відпускання</value></data>
+  <data name="Touch.FadeHint" xml:space="preserve"><value>Скільки коло згасає після того, як палець піднято (0 — одразу).</value></data>
+  <data name="Touch.Note" xml:space="preserve"><value>Підтримуються сенсорні екрани, які Windows визначає як сенсорні дигітайзери. Дотики читаються без змін і ніколи не зберігаються; у захищених полях вони приховуються, як і решта введення. Команда приховування відображення ховає їх разом із мишею.</value></data>
+  <data name="Touch.OutlineWidth" xml:space="preserve"><value>Товщина контуру</value></data>
+  <data name="Touch.Zoom" xml:space="preserve"><value>Масштаб натискання</value></data>
+  <data name="Touch.ZoomHint" xml:space="preserve"><value>Розмір на початку натискання; 1× — без масштабування.</value></data>
+  <data name="Touch.ReleaseZoom" xml:space="preserve"><value>Масштаб відпускання</value></data>
+  <data name="Touch.ReleaseZoomHint" xml:space="preserve"><value>Розмір наприкінці відпускання, якщо воно масштабує; 1× — без масштабування.</value></data>
+  <data name="Touch.ZoomMs" xml:space="preserve"><value>Тривалість масштабу натискання</value></data>
+  <data name="Touch.ZoomMsHint" xml:space="preserve"><value>Скільки коло доходить до звичайного розміру після натискання.</value></data>
+  <data name="Touch.ReleaseZoomMs" xml:space="preserve"><value>Тривалість масштабу відпускання</value></data>
+  <data name="Touch.Release" xml:space="preserve"><value>Після відпускання</value></data>
+  <data name="Touch.ReleaseHint" xml:space="preserve"><value>Як зникає коло, коли палець піднято.</value></data>
+  <data name="Touch.Release.Fade" xml:space="preserve"><value>Згасання</value></data>
+  <data name="Touch.Release.Zoom" xml:space="preserve"><value>Масштаб</value></data>
+  <data name="Touch.Release.Both" xml:space="preserve"><value>Згасання й масштаб</value></data>
   <data name="Fonts.Standard" xml:space="preserve"><value>Стандартний</value></data>
   <data name="Settings.Menu" xml:space="preserve"><value>Меню</value></data>
   <data name="Settings.HelpButtonHint" xml:space="preserve"><value>Довідка про цю сторінку (F1); пошук і всі розділи всередині</value></data>

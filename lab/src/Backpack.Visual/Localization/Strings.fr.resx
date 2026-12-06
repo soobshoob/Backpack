@@ -896,6 +896,29 @@ Vous pouvez faire en sorte que × quitte l’application dans Paramètres → Ap
   <data name="Mouse.HighlightHint" xml:space="preserve"><value>Une lueur douce qui suit toujours le pointeur, pour que le public ne le perde pas.</value></data>
   <data name="Mouse.HighlightColor" xml:space="preserve"><value>Couleur de la mise en évidence</value></data>
   <data name="Mouse.HighlightSize" xml:space="preserve"><value>Taille de la mise en évidence</value></data>
+  <data name="Touch.Title" xml:space="preserve"><value>Toucher</value></data>
+  <data name="Touch.Hint" xml:space="preserve"><value>Un cercle sous chaque doigt sur un écran tactile — plusieurs doigts à la fois.</value></data>
+  <data name="Touch.Enable" xml:space="preserve"><value>Afficher les touchers</value></data>
+  <data name="Touch.EnableHint" xml:space="preserve"><value>Les cercles suivent vos doigts ; les touchers parviennent à l’application comme d’habitude.</value></data>
+  <data name="Touch.Size" xml:space="preserve"><value>Diamètre du cercle</value></data>
+  <data name="Touch.Fill" xml:space="preserve"><value>Couleur de remplissage</value></data>
+  <data name="Touch.Outline" xml:space="preserve"><value>Couleur du contour</value></data>
+  <data name="Touch.Fade" xml:space="preserve"><value>Disparition après relâchement</value></data>
+  <data name="Touch.FadeHint" xml:space="preserve"><value>Durée de disparition du cercle après le lever du doigt (0 — immédiatement).</value></data>
+  <data name="Touch.Note" xml:space="preserve"><value>Les écrans tactiles que Windows signale comme numériseurs tactiles sont pris en charge. Les touchers sont lus sans être modifiés et ne sont jamais enregistrés ; ils sont masqués dans les champs protégés comme les autres saisies. La commande de masquage de l’affichage les masque avec la souris.</value></data>
+  <data name="Touch.OutlineWidth" xml:space="preserve"><value>Épaisseur du contour</value></data>
+  <data name="Touch.Zoom" xml:space="preserve"><value>Zoom à l’appui</value></data>
+  <data name="Touch.ZoomHint" xml:space="preserve"><value>Taille au début d’un appui ; 1× — pas de zoom.</value></data>
+  <data name="Touch.ReleaseZoom" xml:space="preserve"><value>Zoom au relâchement</value></data>
+  <data name="Touch.ReleaseZoomHint" xml:space="preserve"><value>Taille à la fin du relâchement, s’il utilise le zoom ; 1× — pas de zoom.</value></data>
+  <data name="Touch.ZoomMs" xml:space="preserve"><value>Durée du zoom à l’appui</value></data>
+  <data name="Touch.ZoomMsHint" xml:space="preserve"><value>Temps pour que le cercle atteigne sa taille normale après un appui.</value></data>
+  <data name="Touch.ReleaseZoomMs" xml:space="preserve"><value>Durée du zoom au relâchement</value></data>
+  <data name="Touch.Release" xml:space="preserve"><value>Après relâchement</value></data>
+  <data name="Touch.ReleaseHint" xml:space="preserve"><value>Comment le cercle disparaît quand le doigt se lève.</value></data>
+  <data name="Touch.Release.Fade" xml:space="preserve"><value>Fondu</value></data>
+  <data name="Touch.Release.Zoom" xml:space="preserve"><value>Zoom</value></data>
+  <data name="Touch.Release.Both" xml:space="preserve"><value>Fondu et zoom</value></data>
   <data name="Fonts.Standard" xml:space="preserve"><value>Standard</value></data>
   <data name="Settings.Menu" xml:space="preserve"><value>Menu</value></data>
   <data name="Settings.HelpButtonHint" xml:space="preserve"><value>Aide sur cette page (F1) ; recherche et tous les sujets à l’intérieur</value></data>

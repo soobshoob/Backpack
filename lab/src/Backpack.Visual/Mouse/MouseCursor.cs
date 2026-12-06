@@ -124,6 +124,51 @@ public sealed class MouseCursorVisual : Canvas
     }
 }
 
+/// <summary>
+/// Правило «касание скрывает значок мыши»: пока идёт касание — скрыт; после отпуска указатель ещё
+/// <see cref="SettleMs"/> мс может дойти до последней точки касания, затем значок возвращается при первом движении указателя
+/// (это уже мышь).
+/// </summary>
+internal sealed class TouchCursorGate
+{
+    public const int SettleMs = 250;
+
+    private (int X, int Y) _at;
+    private long _releasedAt;
+    private bool _touching;
+
+    public bool Hidden { get; private set; }
+
+    /// <returns>true — значок скрыт.</returns>
+    public bool Update(bool touching, (int X, int Y) cursor, long nowMs)
+    {
+        if (touching)
+        {
+            Hidden = true;
+            _touching = true;
+            _at = cursor;
+            return true;
+        }
+
+        if (_touching)
+        {
+            _touching = false;
+            _releasedAt = nowMs;
+        }
+
+        if (Hidden && nowMs - _releasedAt < SettleMs)
+        {
+            _at = cursor; // указатель ещё доходит до точки отпуска
+        }
+        else if (Hidden && cursor != _at)
+        {
+            Hidden = false;
+        }
+
+        return Hidden;
+    }
+}
+
 /// <summary>Окно у курсора: no-activate, click-through, без панели задач; не мешает кликам и перетаскиванию.</summary>
 public sealed class MouseCursorWindow : NoActivateWindow
 {
@@ -221,6 +266,17 @@ public sealed partial class MouseCursorController : IDisposable
     }
 
     public bool ZoomHidden => _zoomHidden;
+
+    /// <summary>
+    /// Идёт ли сейчас касание сенсорного экрана. Windows ставит указатель под первый палец; пока касание идёт — и после него,
+    /// пока указатель не сдвинет мышь, — значок у курсора скрыт: он относится только к мыши.
+    /// </summary>
+    public Func<bool>? TouchActive { get; set; }
+
+    /// <summary>Значок скрыт из-за касания (до движения мыши).</summary>
+    public bool TouchHidden => _touchGate.Hidden;
+
+    private readonly TouchCursorGate _touchGate = new();
 
     public int AvoidPixels => _avoidPx;
 
@@ -320,6 +376,13 @@ public sealed partial class MouseCursorController : IDisposable
             return;
         }
 
+        if (_touchGate.Update(TouchActive?.Invoke() == true, (p.X, p.Y), Environment.TickCount64))
+        {
+            _window.Opacity = 0; // окно остаётся (без мигания при каждом касании), но не видно
+            _last = null;
+            return;
+        }
+
         _window.Visual.Apply(_settings, _look, Current());
         double scale = DpiScaleAt(p.X, p.Y);
         var o = _window.Visual.Origin;
@@ -333,6 +396,7 @@ public sealed partial class MouseCursorController : IDisposable
         _last = (x, y, scale);
         Moves++;
         SetWindowPos(_window.Hwnd, -1 /* HWND_TOPMOST */, x, y, 0, 0, SwpNoSize | SwpNoActivate | SwpNoOwnerZOrder);
+        _window.Opacity = 1; // после скрытия касанием — уже на новом месте
     }
 
     /// <summary>Масштаб монитора под точкой (1.0 = 96 DPI). При ошибке — 1.0.</summary>

@@ -1228,6 +1228,33 @@ public sealed partial class SettingsWindow : Window
         }
 
         _cards.Children.Add(_ui.Card(Loc.T("Mouse.Highlight.Title"), null, highlightRows));
+        // Касания сенсорного экрана (мультитач): круг под каждым пальцем, независимо от мыши у курсора.
+        var t = s.TouchOrDefault;
+        var touchRows = new UIElement[]
+        {
+            _ui.Row(Loc.T("Touch.Enable"), Loc.T("Touch.EnableHint"), _ui.Toggle(t.Enabled, v => Tc(x => x with { Enabled = v }))),
+            _ui.Row(Loc.T("Touch.Size"), null, _ui.Number(t.Size, Limits.TouchSize, 2, "DIP", v => Tc(x => x with { Size = v }))),
+            _ui.Row(Loc.T("Touch.Fill"), Loc.T("Appearance.Colors.AlphaHint"), _ui.Color(t.Fill, true, col => Tc(x => x with { FillColor = col }))),
+            _ui.Row(Loc.T("Touch.Outline"), Loc.T("Appearance.Colors.AlphaHint"), _ui.Color(t.Outline, true, col => Tc(x => x with { OutlineColor = col }))),
+            _ui.Row(Loc.T("Touch.OutlineWidth"), null, _ui.Number(t.OutlineWidth, Limits.TouchOutline, 0.5, "DIP", v => Tc(x => x with { OutlineWidth = Math.Round(v, 1) }))),
+            _ui.Row(Loc.T("Touch.Zoom"), Loc.T("Touch.ZoomHint"), _ui.Number(t.ZoomFactor, Limits.TouchZoom, 0.1, "×", v => Tc(x => x with { ZoomFactor = Math.Round(v, 2) }))),
+            _ui.Row(Loc.T("Touch.ZoomMs"), Loc.T("Touch.ZoomMsHint"), _ui.Number(t.ZoomMs, (Limits.TouchZoomMs.Min, Limits.TouchZoomMs.Max), 50, Loc.T("Unit.Ms"), v => Tc(x => x with { ZoomMs = (int)v }))),
+            _ui.Row(Loc.T("Touch.ReleaseZoom"), Loc.T("Touch.ReleaseZoomHint"), _ui.Number(t.ReleaseZoom, Limits.TouchZoom, 0.1, "×", v => Tc(x => x with { ReleaseZoom = Math.Round(v, 2) }))),
+            _ui.Row(Loc.T("Touch.ReleaseZoomMs"), null, _ui.Number(t.ReleaseZoomMs, (Limits.TouchZoomMs.Min, Limits.TouchZoomMs.Max), 50, Loc.T("Unit.Ms"), v => Tc(x => x with { ReleaseZoomMs = (int)v }))),
+            _ui.Row(Loc.T("Touch.Release"), Loc.T("Touch.ReleaseHint"),
+                _ui.Segmented((int)t.Release, [Loc.T("Touch.Release.Fade"), Loc.T("Touch.Release.Zoom"), Loc.T("Touch.Release.Both")], i => Tc(x => x with { Release = (TouchRelease)i }))),
+            _ui.Row(Loc.T("Touch.Fade"), Loc.T("Touch.FadeHint"), _ui.Number(t.FadeMs, (Limits.TouchFadeMs.Min, Limits.TouchFadeMs.Max), 50, Loc.T("Unit.Ms"), v => Tc(x => x with { FadeMs = (int)v }))),
+            _ui.Note(Loc.T("Touch.Note")),
+        };
+        foreach (var r in touchRows.Skip(1).Take(6).Append(touchRows[9]))
+        {
+            _enablers.Add((r, x => x.TouchOrDefault.Enabled));
+        }
+
+        _enablers.Add((touchRows[7], x => x.TouchOrDefault.Enabled && x.TouchOrDefault.ReleaseZooms));
+        _enablers.Add((touchRows[8], x => x.TouchOrDefault.Enabled && x.TouchOrDefault.ReleaseZooms));
+        _enablers.Add((touchRows[10], x => x.TouchOrDefault.Enabled && x.TouchOrDefault.ReleaseFades));
+        _cards.Children.Add(_ui.Card(Loc.T("Touch.Title"), Loc.T("Touch.Hint"), touchRows));
         _cards.Children.Add(_ui.Card(Loc.T("Mouse.InRow.Title"), null, _ui.Note(Loc.T("Mouse.InRow.Note"))));
     }
 
@@ -1960,7 +1987,7 @@ public sealed partial class SettingsWindow : Window
                 Fonts = x.FontsOrDefault with { Keycap = d.FontsOrDefault.Keycap },
                 Labels = SecondaryLabelSettings.Default,
             },
-            SettingsSection.Mouse => x with { MouseCursor = d.MouseCursor, Appearance = x.Appearance with { Mouse = d.Appearance.MouseLook } },
+            SettingsSection.Mouse => x with { MouseCursor = d.MouseCursor, Touch = d.TouchOrDefault, Appearance = x.Appearance with { Mouse = d.Appearance.MouseLook } },
             SettingsSection.Keys => x with { Keys = d.Keys },
             SettingsSection.Layout => x with { Appearance = x.Appearance with { Indicator = IndicatorVisual.Default } },
             SettingsSection.Position => x with { Placement = d.Placement },
@@ -2041,6 +2068,8 @@ public sealed partial class SettingsWindow : Window
     private void Li(Func<LayoutIndicatorSettings, LayoutIndicatorSettings> f) => U(x => x with { LayoutIndicator = f(x.LayoutIndicator) });
 
     private void Mc(Func<MouseCursorSettings, MouseCursorSettings> f) => U(x => x with { MouseCursor = f(x.MouseCursor) });
+
+    private void Tc(Func<TouchSettings, TouchSettings> f) => U(x => x with { Touch = f(x.TouchOrDefault).Sanitized() });
 
     private void Mv(Func<MouseVisual, MouseVisual> f) => U(x => x with { Appearance = x.Appearance with { Mouse = f(x.Appearance.MouseLook) } });
 

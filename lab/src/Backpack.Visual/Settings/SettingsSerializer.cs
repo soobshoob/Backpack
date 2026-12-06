@@ -87,6 +87,20 @@ public static class SettingsSerializer
             ["sideButtons"] = s.Appearance.MouseLook.SideButtons switch { SideButtonsMode.Hidden => "hidden", SideButtonsMode.One => "one", _ => "two" },
             ["sideButtonsSide"] = s.Appearance.MouseLook.SideButtonsSide == SideButtonsSide.Left ? "left" : "right",
         },
+        ["touch"] = new JsonObject
+        {
+            ["enabled"] = s.TouchOrDefault.Enabled,
+            ["size"] = s.TouchOrDefault.Size,
+            ["fillColor"] = s.TouchOrDefault.Fill.ToString(),
+            ["outlineColor"] = s.TouchOrDefault.Outline.ToString(),
+            ["fadeMs"] = s.TouchOrDefault.FadeMs,
+            ["outlineWidth"] = s.TouchOrDefault.OutlineWidth,
+            ["zoomFactor"] = s.TouchOrDefault.ZoomFactor,
+            ["releaseZoomFactor"] = s.TouchOrDefault.ReleaseZoom,
+            ["zoomMs"] = s.TouchOrDefault.ZoomMs,
+            ["releaseZoomMs"] = s.TouchOrDefault.ReleaseZoomMs,
+            ["release"] = TouchReleases.First(x => x.Item2 == s.TouchOrDefault.Release).Item1,
+        },
         ["drawing"] = DrawingToJson(s.DrawingOrDefault),
         ["displays"] = DisplaysToJson(s.DisplaysOrDefault),
         ["fonts"] = WithoutNulls(new JsonObject { ["ui"] = s.FontsOrDefault.Ui, ["keycap"] = s.FontsOrDefault.Keycap }),
@@ -110,6 +124,7 @@ public static class SettingsSerializer
         },
     };
 
+    private static readonly (string, TouchRelease)[] TouchReleases = [("fade", TouchRelease.Fade), ("zoom", TouchRelease.Zoom), ("fade-zoom", TouchRelease.FadeAndZoom)];
     private static readonly (string, DrawToolbarMode)[] ToolbarModes = [("docked", DrawToolbarMode.Docked), ("auto-hide", DrawToolbarMode.AutoHide), ("radial-only", DrawToolbarMode.RadialOnly)];
     private static readonly (string, ScreenEdge)[] Edges = [("top", ScreenEdge.Top), ("bottom", ScreenEdge.Bottom), ("left", ScreenEdge.Left), ("right", ScreenEdge.Right)];
     private static readonly (string, ScreenshotAction)[] ShotActions = [("save", ScreenshotAction.Save), ("copy", ScreenshotAction.Copy), ("save-and-copy", ScreenshotAction.SaveAndCopy)];
@@ -356,7 +371,7 @@ public static class SettingsSerializer
         }
         else
         {
-            Unknown(obj, problems, "", "format", "formatVersion", "appearance", "keys", "placement", "mouseCursor", "layoutIndicator", "drawing", "displays", "fonts", "labels", "plugins");
+            Unknown(obj, problems, "", "format", "formatVersion", "appearance", "keys", "placement", "mouseCursor", "layoutIndicator", "drawing", "displays", "fonts", "labels", "plugins", "touch");
         }
 
         var appearance = ReadAppearance(r, problems, r.Obj(obj, "appearance"), version);
@@ -509,6 +524,28 @@ public static class SettingsSerializer
             }
         }
 
+        // Раздел touch появился без смены версии формата: читается, если есть; прежние версии без него — значения по умолчанию.
+        var touch = TouchSettings.Default;
+        if (version >= 2 && r.Obj(obj, "touch") is { } to)
+        {
+            Unknown(to, problems, "touch.", "enabled", "size", "fillColor", "outlineColor", "fadeMs", "outlineWidth", "zoomFactor", "releaseZoomFactor", "zoomMs", "releaseZoomMs", "release");
+            var dt = TouchSettings.Default;
+            var fill = r.Color(to, "fillColor", "touch.fillColor", TouchSettings.DefaultFill);
+            var outline = r.Color(to, "outlineColor", "touch.outlineColor", TouchSettings.DefaultOutline);
+            touch = new TouchSettings(
+                r.Bool(to, "enabled", "touch.enabled", dt.Enabled),
+                r.Num(to, "size", "touch.size", dt.Size, Limits.TouchSize),
+                fill == TouchSettings.DefaultFill ? null : fill,
+                outline == TouchSettings.DefaultOutline ? null : outline,
+                r.Int(to, "fadeMs", "touch.fadeMs", dt.FadeMs, Limits.TouchFadeMs),
+                r.Num(to, "outlineWidth", "touch.outlineWidth", dt.OutlineWidth, Limits.TouchOutline),
+                r.Num(to, "zoomFactor", "touch.zoomFactor", dt.ZoomFactor, Limits.TouchZoom),
+                r.Int(to, "zoomMs", "touch.zoomMs", dt.ZoomMs, Limits.TouchZoomMs),
+                r.Enum(to, "release", "touch.release", dt.Release, TouchReleases),
+                r.Num(to, "releaseZoomFactor", "touch.releaseZoomFactor", dt.ReleaseZoom, Limits.TouchZoom),
+                r.Int(to, "releaseZoomMs", "touch.releaseZoomMs", dt.ReleaseZoomMs, Limits.TouchZoomMs));
+        }
+
         var plugins = PluginProfileValues.Empty;
         if (version >= 8 && r.Obj(obj, "plugins") is { } po)
         {
@@ -528,7 +565,7 @@ public static class SettingsSerializer
             plugins = new PluginProfileValues(list);
         }
 
-        return new SettingsReadResult(new LabSettings(appearance, placement, keys, indicator, cursor, drawing, displays, fonts, labels, plugins), problems, false, version < FormatVersion ? version : null);
+        return new SettingsReadResult(new LabSettings(appearance, placement, keys, indicator, cursor, drawing, displays, fonts, labels, plugins, touch), problems, false, version < FormatVersion ? version : null);
 
         static SettingsReadResult Unusable(LocText message) => new(Styles.BrandStyles.Starter, [message], true); // как чистая установка
     }

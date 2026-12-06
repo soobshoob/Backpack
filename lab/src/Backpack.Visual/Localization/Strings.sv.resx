@@ -896,6 +896,29 @@ Du kan låta × avsluta i stället under Inställningar → Program.</value></da
   <data name="Mouse.HighlightHint" xml:space="preserve"><value>Ett mjukt sken som alltid följer pekaren, så att tittarna inte tappar bort den.</value></data>
   <data name="Mouse.HighlightColor" xml:space="preserve"><value>Markeringsfärg</value></data>
   <data name="Mouse.HighlightSize" xml:space="preserve"><value>Markeringsstorlek</value></data>
+  <data name="Touch.Title" xml:space="preserve"><value>Pekskärm</value></data>
+  <data name="Touch.Hint" xml:space="preserve"><value>En cirkel under varje finger på en pekskärm – flera fingrar samtidigt.</value></data>
+  <data name="Touch.Enable" xml:space="preserve"><value>Visa beröringar</value></data>
+  <data name="Touch.EnableHint" xml:space="preserve"><value>Cirklarna följer fingrarna; beröringarna når appen som vanligt.</value></data>
+  <data name="Touch.Size" xml:space="preserve"><value>Cirkelns diameter</value></data>
+  <data name="Touch.Fill" xml:space="preserve"><value>Fyllnadsfärg</value></data>
+  <data name="Touch.Outline" xml:space="preserve"><value>Konturfärg</value></data>
+  <data name="Touch.Fade" xml:space="preserve"><value>Tona ut efter släpp</value></data>
+  <data name="Touch.FadeHint" xml:space="preserve"><value>Hur länge cirkeln tonar ut efter att fingret lyfts (0 – direkt).</value></data>
+  <data name="Touch.Note" xml:space="preserve"><value>Pekskärmar som Windows rapporterar som pekdigitaliserare stöds. Beröringar läses utan att ändras och sparas aldrig; i skyddade fält döljs de som annan inmatning. Kommandot för att dölja visningen döljer dem tillsammans med musen.</value></data>
+  <data name="Touch.OutlineWidth" xml:space="preserve"><value>Konturbredd</value></data>
+  <data name="Touch.Zoom" xml:space="preserve"><value>Zoom vid beröring</value></data>
+  <data name="Touch.ZoomHint" xml:space="preserve"><value>Storlek i början av en beröring; 1× – ingen zoom.</value></data>
+  <data name="Touch.ReleaseZoom" xml:space="preserve"><value>Zoom vid släpp</value></data>
+  <data name="Touch.ReleaseZoomHint" xml:space="preserve"><value>Storlek i slutet av ett släpp, om släppet zoomar; 1× – ingen zoom.</value></data>
+  <data name="Touch.ZoomMs" xml:space="preserve"><value>Längd för beröringszoom</value></data>
+  <data name="Touch.ZoomMsHint" xml:space="preserve"><value>Hur lång tid cirkeln tar att nå normal storlek efter en beröring.</value></data>
+  <data name="Touch.ReleaseZoomMs" xml:space="preserve"><value>Längd för släppzoom</value></data>
+  <data name="Touch.Release" xml:space="preserve"><value>Efter släpp</value></data>
+  <data name="Touch.ReleaseHint" xml:space="preserve"><value>Hur cirkeln försvinner när fingret lyfts.</value></data>
+  <data name="Touch.Release.Fade" xml:space="preserve"><value>Tona ut</value></data>
+  <data name="Touch.Release.Zoom" xml:space="preserve"><value>Zoom</value></data>
+  <data name="Touch.Release.Both" xml:space="preserve"><value>Tona ut och zoom</value></data>
   <data name="Fonts.Standard" xml:space="preserve"><value>Standard</value></data>
   <data name="Settings.Menu" xml:space="preserve"><value>Meny</value></data>
   <data name="Settings.HelpButtonHint" xml:space="preserve"><value>Hjälp om den här sidan (F1); sökning och alla ämnen finns inuti</value></data>

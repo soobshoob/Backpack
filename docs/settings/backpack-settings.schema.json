@@ -315,6 +315,74 @@
         }
       }
     },
+    "touch": {
+      "description": "Касания сенсорного экрана: круг под каждым пальцем (мультитач). Раздел необязателен; без него — значения по умолчанию.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "size": {
+          "description": "Диаметр круга, DIP.",
+          "type": "number",
+          "minimum": 16,
+          "maximum": 300
+        },
+        "fillColor": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}([0-9A-Fa-f]{2})?$"
+        },
+        "outlineColor": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}([0-9A-Fa-f]{2})?$"
+        },
+        "fadeMs": {
+          "description": "Сколько круг гаснет после отпуска, мс (0 — сразу).",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2000
+        },
+        "outlineWidth": {
+          "description": "Толщина контура круга, DIP (0 — без контура).",
+          "type": "number",
+          "minimum": 0,
+          "maximum": 20
+        },
+        "zoomFactor": {
+          "description": "Масштаб в начале нажатия (1 — без масштабирования).",
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "releaseZoomFactor": {
+          "description": "Масштаб в конце отпуска, если release включает масштаб (1 — без масштабирования).",
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "zoomMs": {
+          "description": "Длительность масштабирования при нажатии, мс.",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2000
+        },
+        "releaseZoomMs": {
+          "description": "Длительность масштабирования при отпуске, мс.",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2000
+        },
+        "release": {
+          "description": "Как исчезает круг после отпуска: гаснет, масштабируется или и то и другое.",
+          "enum": [
+            "fade",
+            "zoom",
+            "fade-zoom"
+          ]
+        }
+      }
+    },
     "plugins": {
       "description": "Настройки плагинов в профиле (settings v8): ID плагина → значения (проверяются по схеме манифеста плагина).",
       "type": "object",

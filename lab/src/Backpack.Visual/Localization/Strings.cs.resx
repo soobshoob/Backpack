@@ -896,6 +896,29 @@ V Nastavení → Aplikace můžete nastavit, aby × aplikaci ukončilo.</value><
   <data name="Mouse.HighlightHint" xml:space="preserve"><value>Jemná záře, která vždy sleduje ukazatel, aby ho diváci neztratili.</value></data>
   <data name="Mouse.HighlightColor" xml:space="preserve"><value>Barva zvýraznění</value></data>
   <data name="Mouse.HighlightSize" xml:space="preserve"><value>Velikost zvýraznění</value></data>
+  <data name="Touch.Title" xml:space="preserve"><value>Dotyky</value></data>
+  <data name="Touch.Hint" xml:space="preserve"><value>Kruh pod každým prstem na dotykové obrazovce — i více prstů najednou.</value></data>
+  <data name="Touch.Enable" xml:space="preserve"><value>Zobrazovat dotyky</value></data>
+  <data name="Touch.EnableHint" xml:space="preserve"><value>Kruhy sledují prsty; dotyky dál normálně dostává aplikace.</value></data>
+  <data name="Touch.Size" xml:space="preserve"><value>Průměr kruhu</value></data>
+  <data name="Touch.Fill" xml:space="preserve"><value>Barva výplně</value></data>
+  <data name="Touch.Outline" xml:space="preserve"><value>Barva obrysu</value></data>
+  <data name="Touch.Fade" xml:space="preserve"><value>Mizení po uvolnění</value></data>
+  <data name="Touch.FadeHint" xml:space="preserve"><value>Jak dlouho kruh mizí po zvednutí prstu (0 — hned).</value></data>
+  <data name="Touch.Note" xml:space="preserve"><value>Podporovány jsou dotykové obrazovky, které Windows hlásí jako dotykové digitizéry. Dotyky se čtou beze změn a nikdy se neukládají; v chráněných polích se skryjí jako ostatní vstup. Příkaz pro skrytí zobrazení je skryje spolu s myší.</value></data>
+  <data name="Touch.OutlineWidth" xml:space="preserve"><value>Tloušťka obrysu</value></data>
+  <data name="Touch.Zoom" xml:space="preserve"><value>Zvětšení při dotyku</value></data>
+  <data name="Touch.ZoomHint" xml:space="preserve"><value>Velikost na začátku dotyku; 1× — bez zvětšení.</value></data>
+  <data name="Touch.ReleaseZoom" xml:space="preserve"><value>Zvětšení při uvolnění</value></data>
+  <data name="Touch.ReleaseZoomHint" xml:space="preserve"><value>Velikost na konci uvolnění, pokud používá zvětšení; 1× — bez zvětšení.</value></data>
+  <data name="Touch.ZoomMs" xml:space="preserve"><value>Délka zvětšení při dotyku</value></data>
+  <data name="Touch.ZoomMsHint" xml:space="preserve"><value>Jak dlouho kruh po dotyku dosahuje běžné velikosti.</value></data>
+  <data name="Touch.ReleaseZoomMs" xml:space="preserve"><value>Délka zvětšení při uvolnění</value></data>
+  <data name="Touch.Release" xml:space="preserve"><value>Po uvolnění</value></data>
+  <data name="Touch.ReleaseHint" xml:space="preserve"><value>Jak kruh zmizí po zvednutí prstu.</value></data>
+  <data name="Touch.Release.Fade" xml:space="preserve"><value>Mizení</value></data>
+  <data name="Touch.Release.Zoom" xml:space="preserve"><value>Zvětšení</value></data>
+  <data name="Touch.Release.Both" xml:space="preserve"><value>Mizení a zvětšení</value></data>
   <data name="Fonts.Standard" xml:space="preserve"><value>Standardní</value></data>
   <data name="Settings.Menu" xml:space="preserve"><value>Nabídka</value></data>
   <data name="Settings.HelpButtonHint" xml:space="preserve"><value>Nápověda k této stránce (F1); uvnitř hledání a všechna témata</value></data>

@@ -896,6 +896,29 @@ U kunt × laten afsluiten via Instellingen → Toepassing.</value></data>
   <data name="Mouse.HighlightHint" xml:space="preserve"><value>Een zachte gloed die de aanwijzer altijd volgt, zodat kijkers hem niet kwijtraken.</value></data>
   <data name="Mouse.HighlightColor" xml:space="preserve"><value>Kleur van de markering</value></data>
   <data name="Mouse.HighlightSize" xml:space="preserve"><value>Grootte van de markering</value></data>
+  <data name="Touch.Title" xml:space="preserve"><value>Aanraking</value></data>
+  <data name="Touch.Hint" xml:space="preserve"><value>Een cirkel onder elke vinger op een aanraakscherm — meerdere vingers tegelijk.</value></data>
+  <data name="Touch.Enable" xml:space="preserve"><value>Aanrakingen tonen</value></data>
+  <data name="Touch.EnableHint" xml:space="preserve"><value>Cirkels volgen je vingers; aanrakingen bereiken de app zoals gewoonlijk.</value></data>
+  <data name="Touch.Size" xml:space="preserve"><value>Cirkeldiameter</value></data>
+  <data name="Touch.Fill" xml:space="preserve"><value>Vulkleur</value></data>
+  <data name="Touch.Outline" xml:space="preserve"><value>Contourkleur</value></data>
+  <data name="Touch.Fade" xml:space="preserve"><value>Vervagen na loslaten</value></data>
+  <data name="Touch.FadeHint" xml:space="preserve"><value>Hoe lang de cirkel vervaagt nadat de vinger is opgetild (0 — meteen).</value></data>
+  <data name="Touch.Note" xml:space="preserve"><value>Aanraakschermen die Windows als aanraakdigitizer meldt, worden ondersteund. Aanrakingen worden ongewijzigd gelezen en nooit opgeslagen; in beveiligde velden worden ze net als andere invoer verborgen. De opdracht om de weergave te verbergen verbergt ze samen met de muis.</value></data>
+  <data name="Touch.OutlineWidth" xml:space="preserve"><value>Contourdikte</value></data>
+  <data name="Touch.Zoom" xml:space="preserve"><value>Zoom bij aanraken</value></data>
+  <data name="Touch.ZoomHint" xml:space="preserve"><value>Grootte aan het begin van een aanraking; 1× — geen zoom.</value></data>
+  <data name="Touch.ReleaseZoom" xml:space="preserve"><value>Zoom bij loslaten</value></data>
+  <data name="Touch.ReleaseZoomHint" xml:space="preserve"><value>Grootte aan het eind van het loslaten, als daarbij wordt gezoomd; 1× — geen zoom.</value></data>
+  <data name="Touch.ZoomMs" xml:space="preserve"><value>Duur van de aanraakzoom</value></data>
+  <data name="Touch.ZoomMsHint" xml:space="preserve"><value>Hoe lang de cirkel na een aanraking nodig heeft om zijn normale grootte te bereiken.</value></data>
+  <data name="Touch.ReleaseZoomMs" xml:space="preserve"><value>Duur van de loslaatzoom</value></data>
+  <data name="Touch.Release" xml:space="preserve"><value>Na loslaten</value></data>
+  <data name="Touch.ReleaseHint" xml:space="preserve"><value>Hoe de cirkel verdwijnt als de vinger wordt opgetild.</value></data>
+  <data name="Touch.Release.Fade" xml:space="preserve"><value>Vervagen</value></data>
+  <data name="Touch.Release.Zoom" xml:space="preserve"><value>Zoom</value></data>
+  <data name="Touch.Release.Both" xml:space="preserve"><value>Vervagen en zoom</value></data>
   <data name="Fonts.Standard" xml:space="preserve"><value>Standaard</value></data>
   <data name="Settings.Menu" xml:space="preserve"><value>Menu</value></data>
   <data name="Settings.HelpButtonHint" xml:space="preserve"><value>Help over deze pagina (F1); zoeken en alle onderwerpen erin</value></data>

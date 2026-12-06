@@ -896,6 +896,29 @@ Voit asettaa × lopettamaan sovelluksen kohdassa Asetukset → Sovellus.</value>
   <data name="Mouse.HighlightHint" xml:space="preserve"><value>Pehmeä hehku, joka seuraa aina osoitinta, jotta katsojat eivät kadota sitä.</value></data>
   <data name="Mouse.HighlightColor" xml:space="preserve"><value>Korostuksen väri</value></data>
   <data name="Mouse.HighlightSize" xml:space="preserve"><value>Korostuksen koko</value></data>
+  <data name="Touch.Title" xml:space="preserve"><value>Kosketus</value></data>
+  <data name="Touch.Hint" xml:space="preserve"><value>Ympyrä jokaisen sormen alla kosketusnäytöllä – useampi sormi kerralla.</value></data>
+  <data name="Touch.Enable" xml:space="preserve"><value>Näytä kosketukset</value></data>
+  <data name="Touch.EnableHint" xml:space="preserve"><value>Ympyrät seuraavat sormia; kosketukset menevät sovellukseen tavalliseen tapaan.</value></data>
+  <data name="Touch.Size" xml:space="preserve"><value>Ympyrän halkaisija</value></data>
+  <data name="Touch.Fill" xml:space="preserve"><value>Täyttöväri</value></data>
+  <data name="Touch.Outline" xml:space="preserve"><value>Ääriviivan väri</value></data>
+  <data name="Touch.Fade" xml:space="preserve"><value>Häivytys irrottamisen jälkeen</value></data>
+  <data name="Touch.FadeHint" xml:space="preserve"><value>Kuinka kauan ympyrä häipyy sormen noston jälkeen (0 – heti).</value></data>
+  <data name="Touch.Note" xml:space="preserve"><value>Tuettuja ovat kosketusnäytöt, jotka Windows ilmoittaa kosketusdigitoijiksi. Kosketukset luetaan muuttamatta eikä niitä koskaan tallenneta; suojatuissa kentissä ne piilotetaan kuten muukin syöte. Näytön piilotuskomento piilottaa ne yhdessä hiiren kanssa.</value></data>
+  <data name="Touch.OutlineWidth" xml:space="preserve"><value>Ääriviivan paksuus</value></data>
+  <data name="Touch.Zoom" xml:space="preserve"><value>Zoomaus kosketuksessa</value></data>
+  <data name="Touch.ZoomHint" xml:space="preserve"><value>Koko kosketuksen alussa; 1× – ei zoomausta.</value></data>
+  <data name="Touch.ReleaseZoom" xml:space="preserve"><value>Zoomaus irrotuksessa</value></data>
+  <data name="Touch.ReleaseZoomHint" xml:space="preserve"><value>Koko irrotuksen lopussa, jos irrotus zoomaa; 1× – ei zoomausta.</value></data>
+  <data name="Touch.ZoomMs" xml:space="preserve"><value>Kosketuszoomauksen kesto</value></data>
+  <data name="Touch.ZoomMsHint" xml:space="preserve"><value>Kuinka kauan ympyrä kasvaa normaalikokoonsa kosketuksen jälkeen.</value></data>
+  <data name="Touch.ReleaseZoomMs" xml:space="preserve"><value>Irrotuszoomauksen kesto</value></data>
+  <data name="Touch.Release" xml:space="preserve"><value>Irrotuksen jälkeen</value></data>
+  <data name="Touch.ReleaseHint" xml:space="preserve"><value>Miten ympyrä katoaa, kun sormi nostetaan.</value></data>
+  <data name="Touch.Release.Fade" xml:space="preserve"><value>Häivytys</value></data>
+  <data name="Touch.Release.Zoom" xml:space="preserve"><value>Zoomaus</value></data>
+  <data name="Touch.Release.Both" xml:space="preserve"><value>Häivytys ja zoomaus</value></data>
   <data name="Fonts.Standard" xml:space="preserve"><value>Vakio</value></data>
   <data name="Settings.Menu" xml:space="preserve"><value>Valikko</value></data>
   <data name="Settings.HelpButtonHint" xml:space="preserve"><value>Ohje tälle sivulle (F1); sisällä haku ja kaikki aiheet</value></data>
