@@ -288,7 +288,19 @@ public partial class App : Application
         }));
         _controller.OverlayVisibilityChanged += OnOverlayVisibilityChanged;
 
-        _overlay.Show(); // ShowActivated=False: фокус не уходит к оверлею
+        // Выключенный инструмент «Клавиши» применяется до первого показа, как переключатель «Инструмент включён»: окно оверлея
+        // не появляется даже на мгновение. Дескриптор создаётся в любом случае — главное окно оверлея принимает уведомления
+        // сессии, питания и дисплея и при скрытом оверлее.
+        _controller.SetOverlayVisible(_prefs.Current.KeycapsOverlayVisible(_displayVisible));
+        if (_controller.OverlayIntendedVisible)
+        {
+            _overlay.Show(); // ShowActivated=False: фокус не уходит к оверлею
+        }
+        else
+        {
+            new System.Windows.Interop.WindowInteropHelper(_overlay).EnsureHandle();
+        }
+
         _controller.Start();
         LayoutOverlays();
         _mouse.Apply(settings.MouseCursor, settings.Appearance.MouseLook);
@@ -545,7 +557,7 @@ public partial class App : Application
             _tools?.CloseAllSystem("host", keepSnapshots: true); // снимки скрываются, изображение остаётся (показать — командой снимка)
         }
 
-        _controller.SetOverlayVisible((visible || !parts.HasFlag(DisplayParts.Keycaps)) && _prefs.Current.ToolsOrDefault.Keycaps);
+        _controller.SetOverlayVisible(_prefs.Current.KeycapsOverlayVisible(visible));
         if (_indicator is not null)
         {
             _indicator.Suppressed = !visible && parts.HasFlag(DisplayParts.Indicator);
@@ -937,11 +949,7 @@ public partial class App : Application
     /// </summary>
     private void ApplyTools(AppPreferences p)
     {
-        var t = p.ToolsOrDefault;
-        if (_controller is not null)
-        {
-            _controller.SetOverlayVisible(t.Keycaps && (_displayVisible || !p.HideParts.HasFlag(DisplayParts.Keycaps)));
-        }
+        _controller?.SetOverlayVisible(p.KeycapsOverlayVisible(_displayVisible));
     }
 
     private void ApplyPrivacy(AppPreferences p)

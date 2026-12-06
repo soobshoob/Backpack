@@ -42,6 +42,13 @@ public sealed record AppPreferences(
 
     public ToolToggles ToolsOrDefault => Tools ?? ToolToggles.Default;
 
+    /// <summary>
+    /// Должен ли быть виден оверлей кейкапов: инструмент «Клавиши» включён и показ не скрыт командой (или команда показа
+    /// не скрывает кейкапы). Одно правило для запуска, переключателя «Инструмент включён» и команды показа.
+    /// </summary>
+    public bool KeycapsOverlayVisible(bool displayVisible) =>
+        ToolsOrDefault.Keycaps && (displayVisible || !HideParts.HasFlag(DisplayParts.Keycaps));
+
     public FocusSettings FocusOrDefault => Focus ?? FocusSettings.Default;
 
     public CursorZoomSettings CursorZoomOrDefault => CursorZoom ?? CursorZoomSettings.Default;
