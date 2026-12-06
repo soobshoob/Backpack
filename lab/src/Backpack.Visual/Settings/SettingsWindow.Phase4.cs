@@ -334,7 +334,7 @@ public sealed partial class SettingsWindow
         var builtIn = new List<UIElement>();
         foreach (var (section, on) in new[]
         {
-            (SettingsSection.Keys, p?.ToolsOrDefault.Keycaps ?? true), (SettingsSection.Mouse, _store.Current.MouseCursor.Enabled),
+            (SettingsSection.Keys, p?.ToolsOrDefault.Keycaps ?? true), (SettingsSection.Mouse, _store.Current.MouseCursor.Enabled || _store.Current.TouchOrDefault.Enabled),
         })
         {
             var info = Sections.First(x => x.Section == section);

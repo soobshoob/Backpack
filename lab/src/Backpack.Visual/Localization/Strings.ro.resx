@@ -896,6 +896,29 @@ Puteți face ca × să închidă aplicația în Setări → Aplicație.</value><
   <data name="Mouse.HighlightHint" xml:space="preserve"><value>O strălucire discretă care urmează mereu indicatorul, ca publicul să nu-l piardă.</value></data>
   <data name="Mouse.HighlightColor" xml:space="preserve"><value>Culoarea evidențierii</value></data>
   <data name="Mouse.HighlightSize" xml:space="preserve"><value>Dimensiunea evidențierii</value></data>
+  <data name="Touch.Title" xml:space="preserve"><value>Atingeri</value></data>
+  <data name="Touch.Hint" xml:space="preserve"><value>Un cerc sub fiecare deget pe un ecran tactil — mai multe degete deodată.</value></data>
+  <data name="Touch.Enable" xml:space="preserve"><value>Afișează atingerile</value></data>
+  <data name="Touch.EnableHint" xml:space="preserve"><value>Cercurile urmează degetele; atingerile ajung la aplicație ca de obicei.</value></data>
+  <data name="Touch.Size" xml:space="preserve"><value>Diametrul cercului</value></data>
+  <data name="Touch.Fill" xml:space="preserve"><value>Culoarea de umplere</value></data>
+  <data name="Touch.Outline" xml:space="preserve"><value>Culoarea conturului</value></data>
+  <data name="Touch.Fade" xml:space="preserve"><value>Estompare după eliberare</value></data>
+  <data name="Touch.FadeHint" xml:space="preserve"><value>Cât timp se estompează cercul după ridicarea degetului (0 — imediat).</value></data>
+  <data name="Touch.Note" xml:space="preserve"><value>Sunt acceptate ecranele tactile pe care Windows le raportează ca digitizoare tactile. Atingerile sunt citite fără a fi modificate și nu sunt salvate niciodată; în câmpurile protejate sunt ascunse ca restul intrărilor. Comanda de ascundere a afișării le ascunde împreună cu mouse-ul.</value></data>
+  <data name="Touch.OutlineWidth" xml:space="preserve"><value>Grosimea conturului</value></data>
+  <data name="Touch.Zoom" xml:space="preserve"><value>Zoom la atingere</value></data>
+  <data name="Touch.ZoomHint" xml:space="preserve"><value>Dimensiunea la începutul atingerii; 1× — fără zoom.</value></data>
+  <data name="Touch.ReleaseZoom" xml:space="preserve"><value>Zoom la eliberare</value></data>
+  <data name="Touch.ReleaseZoomHint" xml:space="preserve"><value>Dimensiunea la sfârșitul eliberării, dacă folosește zoom; 1× — fără zoom.</value></data>
+  <data name="Touch.ZoomMs" xml:space="preserve"><value>Durata zoomului la atingere</value></data>
+  <data name="Touch.ZoomMsHint" xml:space="preserve"><value>Cât îi ia cercului să ajungă la dimensiunea normală după atingere.</value></data>
+  <data name="Touch.ReleaseZoomMs" xml:space="preserve"><value>Durata zoomului la eliberare</value></data>
+  <data name="Touch.Release" xml:space="preserve"><value>După eliberare</value></data>
+  <data name="Touch.ReleaseHint" xml:space="preserve"><value>Cum dispare cercul când degetul este ridicat.</value></data>
+  <data name="Touch.Release.Fade" xml:space="preserve"><value>Estompare</value></data>
+  <data name="Touch.Release.Zoom" xml:space="preserve"><value>Zoom</value></data>
+  <data name="Touch.Release.Both" xml:space="preserve"><value>Estompare și zoom</value></data>
   <data name="Fonts.Standard" xml:space="preserve"><value>Standard</value></data>
   <data name="Settings.Menu" xml:space="preserve"><value>Meniu</value></data>
   <data name="Settings.HelpButtonHint" xml:space="preserve"><value>Ajutor pentru această pagină (F1); căutare și toate subiectele în interior</value></data>

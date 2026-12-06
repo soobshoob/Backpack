@@ -896,6 +896,29 @@
   <data name="Mouse.HighlightHint" xml:space="preserve"><value>Μια απαλή λάμψη που ακολουθεί πάντα τον δείκτη, ώστε οι θεατές να μην τον χάνουν.</value></data>
   <data name="Mouse.HighlightColor" xml:space="preserve"><value>Χρώμα επισήμανσης</value></data>
   <data name="Mouse.HighlightSize" xml:space="preserve"><value>Μέγεθος επισήμανσης</value></data>
+  <data name="Touch.Title" xml:space="preserve"><value>Αφή</value></data>
+  <data name="Touch.Hint" xml:space="preserve"><value>Ένας κύκλος κάτω από κάθε δάχτυλο σε οθόνη αφής — πολλά δάχτυλα ταυτόχρονα.</value></data>
+  <data name="Touch.Enable" xml:space="preserve"><value>Εμφάνιση αγγιγμάτων</value></data>
+  <data name="Touch.EnableHint" xml:space="preserve"><value>Οι κύκλοι ακολουθούν τα δάχτυλα· τα αγγίγματα φτάνουν στην εφαρμογή όπως πάντα.</value></data>
+  <data name="Touch.Size" xml:space="preserve"><value>Διάμετρος κύκλου</value></data>
+  <data name="Touch.Fill" xml:space="preserve"><value>Χρώμα γεμίσματος</value></data>
+  <data name="Touch.Outline" xml:space="preserve"><value>Χρώμα περιγράμματος</value></data>
+  <data name="Touch.Fade" xml:space="preserve"><value>Σβήσιμο μετά την απελευθέρωση</value></data>
+  <data name="Touch.FadeHint" xml:space="preserve"><value>Πόσο διαρκεί το σβήσιμο του κύκλου αφού σηκωθεί το δάχτυλο (0 — αμέσως).</value></data>
+  <data name="Touch.Note" xml:space="preserve"><value>Υποστηρίζονται οθόνες αφής που τα Windows αναφέρουν ως ψηφιοποιητές αφής. Τα αγγίγματα διαβάζονται χωρίς αλλαγές και δεν αποθηκεύονται ποτέ· στα προστατευμένα πεδία κρύβονται όπως και η υπόλοιπη είσοδος. Η εντολή απόκρυψης της εμφάνισης τα κρύβει μαζί με το ποντίκι.</value></data>
+  <data name="Touch.OutlineWidth" xml:space="preserve"><value>Πάχος περιγράμματος</value></data>
+  <data name="Touch.Zoom" xml:space="preserve"><value>Ζουμ στο άγγιγμα</value></data>
+  <data name="Touch.ZoomHint" xml:space="preserve"><value>Μέγεθος στην αρχή του αγγίγματος· 1× — χωρίς ζουμ.</value></data>
+  <data name="Touch.ReleaseZoom" xml:space="preserve"><value>Ζουμ στην απελευθέρωση</value></data>
+  <data name="Touch.ReleaseZoomHint" xml:space="preserve"><value>Μέγεθος στο τέλος της απελευθέρωσης, αν αυτή κάνει ζουμ· 1× — χωρίς ζουμ.</value></data>
+  <data name="Touch.ZoomMs" xml:space="preserve"><value>Διάρκεια ζουμ αγγίγματος</value></data>
+  <data name="Touch.ZoomMsHint" xml:space="preserve"><value>Σε πόσο χρόνο ο κύκλος φτάνει στο κανονικό μέγεθος μετά το άγγιγμα.</value></data>
+  <data name="Touch.ReleaseZoomMs" xml:space="preserve"><value>Διάρκεια ζουμ απελευθέρωσης</value></data>
+  <data name="Touch.Release" xml:space="preserve"><value>Μετά την απελευθέρωση</value></data>
+  <data name="Touch.ReleaseHint" xml:space="preserve"><value>Πώς εξαφανίζεται ο κύκλος όταν σηκώνεται το δάχτυλο.</value></data>
+  <data name="Touch.Release.Fade" xml:space="preserve"><value>Σβήσιμο</value></data>
+  <data name="Touch.Release.Zoom" xml:space="preserve"><value>Ζουμ</value></data>
+  <data name="Touch.Release.Both" xml:space="preserve"><value>Σβήσιμο και ζουμ</value></data>
   <data name="Fonts.Standard" xml:space="preserve"><value>Τυπική</value></data>
   <data name="Settings.Menu" xml:space="preserve"><value>Μενού</value></data>
   <data name="Settings.HelpButtonHint" xml:space="preserve"><value>Βοήθεια για αυτή τη σελίδα (F1)· μέσα αναζήτηση και όλα τα θέματα</value></data>

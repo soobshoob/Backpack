@@ -896,6 +896,29 @@
   <data name="Mouse.HighlightHint" xml:space="preserve"><value>Мягкое свечение, которое всегда следует за указателем, чтобы зрители его не теряли.</value></data>
   <data name="Mouse.HighlightColor" xml:space="preserve"><value>Цвет подсветки</value></data>
   <data name="Mouse.HighlightSize" xml:space="preserve"><value>Размер подсветки</value></data>
+  <data name="Touch.Title" xml:space="preserve"><value>Касания</value></data>
+  <data name="Touch.Hint" xml:space="preserve"><value>Круг под каждым пальцем на сенсорном экране — несколько пальцев одновременно.</value></data>
+  <data name="Touch.Enable" xml:space="preserve"><value>Показывать касания</value></data>
+  <data name="Touch.EnableHint" xml:space="preserve"><value>Круги следуют за пальцами; касания, как и прежде, доходят до программы.</value></data>
+  <data name="Touch.Size" xml:space="preserve"><value>Диаметр круга</value></data>
+  <data name="Touch.Fill" xml:space="preserve"><value>Цвет заливки</value></data>
+  <data name="Touch.Outline" xml:space="preserve"><value>Цвет контура</value></data>
+  <data name="Touch.Fade" xml:space="preserve"><value>Затухание после отпускания</value></data>
+  <data name="Touch.FadeHint" xml:space="preserve"><value>Сколько круг гаснет после того, как палец поднят (0 — сразу).</value></data>
+  <data name="Touch.Note" xml:space="preserve"><value>Поддерживаются сенсорные экраны, которые Windows определяет как сенсорные дигитайзеры. Касания читаются без изменений и никогда не сохраняются; в защищённых полях они скрываются, как и остальной ввод. Команда скрытия отображения прячет их вместе с мышью.</value></data>
+  <data name="Touch.OutlineWidth" xml:space="preserve"><value>Толщина контура</value></data>
+  <data name="Touch.Zoom" xml:space="preserve"><value>Масштаб нажатия</value></data>
+  <data name="Touch.ZoomHint" xml:space="preserve"><value>Размер в начале нажатия; 1× — без масштабирования.</value></data>
+  <data name="Touch.ReleaseZoom" xml:space="preserve"><value>Масштаб отпускания</value></data>
+  <data name="Touch.ReleaseZoomHint" xml:space="preserve"><value>Размер в конце отпускания, если оно масштабирует; 1× — без масштабирования.</value></data>
+  <data name="Touch.ZoomMs" xml:space="preserve"><value>Длительность масштаба нажатия</value></data>
+  <data name="Touch.ZoomMsHint" xml:space="preserve"><value>Сколько круг доходит до обычного размера после нажатия.</value></data>
+  <data name="Touch.ReleaseZoomMs" xml:space="preserve"><value>Длительность масштаба отпускания</value></data>
+  <data name="Touch.Release" xml:space="preserve"><value>После отпускания</value></data>
+  <data name="Touch.ReleaseHint" xml:space="preserve"><value>Как исчезает круг, когда палец поднят.</value></data>
+  <data name="Touch.Release.Fade" xml:space="preserve"><value>Затухание</value></data>
+  <data name="Touch.Release.Zoom" xml:space="preserve"><value>Масштаб</value></data>
+  <data name="Touch.Release.Both" xml:space="preserve"><value>Затухание и масштаб</value></data>
   <data name="Fonts.Standard" xml:space="preserve"><value>Стандартный</value></data>
   <data name="Settings.Menu" xml:space="preserve"><value>Меню</value></data>
   <data name="Settings.HelpButtonHint" xml:space="preserve"><value>Справка об этой странице (F1); поиск и все разделы внутри</value></data>

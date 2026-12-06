@@ -896,6 +896,29 @@ You can make × exit instead in Settings → Application.</value></data>
   <data name="Mouse.HighlightHint" xml:space="preserve"><value>A soft glow that always follows the pointer, so viewers do not lose it.</value></data>
   <data name="Mouse.HighlightColor" xml:space="preserve"><value>Highlight colour</value></data>
   <data name="Mouse.HighlightSize" xml:space="preserve"><value>Highlight size</value></data>
+  <data name="Touch.Title" xml:space="preserve"><value>Touch</value></data>
+  <data name="Touch.Hint" xml:space="preserve"><value>A circle under every finger on a touch screen — several fingers at once.</value></data>
+  <data name="Touch.Enable" xml:space="preserve"><value>Show touches</value></data>
+  <data name="Touch.EnableHint" xml:space="preserve"><value>Circles follow your fingers; touches pass through to the app as usual.</value></data>
+  <data name="Touch.Size" xml:space="preserve"><value>Circle diameter</value></data>
+  <data name="Touch.Fill" xml:space="preserve"><value>Fill colour</value></data>
+  <data name="Touch.Outline" xml:space="preserve"><value>Outline colour</value></data>
+  <data name="Touch.Fade" xml:space="preserve"><value>Fade after release</value></data>
+  <data name="Touch.FadeHint" xml:space="preserve"><value>How long the circle stays fading after the finger lifts (0 — at once).</value></data>
+  <data name="Touch.Note" xml:space="preserve"><value>Touch screens that Windows reports as touch digitizers are supported. Touches are read without changing them and are never saved; they are hidden in protected fields like other input. The hide-display command hides them together with the mouse.</value></data>
+  <data name="Touch.OutlineWidth" xml:space="preserve"><value>Border width</value></data>
+  <data name="Touch.Zoom" xml:space="preserve"><value>Zoom on press</value></data>
+  <data name="Touch.ZoomHint" xml:space="preserve"><value>Size at the start of a press; 1× — no zoom.</value></data>
+  <data name="Touch.ReleaseZoom" xml:space="preserve"><value>Zoom on release</value></data>
+  <data name="Touch.ReleaseZoomHint" xml:space="preserve"><value>Size at the end of a release, when the release zooms; 1× — no zoom.</value></data>
+  <data name="Touch.ZoomMs" xml:space="preserve"><value>Press zoom duration</value></data>
+  <data name="Touch.ZoomMsHint" xml:space="preserve"><value>How long the circle takes to reach its normal size after a press.</value></data>
+  <data name="Touch.ReleaseZoomMs" xml:space="preserve"><value>Release zoom duration</value></data>
+  <data name="Touch.Release" xml:space="preserve"><value>After release</value></data>
+  <data name="Touch.ReleaseHint" xml:space="preserve"><value>How the circle disappears when the finger lifts.</value></data>
+  <data name="Touch.Release.Fade" xml:space="preserve"><value>Fade</value></data>
+  <data name="Touch.Release.Zoom" xml:space="preserve"><value>Zoom</value></data>
+  <data name="Touch.Release.Both" xml:space="preserve"><value>Fade and zoom</value></data>
   <data name="Fonts.Standard" xml:space="preserve"><value>Standard</value></data>
   <data name="Settings.Menu" xml:space="preserve"><value>Menu</value></data>
   <data name="Settings.HelpButtonHint" xml:space="preserve"><value>Help about this page (F1); search and all topics inside</value></data>

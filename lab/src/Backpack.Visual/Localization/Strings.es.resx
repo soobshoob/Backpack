@@ -896,6 +896,29 @@ Puede hacer que × cierre la aplicación en Configuración → Aplicación.</val
   <data name="Mouse.HighlightHint" xml:space="preserve"><value>Un brillo suave que sigue siempre al puntero, para que el público no lo pierda.</value></data>
   <data name="Mouse.HighlightColor" xml:space="preserve"><value>Color del resaltado</value></data>
   <data name="Mouse.HighlightSize" xml:space="preserve"><value>Tamaño del resaltado</value></data>
+  <data name="Touch.Title" xml:space="preserve"><value>Toques</value></data>
+  <data name="Touch.Hint" xml:space="preserve"><value>Un círculo bajo cada dedo en una pantalla táctil, con varios dedos a la vez.</value></data>
+  <data name="Touch.Enable" xml:space="preserve"><value>Mostrar toques</value></data>
+  <data name="Touch.EnableHint" xml:space="preserve"><value>Los círculos siguen a los dedos; los toques llegan a la aplicación como siempre.</value></data>
+  <data name="Touch.Size" xml:space="preserve"><value>Diámetro del círculo</value></data>
+  <data name="Touch.Fill" xml:space="preserve"><value>Color de relleno</value></data>
+  <data name="Touch.Outline" xml:space="preserve"><value>Color del contorno</value></data>
+  <data name="Touch.Fade" xml:space="preserve"><value>Desvanecer al soltar</value></data>
+  <data name="Touch.FadeHint" xml:space="preserve"><value>Cuánto tarda el círculo en desvanecerse tras levantar el dedo (0: al instante).</value></data>
+  <data name="Touch.Note" xml:space="preserve"><value>Se admiten las pantallas táctiles que Windows notifica como digitalizadores táctiles. Los toques se leen sin modificarlos y nunca se guardan; se ocultan en los campos protegidos como el resto de la entrada. El comando para ocultar la visualización los oculta junto con el ratón.</value></data>
+  <data name="Touch.OutlineWidth" xml:space="preserve"><value>Grosor del borde</value></data>
+  <data name="Touch.Zoom" xml:space="preserve"><value>Zoom al pulsar</value></data>
+  <data name="Touch.ZoomHint" xml:space="preserve"><value>Tamaño al inicio de una pulsación; 1×: sin zoom.</value></data>
+  <data name="Touch.ReleaseZoom" xml:space="preserve"><value>Zoom al soltar</value></data>
+  <data name="Touch.ReleaseZoomHint" xml:space="preserve"><value>Tamaño al final de soltar, si se usa el zoom; 1×: sin zoom.</value></data>
+  <data name="Touch.ZoomMs" xml:space="preserve"><value>Duración del zoom al pulsar</value></data>
+  <data name="Touch.ZoomMsHint" xml:space="preserve"><value>Cuánto tarda el círculo en llegar a su tamaño normal tras pulsar.</value></data>
+  <data name="Touch.ReleaseZoomMs" xml:space="preserve"><value>Duración del zoom al soltar</value></data>
+  <data name="Touch.Release" xml:space="preserve"><value>Al soltar</value></data>
+  <data name="Touch.ReleaseHint" xml:space="preserve"><value>Cómo desaparece el círculo al levantar el dedo.</value></data>
+  <data name="Touch.Release.Fade" xml:space="preserve"><value>Desvanecer</value></data>
+  <data name="Touch.Release.Zoom" xml:space="preserve"><value>Zoom</value></data>
+  <data name="Touch.Release.Both" xml:space="preserve"><value>Desvanecer y zoom</value></data>
   <data name="Fonts.Standard" xml:space="preserve"><value>Estándar</value></data>
   <data name="Settings.Menu" xml:space="preserve"><value>Menú</value></data>
   <data name="Settings.HelpButtonHint" xml:space="preserve"><value>Ayuda sobre esta página (F1); búsqueda y todos los temas dentro</value></data>

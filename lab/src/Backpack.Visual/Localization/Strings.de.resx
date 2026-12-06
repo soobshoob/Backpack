@@ -896,6 +896,29 @@ Unter Einstellungen → Anwendung können Sie festlegen, dass × stattdessen bee
   <data name="Mouse.HighlightHint" xml:space="preserve"><value>Ein weiches Leuchten, das dem Zeiger immer folgt, damit Zuschauer ihn nicht verlieren.</value></data>
   <data name="Mouse.HighlightColor" xml:space="preserve"><value>Farbe der Hervorhebung</value></data>
   <data name="Mouse.HighlightSize" xml:space="preserve"><value>Größe der Hervorhebung</value></data>
+  <data name="Touch.Title" xml:space="preserve"><value>Berührungen</value></data>
+  <data name="Touch.Hint" xml:space="preserve"><value>Ein Kreis unter jedem Finger auf einem Touchscreen – mehrere Finger gleichzeitig.</value></data>
+  <data name="Touch.Enable" xml:space="preserve"><value>Berührungen anzeigen</value></data>
+  <data name="Touch.EnableHint" xml:space="preserve"><value>Kreise folgen den Fingern; Berührungen erreichen die App wie gewohnt.</value></data>
+  <data name="Touch.Size" xml:space="preserve"><value>Kreisdurchmesser</value></data>
+  <data name="Touch.Fill" xml:space="preserve"><value>Füllfarbe</value></data>
+  <data name="Touch.Outline" xml:space="preserve"><value>Konturfarbe</value></data>
+  <data name="Touch.Fade" xml:space="preserve"><value>Ausblenden nach dem Loslassen</value></data>
+  <data name="Touch.FadeHint" xml:space="preserve"><value>Wie lange der Kreis nach dem Anheben des Fingers ausblendet (0 – sofort).</value></data>
+  <data name="Touch.Note" xml:space="preserve"><value>Unterstützt werden Touchscreens, die Windows als Touch-Digitizer meldet. Berührungen werden unverändert gelesen und nie gespeichert; in geschützten Feldern werden sie wie andere Eingaben ausgeblendet. Der Befehl zum Ausblenden der Anzeige verbirgt sie zusammen mit der Maus.</value></data>
+  <data name="Touch.OutlineWidth" xml:space="preserve"><value>Konturbreite</value></data>
+  <data name="Touch.Zoom" xml:space="preserve"><value>Zoom beim Berühren</value></data>
+  <data name="Touch.ZoomHint" xml:space="preserve"><value>Größe zu Beginn einer Berührung; 1× – kein Zoom.</value></data>
+  <data name="Touch.ReleaseZoom" xml:space="preserve"><value>Zoom beim Loslassen</value></data>
+  <data name="Touch.ReleaseZoomHint" xml:space="preserve"><value>Größe am Ende des Loslassens, wenn dabei gezoomt wird; 1× – kein Zoom.</value></data>
+  <data name="Touch.ZoomMs" xml:space="preserve"><value>Dauer des Berührungszooms</value></data>
+  <data name="Touch.ZoomMsHint" xml:space="preserve"><value>Wie lange der Kreis nach einer Berührung bis zur normalen Größe braucht.</value></data>
+  <data name="Touch.ReleaseZoomMs" xml:space="preserve"><value>Dauer des Loslasszooms</value></data>
+  <data name="Touch.Release" xml:space="preserve"><value>Nach dem Loslassen</value></data>
+  <data name="Touch.ReleaseHint" xml:space="preserve"><value>Wie der Kreis verschwindet, wenn der Finger angehoben wird.</value></data>
+  <data name="Touch.Release.Fade" xml:space="preserve"><value>Ausblenden</value></data>
+  <data name="Touch.Release.Zoom" xml:space="preserve"><value>Zoom</value></data>
+  <data name="Touch.Release.Both" xml:space="preserve"><value>Ausblenden und Zoom</value></data>
   <data name="Fonts.Standard" xml:space="preserve"><value>Standard</value></data>
   <data name="Settings.Menu" xml:space="preserve"><value>Menü</value></data>
   <data name="Settings.HelpButtonHint" xml:space="preserve"><value>Hilfe zu dieser Seite (F1); darin Suche und alle Themen</value></data>

@@ -896,6 +896,29 @@ Puoi fare in modo che × esca in Impostazioni → Applicazione.</value></data>
   <data name="Mouse.HighlightHint" xml:space="preserve"><value>Un bagliore morbido che segue sempre il puntatore, così il pubblico non lo perde.</value></data>
   <data name="Mouse.HighlightColor" xml:space="preserve"><value>Colore dell’evidenziazione</value></data>
   <data name="Mouse.HighlightSize" xml:space="preserve"><value>Dimensione dell’evidenziazione</value></data>
+  <data name="Touch.Title" xml:space="preserve"><value>Tocchi</value></data>
+  <data name="Touch.Hint" xml:space="preserve"><value>Un cerchio sotto ogni dito su uno schermo touch, anche con più dita insieme.</value></data>
+  <data name="Touch.Enable" xml:space="preserve"><value>Mostra i tocchi</value></data>
+  <data name="Touch.EnableHint" xml:space="preserve"><value>I cerchi seguono le dita; i tocchi arrivano all’app come sempre.</value></data>
+  <data name="Touch.Size" xml:space="preserve"><value>Diametro del cerchio</value></data>
+  <data name="Touch.Fill" xml:space="preserve"><value>Colore di riempimento</value></data>
+  <data name="Touch.Outline" xml:space="preserve"><value>Colore del contorno</value></data>
+  <data name="Touch.Fade" xml:space="preserve"><value>Dissolvenza al rilascio</value></data>
+  <data name="Touch.FadeHint" xml:space="preserve"><value>Quanto dura la dissolvenza del cerchio dopo aver sollevato il dito (0 — subito).</value></data>
+  <data name="Touch.Note" xml:space="preserve"><value>Sono supportati gli schermi touch che Windows riconosce come digitalizzatori touch. I tocchi vengono letti senza modificarli e non vengono mai salvati; nei campi protetti vengono nascosti come gli altri input. Il comando per nascondere la visualizzazione li nasconde insieme al mouse.</value></data>
+  <data name="Touch.OutlineWidth" xml:space="preserve"><value>Spessore del bordo</value></data>
+  <data name="Touch.Zoom" xml:space="preserve"><value>Zoom alla pressione</value></data>
+  <data name="Touch.ZoomHint" xml:space="preserve"><value>Dimensione all’inizio della pressione; 1× — nessuno zoom.</value></data>
+  <data name="Touch.ReleaseZoom" xml:space="preserve"><value>Zoom al rilascio</value></data>
+  <data name="Touch.ReleaseZoomHint" xml:space="preserve"><value>Dimensione alla fine del rilascio, se usa lo zoom; 1× — nessuno zoom.</value></data>
+  <data name="Touch.ZoomMs" xml:space="preserve"><value>Durata dello zoom alla pressione</value></data>
+  <data name="Touch.ZoomMsHint" xml:space="preserve"><value>Quanto impiega il cerchio a tornare alla dimensione normale dopo la pressione.</value></data>
+  <data name="Touch.ReleaseZoomMs" xml:space="preserve"><value>Durata dello zoom al rilascio</value></data>
+  <data name="Touch.Release" xml:space="preserve"><value>Dopo il rilascio</value></data>
+  <data name="Touch.ReleaseHint" xml:space="preserve"><value>Come scompare il cerchio quando si solleva il dito.</value></data>
+  <data name="Touch.Release.Fade" xml:space="preserve"><value>Dissolvenza</value></data>
+  <data name="Touch.Release.Zoom" xml:space="preserve"><value>Zoom</value></data>
+  <data name="Touch.Release.Both" xml:space="preserve"><value>Dissolvenza e zoom</value></data>
   <data name="Fonts.Standard" xml:space="preserve"><value>Standard</value></data>
   <data name="Settings.Menu" xml:space="preserve"><value>Menu</value></data>
   <data name="Settings.HelpButtonHint" xml:space="preserve"><value>Guida su questa pagina (F1); ricerca e tutti gli argomenti all’interno</value></data>

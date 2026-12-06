@@ -896,6 +896,29 @@ A Beállítások → Alkalmazás alatt beállíthatja, hogy a × kilépjen.</val
   <data name="Mouse.HighlightHint" xml:space="preserve"><value>Lágy ragyogás, amely mindig követi a mutatót, hogy a nézők ne veszítsék szem elől.</value></data>
   <data name="Mouse.HighlightColor" xml:space="preserve"><value>Kiemelés színe</value></data>
   <data name="Mouse.HighlightSize" xml:space="preserve"><value>Kiemelés mérete</value></data>
+  <data name="Touch.Title" xml:space="preserve"><value>Érintés</value></data>
+  <data name="Touch.Hint" xml:space="preserve"><value>Kör minden ujj alatt az érintőképernyőn — egyszerre több ujjal is.</value></data>
+  <data name="Touch.Enable" xml:space="preserve"><value>Érintések megjelenítése</value></data>
+  <data name="Touch.EnableHint" xml:space="preserve"><value>A körök követik az ujjakat; az érintések a szokásos módon jutnak el az alkalmazáshoz.</value></data>
+  <data name="Touch.Size" xml:space="preserve"><value>Kör átmérője</value></data>
+  <data name="Touch.Fill" xml:space="preserve"><value>Kitöltőszín</value></data>
+  <data name="Touch.Outline" xml:space="preserve"><value>Körvonal színe</value></data>
+  <data name="Touch.Fade" xml:space="preserve"><value>Elhalványulás felengedés után</value></data>
+  <data name="Touch.FadeHint" xml:space="preserve"><value>Mennyi ideig halványul el a kör az ujj felemelése után (0 — azonnal).</value></data>
+  <data name="Touch.Note" xml:space="preserve"><value>Azok az érintőképernyők támogatottak, amelyeket a Windows érintési digitalizálóként jelez. Az érintéseket változtatás nélkül olvassuk, és soha nem mentjük; védett mezőkben a többi bevitelhez hasonlóan rejtve maradnak. A megjelenítés elrejtése parancs az egérrel együtt elrejti őket.</value></data>
+  <data name="Touch.OutlineWidth" xml:space="preserve"><value>Körvonal vastagsága</value></data>
+  <data name="Touch.Zoom" xml:space="preserve"><value>Nagyítás érintéskor</value></data>
+  <data name="Touch.ZoomHint" xml:space="preserve"><value>Méret az érintés elején; 1× — nincs nagyítás.</value></data>
+  <data name="Touch.ReleaseZoom" xml:space="preserve"><value>Nagyítás felengedéskor</value></data>
+  <data name="Touch.ReleaseZoomHint" xml:space="preserve"><value>Méret a felengedés végén, ha a felengedés nagyít; 1× — nincs nagyítás.</value></data>
+  <data name="Touch.ZoomMs" xml:space="preserve"><value>Érintési nagyítás időtartama</value></data>
+  <data name="Touch.ZoomMsHint" xml:space="preserve"><value>Mennyi idő alatt éri el a kör a szokásos méretét érintés után.</value></data>
+  <data name="Touch.ReleaseZoomMs" xml:space="preserve"><value>Felengedési nagyítás időtartama</value></data>
+  <data name="Touch.Release" xml:space="preserve"><value>Felengedés után</value></data>
+  <data name="Touch.ReleaseHint" xml:space="preserve"><value>Hogyan tűnik el a kör, amikor az ujj felemelkedik.</value></data>
+  <data name="Touch.Release.Fade" xml:space="preserve"><value>Elhalványulás</value></data>
+  <data name="Touch.Release.Zoom" xml:space="preserve"><value>Nagyítás</value></data>
+  <data name="Touch.Release.Both" xml:space="preserve"><value>Elhalványulás és nagyítás</value></data>
   <data name="Fonts.Standard" xml:space="preserve"><value>Szokásos</value></data>
   <data name="Settings.Menu" xml:space="preserve"><value>Menü</value></data>
   <data name="Settings.HelpButtonHint" xml:space="preserve"><value>Súgó ehhez az oldalhoz (F1); benne keresés és minden témakör</value></data>

@@ -896,6 +896,29 @@ Du kan la × avslutte i stedet under Innstillinger → Program.</value></data>
   <data name="Mouse.HighlightHint" xml:space="preserve"><value>En myk glød som alltid følger pekeren, så seerne ikke mister den.</value></data>
   <data name="Mouse.HighlightColor" xml:space="preserve"><value>Markeringsfarge</value></data>
   <data name="Mouse.HighlightSize" xml:space="preserve"><value>Markeringsstørrelse</value></data>
+  <data name="Touch.Title" xml:space="preserve"><value>Berøring</value></data>
+  <data name="Touch.Hint" xml:space="preserve"><value>En sirkel under hver finger på en berøringsskjerm – flere fingre samtidig.</value></data>
+  <data name="Touch.Enable" xml:space="preserve"><value>Vis berøringer</value></data>
+  <data name="Touch.EnableHint" xml:space="preserve"><value>Sirklene følger fingrene; berøringene når appen som vanlig.</value></data>
+  <data name="Touch.Size" xml:space="preserve"><value>Sirkelens diameter</value></data>
+  <data name="Touch.Fill" xml:space="preserve"><value>Fyllfarge</value></data>
+  <data name="Touch.Outline" xml:space="preserve"><value>Konturfarge</value></data>
+  <data name="Touch.Fade" xml:space="preserve"><value>Ton ut etter slipp</value></data>
+  <data name="Touch.FadeHint" xml:space="preserve"><value>Hvor lenge sirkelen toner ut etter at fingeren er løftet (0 – med en gang).</value></data>
+  <data name="Touch.Note" xml:space="preserve"><value>Berøringsskjermer som Windows melder som berøringsdigitalisatorer, støttes. Berøringer leses uten endringer og lagres aldri; i beskyttede felt skjules de som annen inndata. Kommandoen for å skjule visningen skjuler dem sammen med musen.</value></data>
+  <data name="Touch.OutlineWidth" xml:space="preserve"><value>Konturbredde</value></data>
+  <data name="Touch.Zoom" xml:space="preserve"><value>Zoom ved berøring</value></data>
+  <data name="Touch.ZoomHint" xml:space="preserve"><value>Størrelse i starten av en berøring; 1× – ingen zoom.</value></data>
+  <data name="Touch.ReleaseZoom" xml:space="preserve"><value>Zoom ved slipp</value></data>
+  <data name="Touch.ReleaseZoomHint" xml:space="preserve"><value>Størrelse på slutten av et slipp, hvis slippet zoomer; 1× – ingen zoom.</value></data>
+  <data name="Touch.ZoomMs" xml:space="preserve"><value>Varighet for berøringszoom</value></data>
+  <data name="Touch.ZoomMsHint" xml:space="preserve"><value>Hvor lang tid sirkelen bruker på å nå normal størrelse etter en berøring.</value></data>
+  <data name="Touch.ReleaseZoomMs" xml:space="preserve"><value>Varighet for slippzoom</value></data>
+  <data name="Touch.Release" xml:space="preserve"><value>Etter slipp</value></data>
+  <data name="Touch.ReleaseHint" xml:space="preserve"><value>Hvordan sirkelen forsvinner når fingeren løftes.</value></data>
+  <data name="Touch.Release.Fade" xml:space="preserve"><value>Ton ut</value></data>
+  <data name="Touch.Release.Zoom" xml:space="preserve"><value>Zoom</value></data>
+  <data name="Touch.Release.Both" xml:space="preserve"><value>Ton ut og zoom</value></data>
   <data name="Fonts.Standard" xml:space="preserve"><value>Standard</value></data>
   <data name="Settings.Menu" xml:space="preserve"><value>Meny</value></data>
   <data name="Settings.HelpButtonHint" xml:space="preserve"><value>Hjelp om denne siden (F1); søk og alle emner inni</value></data>

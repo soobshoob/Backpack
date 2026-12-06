@@ -896,6 +896,29 @@ Nustatymuose → Programa galite nustatyti, kad × užvertų programą.</value><
   <data name="Mouse.HighlightHint" xml:space="preserve"><value>Švelnus švytėjimas, kuris visada seka žymeklį, kad žiūrovai jo nepamestų.</value></data>
   <data name="Mouse.HighlightColor" xml:space="preserve"><value>Paryškinimo spalva</value></data>
   <data name="Mouse.HighlightSize" xml:space="preserve"><value>Paryškinimo dydis</value></data>
+  <data name="Touch.Title" xml:space="preserve"><value>Prisilietimai</value></data>
+  <data name="Touch.Hint" xml:space="preserve"><value>Apskritimas po kiekvienu pirštu jutikliniame ekrane – keli pirštai vienu metu.</value></data>
+  <data name="Touch.Enable" xml:space="preserve"><value>Rodyti prisilietimus</value></data>
+  <data name="Touch.EnableHint" xml:space="preserve"><value>Apskritimai seka pirštus; prisilietimai kaip įprasta pasiekia programą.</value></data>
+  <data name="Touch.Size" xml:space="preserve"><value>Apskritimo skersmuo</value></data>
+  <data name="Touch.Fill" xml:space="preserve"><value>Užpildo spalva</value></data>
+  <data name="Touch.Outline" xml:space="preserve"><value>Kontūro spalva</value></data>
+  <data name="Touch.Fade" xml:space="preserve"><value>Išblukimas atleidus</value></data>
+  <data name="Touch.FadeHint" xml:space="preserve"><value>Kiek laiko apskritimas blunka pakėlus pirštą (0 – iš karto).</value></data>
+  <data name="Touch.Note" xml:space="preserve"><value>Palaikomi jutikliniai ekranai, kuriuos „Windows“ praneša kaip jutiklinius skaitmeninimo įrenginius. Prisilietimai skaitomi jų nekeičiant ir niekada neišsaugomi; apsaugotuose laukuose jie slepiami kaip ir kita įvestis. Rodymo slėpimo komanda juos paslepia kartu su pele.</value></data>
+  <data name="Touch.OutlineWidth" xml:space="preserve"><value>Kontūro storis</value></data>
+  <data name="Touch.Zoom" xml:space="preserve"><value>Mastelis prisilietus</value></data>
+  <data name="Touch.ZoomHint" xml:space="preserve"><value>Dydis prisilietimo pradžioje; 1× – be mastelio keitimo.</value></data>
+  <data name="Touch.ReleaseZoom" xml:space="preserve"><value>Mastelis atleidus</value></data>
+  <data name="Touch.ReleaseZoomHint" xml:space="preserve"><value>Dydis atleidimo pabaigoje, jei atleidžiant keičiamas mastelis; 1× – be mastelio keitimo.</value></data>
+  <data name="Touch.ZoomMs" xml:space="preserve"><value>Prisilietimo mastelio trukmė</value></data>
+  <data name="Touch.ZoomMsHint" xml:space="preserve"><value>Per kiek laiko apskritimas po prisilietimo pasiekia įprastą dydį.</value></data>
+  <data name="Touch.ReleaseZoomMs" xml:space="preserve"><value>Atleidimo mastelio trukmė</value></data>
+  <data name="Touch.Release" xml:space="preserve"><value>Atleidus</value></data>
+  <data name="Touch.ReleaseHint" xml:space="preserve"><value>Kaip dingsta apskritimas pakėlus pirštą.</value></data>
+  <data name="Touch.Release.Fade" xml:space="preserve"><value>Blukimas</value></data>
+  <data name="Touch.Release.Zoom" xml:space="preserve"><value>Mastelis</value></data>
+  <data name="Touch.Release.Both" xml:space="preserve"><value>Blukimas ir mastelis</value></data>
   <data name="Fonts.Standard" xml:space="preserve"><value>Standartinis</value></data>
   <data name="Settings.Menu" xml:space="preserve"><value>Meniu</value></data>
   <data name="Settings.HelpButtonHint" xml:space="preserve"><value>Šio puslapio žinynas (F1); viduje paieška ir visos temos</value></data>

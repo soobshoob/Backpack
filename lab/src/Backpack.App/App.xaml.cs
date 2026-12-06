@@ -50,6 +50,8 @@ public partial class App : Application
     private ProfileSession? _profiles;
     private LayoutIndicatorController? _indicator;
     private MouseCursorController? _mouse;
+    private TouchPointsController? _touch;
+    private Backpack.Win32.TouchInputSource? _touchSource;
     private SettingsWindow? _settingsWindow;
     private TrayIcon? _tray;
     private StyleStore? _styles;
@@ -221,6 +223,10 @@ public partial class App : Application
             var (pressed, unknown) = _controller.MouseButtonsState();
             return new MouseButtonState((MouseButtons)pressed, (MouseButtons)unknown);
         });
+        // Касания сенсорного экрана: источник Raw Input запускается, только пока показ касаний включён.
+        _touch = new TouchPointsController(TouchSpots, () => _controller?.Privacy.Open != false);
+        _touch.ActiveChanged += SetTouchSource;
+        _mouse.TouchActive = () => _touchSource?.Points.Count > 0; // значок мыши — только для мыши, не под пальцем
         _controller.VisualStatsProvider = BuildVisualStats;
         _controller.Wheel += OnWheel;
         _controller.EscapePressed += OnEscape;
@@ -292,6 +298,7 @@ public partial class App : Application
         _controller.Start();
         LayoutOverlays();
         _mouse.Apply(settings.MouseCursor, settings.Appearance.MouseLook);
+        _touch.Apply(settings.TouchOrDefault);
         if (_diagnostics is not null)
         {
             _diagnostics.Show();
@@ -360,7 +367,50 @@ public partial class App : Application
     }
 
     private IEnumerable<nint> OwnWindows() =>
-        _overlays.Select(o => o.Hwnd).Concat([_mouse?.WindowHandle ?? 0, _indicator?.WindowHandle ?? 0]).Where(h => h != 0);
+        _overlays.Select(o => o.Hwnd).Concat([_mouse?.WindowHandle ?? 0, _indicator?.WindowHandle ?? 0]).Concat(_touch?.WindowHandles ?? []).Where(h => h != 0);
+
+    private static readonly TouchSpot[] NoTouches = [];
+
+    private IReadOnlyList<TouchSpot> TouchSpots()
+    {
+        var points = _touchSource?.Points;
+        if (points is null || points.Count == 0)
+        {
+            return NoTouches;
+        }
+
+        var spots = new TouchSpot[points.Count];
+        for (int i = 0; i < spots.Length; i++)
+        {
+            spots[i] = new TouchSpot(points[i].Id, points[i].X, points[i].Y);
+        }
+
+        return spots;
+    }
+
+    /// <summary>Запуск и остановка источника касаний вместе с показом касаний (без показа сенсорный экран не читается).</summary>
+    private void SetTouchSource(bool on)
+    {
+        if (on && _touchSource is null)
+        {
+            var source = new Backpack.Win32.TouchInputSource();
+            var start = source.Start(TimeSpan.FromSeconds(2));
+            if (start.Ok)
+            {
+                _touchSource = source;
+            }
+            else
+            {
+                System.Diagnostics.Trace.WriteLine($"Backpack: touch source did not start ({start.Stage}, error {start.Win32Error})");
+                source.Stop(TimeSpan.FromSeconds(1));
+            }
+        }
+        else if (!on && _touchSource is not null)
+        {
+            _touchSource.Stop(TimeSpan.FromSeconds(1));
+            _touchSource = null;
+        }
+    }
 
     internal CommandRegistry Commands => _commands;
 
@@ -554,6 +604,11 @@ public partial class App : Application
         if (_mouse is not null)
         {
             _mouse.Suppressed = !visible && parts.HasFlag(DisplayParts.Mouse);
+        }
+
+        if (_touch is not null)
+        {
+            _touch.Suppressed = !visible && parts.HasFlag(DisplayParts.Mouse);
         }
 
         _tray?.UpdateText();
@@ -1025,6 +1080,8 @@ public partial class App : Application
         }
 
         _mouse?.Dispose();
+        _touch?.Dispose();
+        SetTouchSource(false);
 
         if (_controller is not null)
         {
@@ -1166,6 +1223,7 @@ public partial class App : Application
         _controller?.ApplyLinger(TimeSpan.FromMilliseconds(s.Keys.LingerMs));
         _indicator?.UsePlugins(_plugins?.WantsLayout == true, s.Appearance);
         _mouse?.Apply(s.MouseCursor, s.Appearance.MouseLook);
+        _touch?.Apply(s.TouchOrDefault);
     }
 
     private VisualStats? BuildVisualStats()

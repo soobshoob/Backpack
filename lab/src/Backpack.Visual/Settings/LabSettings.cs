@@ -218,6 +218,58 @@ public sealed record MouseCursorSettings(bool Enabled, bool ShowIcon, bool ShowC
     public ThemeColor Highlight => HighlightColor ?? DefaultHighlight;
 }
 
+/// <summary>Как исчезает круг касания после отпуска: гаснет, масштабируется или и то и другое.</summary>
+public enum TouchRelease { Fade, Zoom, FadeAndZoom }
+
+/// <summary>
+/// Касания сенсорного экрана: круг под каждым пальцем (мультитач). Цвета — с прозрачностью; диаметр и толщина контура — DIP.
+/// Масштаб нажатия <see cref="ZoomFactor"/> (0…2, 1 — без масштабирования) — начальный: за <see cref="ZoomMs"/> круг приходит
+/// к 1. Масштаб отпуска <see cref="ReleaseZoom"/> — конечный при отпуске (если <see cref="Release"/> включает масштаб), за
+/// <see cref="ReleaseZoomMs"/>. Затухание после отпуска —
+/// <see cref="FadeMs"/>. Раздел <c>touch</c> файла настроек.
+/// </summary>
+public sealed record TouchSettings(
+    bool Enabled = false,
+    double Size = 56,
+    ThemeColor? FillColor = null,
+    ThemeColor? OutlineColor = null,
+    int FadeMs = 300,
+    double OutlineWidth = 1.5,
+    double ZoomFactor = 1.8,
+    int ZoomMs = 400,
+    TouchRelease Release = TouchRelease.FadeAndZoom,
+    double ReleaseZoom = 0.1,
+    int ReleaseZoomMs = 400)
+{
+    public static TouchSettings Default { get; } = new();
+
+    public static readonly ThemeColor DefaultFill = new(0x31, 0xC9, 0x9A, 0x59);
+
+    public static readonly ThemeColor DefaultOutline = new(0xFF, 0xFF, 0xFF, 0xCC);
+
+    public ThemeColor Fill => FillColor ?? DefaultFill;
+
+    public ThemeColor Outline => OutlineColor ?? DefaultOutline;
+
+    public bool ReleaseFades => Release is TouchRelease.Fade or TouchRelease.FadeAndZoom;
+
+    public bool ReleaseZooms => Release is TouchRelease.Zoom or TouchRelease.FadeAndZoom;
+
+    public TouchSettings Sanitized() => this with
+    {
+        Size = Clamp(Size, Limits.TouchSize, Default.Size),
+        FadeMs = Math.Clamp(FadeMs, Limits.TouchFadeMs.Min, Limits.TouchFadeMs.Max),
+        OutlineWidth = Clamp(OutlineWidth, Limits.TouchOutline, Default.OutlineWidth),
+        ZoomFactor = Clamp(ZoomFactor, Limits.TouchZoom, Default.ZoomFactor),
+        ReleaseZoom = Clamp(ReleaseZoom, Limits.TouchZoom, Default.ReleaseZoom),
+        ReleaseZoomMs = Math.Clamp(ReleaseZoomMs, Limits.TouchZoomMs.Min, Limits.TouchZoomMs.Max),
+        ZoomMs = Math.Clamp(ZoomMs, Limits.TouchZoomMs.Min, Limits.TouchZoomMs.Max),
+        Release = Enum.IsDefined(Release) ? Release : Default.Release,
+    };
+
+    private static double Clamp(double v, (double Min, double Max) r, double fallback) => double.IsFinite(v) ? Math.Clamp(v, r.Min, r.Max) : fallback;
+}
+
 public sealed record LayoutIndicatorSettings(
     bool Enabled,
     int DurationMs,
@@ -265,8 +317,14 @@ public sealed record LabSettings(
     DisplaySettings? Displays = null,
     FontSettings? Fonts = null,
     SecondaryLabelSettings? Labels = null,
-    PluginProfileValues? Plugins = null)
+    PluginProfileValues? Plugins = null,
+    TouchSettings? Touch = null)
 {
+    /// <summary>Касания сенсорного экрана. Всегда заполнено.</summary>
+    public TouchSettings? Touch { get; init; } = Touch ?? TouchSettings.Default;
+
+    public TouchSettings TouchOrDefault => Touch ?? TouchSettings.Default;
+
     /// <summary>Настройки плагинов в профиле (settings v8). Всегда заполнено.</summary>
     public PluginProfileValues? Plugins { get; init; } = Plugins ?? PluginProfileValues.Empty;
 
@@ -322,4 +380,9 @@ public static class Limits
     public static readonly (double Min, double Max) MouseOutline = (0.5, 6);
     public static readonly (int Min, int Max) AnyHeldMs = (0, 500);
     public static readonly (double Min, double Max) HighlightSize = (24, 300);
+    public static readonly (double Min, double Max) TouchSize = (16, 300);
+    public static readonly (int Min, int Max) TouchFadeMs = (0, 2000);
+    public static readonly (double Min, double Max) TouchOutline = (0, 20);
+    public static readonly (double Min, double Max) TouchZoom = (0, 2);
+    public static readonly (int Min, int Max) TouchZoomMs = (0, 2000);
 }

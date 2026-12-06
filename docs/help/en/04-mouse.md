@@ -49,3 +49,28 @@ While the wheel turns, a short arrow in the wheel area shows the actual directio
 - Scrolling and pressing the middle button are different events: the wheel highlight means a press, the arrow means scrolling.
 - Small steps of smooth-scrolling wheels are shown too.
 - The arrow is shown on the icon at the cursor; the keycap row does not show scrolling.
+
+## Touch
+
+On a touch screen Backpack can show a circle under every finger — several fingers at once. Turn it on in the “Touch” card of the “Mouse” section.
+
+| Option | Default |
+|---|---|
+| Show touches | off |
+| Circle diameter | 56 DIP |
+| Fill colour | green at 35 % |
+| Outline colour | white at 80 % |
+| Border width | 1.5 DIP |
+| Zoom on press | 1.8× — size at the start of a press (1× — no zoom) |
+| Press zoom duration | 400 ms |
+| Zoom on release | 0.1× — size at the end of a release, when the release zooms (1× — no zoom) |
+| Release zoom duration | 400 ms |
+| After release | fade and zoom; or only fade; or only zoom |
+| Fade after release | 300 ms |
+
+- Touch screens that Windows reports as touch digitizers are supported (Raw Input, HID “Touch Screen”). Touchpads and pens are not shown here.
+- The touch screen is read only while “Show touches” is on. Touches reach the app exactly as before: Backpack does not intercept or change them, and the circles let touches through.
+- The circle appears on the monitor that Windows assigned to the touch screen (Settings → Display → “Calibrate the pen and touch displays” changes this).
+- In a protected field (Dynamic privacy) the circles are hidden at once, so taps on the on-screen keyboard are not visible. The hide-display command hides them together with the mouse at the cursor.
+- While you touch the screen, the mouse icon at the cursor is hidden (Windows moves the pointer under the first finger); it comes back when the mouse moves.
+- Touch positions are never saved.
