@@ -1,6 +1,6 @@
 # Magnifier, lens, focus and timer
 
-These tools are **plugins**: each has its own ID, version, settings, commands, page and demo. They come with Backpack in the `Plugins` folder next to the program but are not turned on: import them on the Plugins page and turn on the ones you need (Backpack asks you to confirm trust). How plugins work is described in [Plugins](15-plugins.md).
+These tools are **plugins**: each has its own ID, version, settings, commands, page and demo. They come with Space.tools in the `Plugins` folder next to the program but are not turned on: import them on the Plugins page and turn on the ones you need (Backpack asks you to confirm trust). How plugins work is described in [Plugins](15-plugins.md).
 
 ![Example: the “Focus” plugin page with its demo](../images/en/settings-plugin-focus.png)
 
@@ -17,8 +17,8 @@ Three independent commands, each with its own hotkey — there is no mode to cho
 - There is never more than one magnifier on screen: “follow” and “pin” replace each other; holding while a magnifier is already open adds nothing.
 - Pressing the same command again closes the magnifier. Esc, locking Windows, turning the plugin off or removing it closes it at once.
 - The magnifier has no buttons or handles: the pointer is always inside it, so it is controlled only with commands and Esc.
-- Windows does not report releasing a hotkey: Backpack checks it every 30 ms and closes a held magnifier after 5 minutes at the latest.
-- Clicks pass through the magnifier. The system pointer and Backpack’s own windows are not in the picture.
+- Windows does not report releasing a hotkey: Space.tools checks it every 30 ms and closes a held magnifier after 5 minutes at the latest.
+- Clicks pass through the magnifier. The system pointer and Space.tools’s own windows are not in the picture.
 
 ![Example: the “Cursor magnifier” plugin page](../images/en/settings-plugin-cursor-zoom.png)
 
@@ -45,7 +45,7 @@ The “Snapshot Overlay” plugin keeps a **still picture** of part of the scree
 - **Expand:** double-click the picture, press **Space while the pointer is over it**, use the hotkey or the button. The picture fills about 90–95 % of the monitor's work area in its own proportions. Collapse the same way, with Esc, by clicking outside it or by switching to another window — it returns exactly to its previous place and size.
 - **Space** is taken only while the pointer is over the snapshot, no mouse button is held and no text is being typed in the active window; otherwise Space stays with your apps. If that is in the way, turn “Space over the snapshot” off and use the hotkey.
 - The picture does not take keyboard focus, and clicks outside it reach the app below. “Clicks pass through the snapshot” makes the picture itself click-through too.
-- The picture is kept **only in memory**: it is never saved to disk or passed to the plugin. It disappears when you clear it, turn the plugin off or exit Backpack (and, if you choose so, when Windows is locked).
+- The picture is kept **only in memory**: it is never saved to disk or passed to the plugin. It disappears when you clear it, turn the plugin off or exit Space.tools (and, if you choose so, when Windows is locked).
 
 ## Controls on hover
 
@@ -71,8 +71,8 @@ The “Presentation timer” plugin shows a countdown above other windows.
 - The countdown follows the clock, not the ticks of an interface timer: load and drawing delays do not stretch seconds.
 - **Sleep:** time keeps running while the computer sleeps. If the countdown ended during sleep, the panel shows 00:00 and the finished state after waking.
 - When it ends, 00:00 stays with a subtle accent frame. Sound is a separate setting, off by default.
-- After Backpack restarts, the timer does not start by itself and the panel does not appear until the first command.
+- After Space.tools restarts, the timer does not start by itself and the panel does not appear until the first command.
 
 ## Moving over from the built-in tools
 
-In earlier versions the magnifier, lens and focus were built in. When you import the bundled plugins, Backpack moves their settings, hotkeys and menu items over: the old shared “Focus” command goes to the command of the mode that was selected. Moving over does not turn a plugin on and does not confirm trust — you do that.
+In earlier versions the magnifier, lens and focus were built in. When you import the bundled plugins, Space.tools moves their settings, hotkeys and menu items over: the old shared “Focus” command goes to the command of the mode that was selected. Moving over does not turn a plugin on and does not confirm trust — you do that.

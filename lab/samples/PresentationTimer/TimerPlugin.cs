@@ -171,7 +171,7 @@ public sealed class TimerPlugin : BackpackPlugin
         };
         Context.ShowPanel(new PanelRequest(title, SettingValues.Clock(shown),
             s.Flag("progress", true) && total > 0 ? 1 - (left.TotalSeconds / total) : null,
-            s.Number("fontSize", 40), s.Number("opacity", 90) / 100, s.Text("accent", "#31C99A"), state, buttons, Movable: true));
+            s.Number("fontSize", 40), s.Number("opacity", 90) / 100, s.Text("accent", "#568CFF"), state, buttons, Movable: true));
     }
 
     /// <summary>Подписи панели по языку интерфейса: заголовок, «на паузе», пауза, старт, сброс, скрыть.</summary>

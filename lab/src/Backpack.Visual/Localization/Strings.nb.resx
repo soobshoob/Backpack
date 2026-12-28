@@ -7,14 +7,14 @@
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <data name="About.Author" xml:space="preserve"><value>Forfatter</value></data>
   <data name="About.AutoCheck" xml:space="preserve"><value>Se etter automatisk</value></data>
-  <data name="About.AutoCheckHint" xml:space="preserve"><value>Én gang om dagen mens Backpack kjører. Bare en forespørsel til GitHub; innstillinger og inntasting sendes aldri.</value></data>
+  <data name="About.AutoCheckHint" xml:space="preserve"><value>Én gang om dagen mens Space.tools kjører. Bare en forespørsel til GitHub; innstillinger og inntasting sendes aldri.</value></data>
   <data name="About.Channel" xml:space="preserve"><value>Kanal</value></data>
   <data name="About.ChannelHint" xml:space="preserve"><value>Stabil tilbyr aldri forhåndsversjoner.</value></data>
   <data name="About.Check" xml:space="preserve"><value>Se etter</value></data>
   <data name="About.Checking" xml:space="preserve"><value>Ser etter…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Se etter nå</value></data>
   <data name="About.License" xml:space="preserve"><value>Lisens</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Kjernen i Backpack. Full tekst: filen LICENSE ved siden av programmet og i kildekodelageret; opphavsrettsmerknaden står i NOTICE. SDK-en for programtillegg og skaperens programtillegg har egne vilkår (LICENSE-STATUS.md). Knappen åpner den offisielle siden.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Kjernen i Space.tools. Full tekst: filen LICENSE ved siden av programmet og i kildekodelageret; opphavsrettsmerknaden står i NOTICE. SDK-en for programtillegg og skaperens programtillegg har egne vilkår (LICENSE-STATUS.md). Knappen åpner den offisielle siden.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>Forfatteren har ennå ikke valgt prosjektets lisens.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>ikke valgt ennå</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>ikke satt opp</value></data>
@@ -28,8 +28,8 @@
   <data name="About.ThirdParty" xml:space="preserve"><value>Komponenter fra tredjeparter</value></data>
   <data name="About.ThirdPartyLine" xml:space="preserve"><value>{0} · {1}</value></data>
   <data name="About.ThirdPartyNote" xml:space="preserve"><value>Lisenstekstene ligger i mappen Licenses ved siden av programmet.</value></data>
-  <data name="About.Title" xml:space="preserve"><value>Backpack</value></data>
-  <data name="About.UpdateNote" xml:space="preserve"><value>Backpack laster aldri ned eller kjører oppdateringer på egen hånd: nedlastingssiden åpnes i nettleseren.</value></data>
+  <data name="About.Title" xml:space="preserve"><value>Space.tools (Backpack)</value></data>
+  <data name="About.UpdateNote" xml:space="preserve"><value>Space.tools laster aldri ned eller kjører oppdateringer på egen hånd: nedlastingssiden åpnes i nettleseren.</value></data>
   <data name="About.Updates" xml:space="preserve"><value>Oppdateringer</value></data>
   <data name="About.UpdateSource" xml:space="preserve"><value>Kilde for versjoner</value></data>
   <data name="About.UpdateSourceNone" xml:space="preserve"><value>I denne versjonen er det ikke angitt et lager med versjoner, så oppdateringer kan ikke kontrolleres.</value></data>
@@ -53,7 +53,7 @@
   <data name="App.Language.Title" xml:space="preserve"><value>Språk</value></data>
   <data name="App.Theme" xml:space="preserve"><value>Lyst eller mørkt</value></data>
   <data name="App.Theme.Dark" xml:space="preserve"><value>Mørkt</value></data>
-  <data name="App.Theme.Hint" xml:space="preserve"><value>Lyse eller mørke vinduer i Backpack. Tastene, indikatoren og musen beholder sine egne farger.</value></data>
+  <data name="App.Theme.Hint" xml:space="preserve"><value>Lyse eller mørke vinduer i Space.tools. Tastene, indikatoren og musen beholder sine egne farger.</value></data>
   <data name="App.Theme.Light" xml:space="preserve"><value>Lyst</value></data>
   <data name="App.Theme.System" xml:space="preserve"><value>System</value></data>
   <data name="App.Tray.Close" xml:space="preserve"><value>Lukking av hovedvinduet</value></data>
@@ -64,7 +64,7 @@
   <data name="App.Tray.Note" xml:space="preserve"><value>Windows bestemmer om ikonet er på oppgavelinjen eller under pilen ^.</value></data>
   <data name="App.Autostart.Title" xml:space="preserve"><value>Oppstart</value></data>
   <data name="App.Autostart" xml:space="preserve"><value>Start sammen med Windows</value></data>
-  <data name="App.Autostart.Hint" xml:space="preserve"><value>Backpack starter i varslingsområdet når du logger på Windows. Administratorrettigheter trengs ikke.</value></data>
+  <data name="App.Autostart.Hint" xml:space="preserve"><value>Space.tools starter i varslingsområdet når du logger på Windows. Administratorrettigheter trengs ikke.</value></data>
   <data name="App.Autostart.OtherCopy" xml:space="preserve"><value>Automatisk start er satt opp for en annen kopi: {0}. Slå på for å starte denne kopien i stedet.</value></data>
   <data name="App.Autostart.Missing" xml:space="preserve"><value>Automatisk start peker til en fil som ikke lenger finnes: {0}. Slå på for å starte denne kopien.</value></data>
   <data name="App.Autostart.Disabled" xml:space="preserve"><value>Slått av i Windows-listen over oppstartsapper. Slå på her for å tillate det igjen.</value></data>
@@ -143,7 +143,7 @@
   <data name="Demo.TrailFade.Title" xml:space="preserve"><value>Bleknende spor</value></data>
   <data name="Demo.TrailNone.Text" xml:space="preserve"><value>Hver ny bokstav erstatter den forrige; bare den gjeldende tasten vises.</value></data>
   <data name="Demo.TrailNone.Title" xml:space="preserve"><value>Rolig skriving</value></data>
-  <data name="Demo.WindowTitle" xml:space="preserve"><value>Backpack — eksempel</value></data>
+  <data name="Demo.WindowTitle" xml:space="preserve"><value>Space.tools — eksempel</value></data>
   <data name="Diag.BuildError" xml:space="preserve"><value>Diagnosen kunne ikke bygges: {0}</value></data>
   <data name="Diag.Checklist" xml:space="preserve"><value>1. Overlegget nederst på skjermen tar ikke fokus: skriv i Notisblokk — markøren blir i Notisblokk.
 2. Klikk på en tast i overlegget — klikket når vinduet under.
@@ -183,7 +183,7 @@ For compare: de samme trinnene; sammenlign EventsTotal og Comparator per klasse.
   <data name="Diag.Layout.NotStarted" xml:space="preserve"><value>ikke startet</value></data>
   <data name="Diag.Layout.Off" xml:space="preserve"><value>av</value></data>
   <data name="Diag.Layout.Polling" xml:space="preserve"><value>overvåkes</value></data>
-  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   avlesninger {0}: intet vindu {1}, ingen HKL {2}, Backpack-vinduer {3}; utgangsverdier {4}; vist i et vindu {5}, ved bytte {6}, skjult av innstillingen {7}</value></data>
+  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   avlesninger {0}: intet vindu {1}, ingen HKL {2}, Space.tools-vinduer {3}; utgangsverdier {4}; vist i et vindu {5}, ved bytte {6}, skjult av innstillingen {7}</value></data>
   <data name="Diag.Layout.Source" xml:space="preserve"><value>   HKL-kilde: tråd for vinduet med fokus {0}, aktivt vindu {1}, vinduets eier {2}; fokustråd ≠ vindustråd: {3}; fokus-HKL ≠ eier-HKL: {4}</value></data>
   <data name="Diag.ModeFromSettings" xml:space="preserve"><value>Modus: {0}, hovedkilde: {1}, visningstid: {2} ms (fra innstillingene)</value></data>
   <data name="Diag.ModeOverride" xml:space="preserve"><value>Modus: {0}, hovedkilde: {1}, visningstid: {2} ms (--linger-ms)</value></data>
@@ -212,7 +212,7 @@ For compare: de samme trinnene; sammenlign EventsTotal og Comparator per klasse.
   <data name="Diag.UpToUs" xml:space="preserve"><value>≤{0} µs</value></data>
   <data name="Diag.Us" xml:space="preserve"><value>{0} µs</value></data>
   <data name="Diag.Visible" xml:space="preserve"><value>synlig</value></data>
-  <data name="Diag.WindowTitle" xml:space="preserve"><value>Backpack — diagnose</value></data>
+  <data name="Diag.WindowTitle" xml:space="preserve"><value>Space.tools — diagnose</value></data>
   <data name="Dialog.Cancel" xml:space="preserve"><value>Avbryt</value></data>
   <data name="Dialog.Ok" xml:space="preserve"><value>OK</value></data>
   <data name="Draw.Clear" xml:space="preserve"><value>Fjern alt</value></data>
@@ -299,7 +299,7 @@ For compare: de samme trinnene; sammenlign EventsTotal og Comparator per klasse.
   <data name="Help.ImageZoomHint" xml:space="preserve"><value>Klikk for å forstørre</value></data>
   <data name="Help.NothingFound" xml:space="preserve"><value>Ingenting funnet</value></data>
   <data name="Help.Search" xml:space="preserve"><value>Søk i hjelpen</value></data>
-  <data name="Help.WindowTitle" xml:space="preserve"><value>Backpack-hjelp — {0}</value></data>
+  <data name="Help.WindowTitle" xml:space="preserve"><value>Space.tools-hjelp — {0}</value></data>
   <data name="Help.ZoomIn" xml:space="preserve"><value>Større tekst</value></data>
   <data name="Help.ZoomOut" xml:space="preserve"><value>Mindre tekst</value></data>
   <data name="HelpSection.Diag.Title" xml:space="preserve"><value>Kontroller</value></data>
@@ -348,7 +348,7 @@ For compare: de samme trinnene; sammenlign EventsTotal og Comparator per klasse.
   <data name="Hotkeys.Hide.Title" xml:space="preserve"><value>Hva «skjul visningen» skjuler</value></data>
   <data name="Hotkeys.Hint" xml:space="preserve"><value>Innstillinger for denne datamaskinen: import av en profil endrer dem ikke. Klikk i et felt og trykk på kombinasjonen.</value></data>
   <data name="Hotkeys.Lens" xml:space="preserve"><value>Direkte forstørrelsesglass</value></data>
-  <data name="Hotkeys.Note" xml:space="preserve"><value>F1 holder seg innenfor Backpacks vinduer. En global snarvei fanger bare sin egen kombinasjon; andre inndata blokkeres ikke. Å holde tastene nede gjentar ikke handlingen.</value></data>
+  <data name="Hotkeys.Note" xml:space="preserve"><value>F1 holder seg innenfor Space.tools vinduer. En global snarvei fanger bare sin egen kombinasjon; andre inndata blokkeres ikke. Å holde tastene nede gjentar ikke handlingen.</value></data>
   <data name="Hotkeys.NotSet" xml:space="preserve"><value>ikke angitt</value></data>
   <data name="Hotkeys.PressKeys" xml:space="preserve"><value>Trykk på en kombinasjon…</value></data>
   <data name="Hotkeys.Radial" xml:space="preserve"><value>Sirkelmeny (i tegnemodus)</value></data>
@@ -356,7 +356,7 @@ For compare: de samme trinnene; sammenlign EventsTotal og Comparator per klasse.
   <data name="Hotkeys.Screenshot" xml:space="preserve"><value>Skjermbilde (i tegnemodus)</value></data>
   <data name="Hotkeys.ScreenshotNote" xml:space="preserve"><value>Skjermbildetasten virker bare i tegnemodus, så en enkelt tast som F2 er tillatt.</value></data>
   <data name="Hotkeys.Status.Busy" xml:space="preserve"><value>Brukes av et annet program. Velg en annen kombinasjon.</value></data>
-  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Brukes allerede av en annen Backpack-handling.</value></data>
+  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Brukes allerede av en annen Space.tools-handling.</value></data>
   <data name="Hotkeys.Status.Failed" xml:space="preserve"><value>Windows registrerte ikke kombinasjonen.</value></data>
   <data name="Hotkeys.Status.Invalid" xml:space="preserve"><value>Krever Ctrl, Alt eller Win pluss en annen tast.</value></data>
   <data name="Hotkeys.Status.NotSet" xml:space="preserve"><value>Ikke angitt.</value></data>
@@ -372,7 +372,7 @@ For compare: de samme trinnene; sammenlign EventsTotal og Comparator per klasse.
   <data name="Keys.Chords" xml:space="preserve"><value>Slå sammen taster</value></data>
   <data name="Keys.Chords.AnyHeld" xml:space="preserve"><value>Vilkårlige taster holdt samtidig</value></data>
   <data name="Keys.Chords.Hint" xml:space="preserve"><value>Uavhengig av «Alle taster / Bare kombinasjoner».</value></data>
-  <data name="Keys.Chords.Limits" xml:space="preserve"><value>Backpack viser det tastaturet og Windows rapporterer. Noen kombinasjoner fanges først av Windows eller andre apper, og noen tastaturer kan ikke rapportere dem.</value></data>
+  <data name="Keys.Chords.Limits" xml:space="preserve"><value>Space.tools viser det tastaturet og Windows rapporterer. Noen kombinasjoner fanges først av Windows eller andre apper, og noen tastaturer kan ikke rapportere dem.</value></data>
   <data name="Keys.Chords.Modifiers" xml:space="preserve"><value>Med Ctrl, Alt, Shift, Win</value></data>
   <data name="Keys.Chords.Note" xml:space="preserve"><value>Taster danner en gruppe bare når de virkelig holdes sammen lenger enn terskelen; overlappende trykk ved rask skriving holdes atskilt.</value></data>
   <data name="Keys.Chords.Title" xml:space="preserve"><value>Hva som danner en kombinasjon</value></data>
@@ -456,7 +456,7 @@ For compare: de samme trinnene; sammenlign EventsTotal og Comparator per klasse.
   <data name="Mouse.SideButtons" xml:space="preserve"><value>Sideknapper</value></data>
   <data name="Mouse.SideButtons.Hidden" xml:space="preserve"><value>Skjult</value></data>
   <data name="Mouse.SideButtons.Left" xml:space="preserve"><value>Venstre</value></data>
-  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Vises: X1 (tilbake) og X2 (fremover). Knapper som musedriveren har tilordnet på nytt, når ikke Backpack som egne knapper.</value></data>
+  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Vises: X1 (tilbake) og X2 (fremover). Knapper som musedriveren har tilordnet på nytt, når ikke Space.tools som egne knapper.</value></data>
   <data name="Mouse.SideButtons.One" xml:space="preserve"><value>Én</value></data>
   <data name="Mouse.SideButtons.Right" xml:space="preserve"><value>Høyre</value></data>
   <data name="Mouse.SideButtons.Side" xml:space="preserve"><value>Side</value></data>
@@ -481,7 +481,7 @@ For compare: de samme trinnene; sammenlign EventsTotal og Comparator per klasse.
   <data name="Outcome.Baseline" xml:space="preserve"><value>startverdi husket</value></data>
   <data name="Outcome.NoForeground" xml:space="preserve"><value>ingen aktivt vindu</value></data>
   <data name="Outcome.NotStarted" xml:space="preserve"><value>ingen ennå</value></data>
-  <data name="Outcome.OwnWindow" xml:space="preserve"><value>et Backpack-vindu (telles ikke)</value></data>
+  <data name="Outcome.OwnWindow" xml:space="preserve"><value>et Space.tools-vindu (telles ikke)</value></data>
   <data name="Outcome.ShownInWindow" xml:space="preserve"><value>vist: endring i vinduet</value></data>
   <data name="Outcome.ShownWindowSwitch" xml:space="preserve"><value>vist: bytte til et vindu med et annet språk</value></data>
   <data name="Outcome.SuppressedWindowSwitch" xml:space="preserve"><value>ikke vist: bytte mellom vinduer (slått av i innstillingene)</value></data>
@@ -504,7 +504,7 @@ For compare: de samme trinnene; sammenlign EventsTotal og Comparator per klasse.
   <data name="Profile.Error.Name" xml:space="preserve"><value>Profilnavnet mangler eller er lengre enn 64 tegn.</value></data>
   <data name="Profile.Error.Newer" xml:space="preserve"><value>Profilen ble opprettet av en nyere versjon (format {0}).</value></data>
   <data name="Profile.Error.NoSettings" xml:space="preserve"><value>Profilen har ingen innstillingsdel.</value></data>
-  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Dette er ikke en Backpack-profilfil.</value></data>
+  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Dette er ikke en Space.tools-profilfil.</value></data>
   <data name="Profile.Error.NoVersion" xml:space="preserve"><value>Profilens formatversjon mangler.</value></data>
   <data name="Profile.Error.ReadFailed" xml:space="preserve"><value>Profilfilen kunne ikke leses ({0}).</value></data>
   <data name="Profile.Error.Styles" xml:space="preserve"><value>Listen «styles» er skadet eller for lang (høyst 16 stiler).</value></data>
@@ -523,8 +523,8 @@ For compare: de samme trinnene; sammenlign EventsTotal og Comparator per klasse.
   <data name="Profiles.Duplicate" xml:space="preserve"><value>Dupliser</value></data>
   <data name="Profiles.Error.Name" xml:space="preserve"><value>Skriv inn et navn på 1–64 tegn.</value></data>
   <data name="Profiles.Export" xml:space="preserve"><value>Eksporter…</value></data>
-  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>Windows-fildialoger følger Windows-temaet og -språket, ikke Backpack-innstillingene.</value></data>
-  <data name="Profiles.FileFilter" xml:space="preserve"><value>Backpack-profil</value></data>
+  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>Windows-fildialoger følger Windows-temaet og -språket, ikke Space.tools-innstillingene.</value></data>
+  <data name="Profiles.FileFilter" xml:space="preserve"><value>Space.tools-profil</value></data>
   <data name="Profiles.Import" xml:space="preserve"><value>Importer…</value></data>
   <data name="Profiles.Imported.Later" xml:space="preserve"><value>Senere</value></data>
   <data name="Profiles.Imported.Message" xml:space="preserve"><value>Profilen «{0}» ble lagt til i listen. Laste den inn nå?</value></data>
@@ -569,7 +569,7 @@ For compare: de samme trinnene; sammenlign EventsTotal og Comparator per klasse.
   <data name="Settings.Problem.Enum" xml:space="preserve"><value>{0}: «{1}» er ikke en av {2}; standardverdien brukes.</value></data>
   <data name="Settings.Problem.Integer" xml:space="preserve"><value>{0}: et heltall forventes; {1} brukes.</value></data>
   <data name="Settings.Problem.Newer" xml:space="preserve"><value>Innstillingene ble lagret av en nyere versjon (format {0}); standardinnstillingene brukes, og filen overskrives ikke.</value></data>
-  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>Filen er ikke en Backpack-innstillingsfil; standardinnstillingene brukes.</value></data>
+  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>Filen er ikke en Space.tools-innstillingsfil; standardinnstillingene brukes.</value></data>
   <data name="Settings.Problem.NotObject" xml:space="preserve"><value>Innstillingsfilen inneholder ikke et JSON-objekt; standardinnstillingene brukes.</value></data>
   <data name="Settings.Problem.NotSection" xml:space="preserve"><value>«{0}» må være et objekt; standardverdier brukes for det.</value></data>
   <data name="Settings.Problem.NoVersion" xml:space="preserve"><value>Formatversjonen for innstillingene mangler; standardinnstillingene brukes.</value></data>
@@ -582,13 +582,13 @@ For compare: de samme trinnene; sammenlign EventsTotal og Comparator per klasse.
   <data name="Settings.Problem.Unsupported" xml:space="preserve"><value>Formatversjonen for innstillinger støttes ikke: {0}; standardinnstillingene brukes.</value></data>
   <data name="Settings.ResetSection" xml:space="preserve"><value>Tilbakestill delen</value></data>
   <data name="Settings.ToTray" xml:space="preserve"><value>Minimer til varslingsområdet</value></data>
-  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Skjuler alle Backpack-vinduer; visningen fortsetter å virke. Hent dem tilbake med ikonet i varslingsområdet.</value></data>
-  <data name="Settings.WindowTitle" xml:space="preserve"><value>Backpack</value></data>
+  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Skjuler alle Space.tools-vinduer; visningen fortsetter å virke. Hent dem tilbake med ikonet i varslingsområdet.</value></data>
+  <data name="Settings.WindowTitle" xml:space="preserve"><value>Space.tools</value></data>
   <data name="Style.Error.Id" xml:space="preserve"><value>Stil-ID-en er ugyldig.</value></data>
   <data name="Style.Error.Kind" xml:space="preserve"><value>Ukjent stiltype (keycap, indicator eller mouse forventes).</value></data>
-  <data name="Style.Error.Newer" xml:space="preserve"><value>Stilen ble laget av en nyere Backpack (format {0}). Oppdater Backpack for å bruke den.</value></data>
+  <data name="Style.Error.Newer" xml:space="preserve"><value>Stilen ble laget av en nyere Space.tools (format {0}). Oppdater Space.tools for å bruke den.</value></data>
   <data name="Style.Error.NoLook" xml:space="preserve"><value>Stilen har ingen «look»-del.</value></data>
-  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Dette er ikke en Backpack-stilfil.</value></data>
+  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Dette er ikke en Space.tools-stilfil.</value></data>
   <data name="Style.Error.TooLarge" xml:space="preserve"><value>Stilfilen er for stor (mer enn 64 KB).</value></data>
   <data name="Style.ImportedName" xml:space="preserve"><value>{0} (importert)</value></data>
   <data name="Style.IndicatorAccent" xml:space="preserve"><value>Aksent</value></data>
@@ -621,7 +621,7 @@ For compare: de samme trinnene; sammenlign EventsTotal og Comparator per klasse.
   <data name="Styles.Delete.Message" xml:space="preserve"><value>Slette stilen «{0}»? Profiler som bruker den, beholder utseendet: parameterne er lagret i profilen.</value></data>
   <data name="Styles.Delete.Title" xml:space="preserve"><value>Slett stil</value></data>
   <data name="Styles.Duplicate" xml:space="preserve"><value>Dupliser</value></data>
-  <data name="Styles.FileFilter" xml:space="preserve"><value>Backpack-stil</value></data>
+  <data name="Styles.FileFilter" xml:space="preserve"><value>Space.tools-stil</value></data>
   <data name="Styles.FolderFailed" xml:space="preserve"><value>Kunne ikke åpne mappen {0}.</value></data>
   <data name="Styles.Imported.Added" xml:space="preserve"><value>Stilen «{0}» ble lagt til i katalogen.</value></data>
   <data name="Styles.Imported.OtherKind" xml:space="preserve"><value>Stilen «{0}» ble lagt til i katalogen for et annet element (taster, indikator eller mus).</value></data>
@@ -650,28 +650,28 @@ For compare: de samme trinnene; sammenlign EventsTotal og Comparator per klasse.
   <data name="Styles.Status.Modified" xml:space="preserve"><value>Basert på {0} • endret. Lagre den som egen stil, eller gjenopprett originalen.</value></data>
   <data name="Styles.Status.Selected" xml:space="preserve"><value>Valgt: {0}.</value></data>
   <data name="Tray.CombosOnly" xml:space="preserve"><value>Bare kombinasjoner</value></data>
-  <data name="Tray.Exit" xml:space="preserve"><value>Avslutt Backpack</value></data>
+  <data name="Tray.Exit" xml:space="preserve"><value>Avslutt Space.tools</value></data>
   <data name="Tray.FirstHide.Exit" xml:space="preserve"><value>Avslutt i stedet</value></data>
   <data name="Tray.FirstHide.Message" xml:space="preserve"><value>Vinduet er skjult; visningen fortsetter å virke.
 
-Backpack-ikonet er i varslingsområdet på oppgavelinjen. Windows kan legge det blant de skjulte ikonene (pilen ^).
+Space.tools-ikonet er i varslingsområdet på oppgavelinjen. Windows kan legge det blant de skjulte ikonene (pilen ^).
 
-Klikk på ikonet for å hente vinduene tilbake. Høyreklikk for raske brytere og «Avslutt Backpack».
+Klikk på ikonet for å hente vinduene tilbake. Høyreklikk for raske brytere og «Avslutt Space.tools».
 
 Du kan la × avslutte i stedet under Innstillinger → Program.</value></data>
   <data name="Tray.FirstHide.Ok" xml:space="preserve"><value>Skjønner</value></data>
-  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>Backpack kjører fortsatt</value></data>
+  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>Space.tools kjører fortsatt</value></data>
   <data name="Tray.Help" xml:space="preserve"><value>Hjelp</value></data>
   <data name="Tray.LayoutIndicator" xml:space="preserve"><value>Oppsettsindikator</value></data>
   <data name="Tray.MouseCircle" xml:space="preserve"><value>Klikksirkel ved pekeren</value></data>
   <data name="Tray.MouseIcon" xml:space="preserve"><value>Museikon ved pekeren</value></data>
   <data name="Tray.MouseInRow" xml:space="preserve"><value>Museknapper i raden</value></data>
-  <data name="Tray.OpenSettings" xml:space="preserve"><value>Åpne Backpack</value></data>
+  <data name="Tray.OpenSettings" xml:space="preserve"><value>Åpne Space.tools</value></data>
   <data name="Tray.Profile" xml:space="preserve"><value>Profil: {0}</value></data>
   <data name="Tray.ShowOverlay" xml:space="preserve"><value>Vis visningen</value></data>
-  <data name="Tray.ShowWindows" xml:space="preserve"><value>Vis Backpack-vinduer</value></data>
-  <data name="Tray.Tooltip" xml:space="preserve"><value>Backpack</value></data>
-  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Backpack — visningen er skjult</value></data>
+  <data name="Tray.ShowWindows" xml:space="preserve"><value>Vis Space.tools-vinduer</value></data>
+  <data name="Tray.Tooltip" xml:space="preserve"><value>Space.tools</value></data>
+  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Space.tools — visningen er skjult</value></data>
   <data name="Unit.Ms" xml:space="preserve"><value>ms</value></data>
   <data name="Unit.Sec" xml:space="preserve"><value>s</value></data>
   <data name="Update.Available" xml:space="preserve"><value>Versjon {0} er tilgjengelig.</value></data>
@@ -683,7 +683,7 @@ Du kan la × avslutte i stedet under Innstillinger → Program.</value></data>
   <data name="Update.RateLimited" xml:space="preserve"><value>GitHub begrenset antallet forespørsler. Prøv igjen senere.</value></data>
   <data name="Update.Timeout" xml:space="preserve"><value>GitHub svarte ikke i tide.</value></data>
   <data name="Update.UpToDate" xml:space="preserve"><value>Du har den nyeste versjonen for denne kanalen.</value></data>
-  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Vindustemaet er nå Backpack Emerald. Tilbake til forrige utseende: Appinnstillinger → Fargetema → Klassisk.</value></data>
+  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Vindustemaet er nå Safir. Tilbake til forrige utseende: Appinnstillinger → Fargetema → Klassisk.</value></data>
   <data name="Note.PrivacyFailed" xml:space="preserve"><value>Dynamisk personvern kunne ikke overvåke inndatafokus ({0}, feil {1}); tastevisningen forblir skjult mens personvern er på.</value></data>
   <data name="Privacy.Status.Password" xml:space="preserve"><value>Beskyttet felt</value></data>
   <data name="Privacy.Status.BlockedApp" xml:space="preserve"><value>Skjult for denne appen</value></data>
@@ -727,7 +727,7 @@ Du kan la × avslutte i stedet under Innstillinger → Program.</value></data>
   <data name="Draw.Markers.Size" xml:space="preserve"><value>Merkestørrelse</value></data>
   <data name="Draw.Markers.Note" xml:space="preserve"><value>Klikk for å plassere neste nummer, dra for å flytte det. Angre holder nummereringen konsekvent.</value></data>
   <data name="App.Palette.Title" xml:space="preserve"><value>Fargetema</value></data>
-  <data name="App.Palette.Hint" xml:space="preserve"><value>Farger i Backpack-vinduene. Uavhengig av lys eller mørk modus og av verktøyenes stiler (taster, Fokus-ramme).</value></data>
+  <data name="App.Palette.Hint" xml:space="preserve"><value>Farger i Space.tools-vinduene. Uavhengig av lys eller mørk modus og av verktøyenes stiler (taster, Fokus-ramme).</value></data>
   <data name="App.Palette" xml:space="preserve"><value>Farger</value></data>
   <data name="App.ReducedMotion" xml:space="preserve"><value>Reduser bevegelse</value></data>
   <data name="App.ReducedMotionHint" xml:space="preserve"><value>Demoen på Start spilles ikke av av seg selv.</value></data>
@@ -754,23 +754,23 @@ Du kan la × avslutte i stedet under Innstillinger → Program.</value></data>
   <data name="Commands.Category.Drawing" xml:space="preserve"><value>Tegning</value></data>
   <data name="Commands.Category.Settings" xml:space="preserve"><value>Åpne innstillinger</value></data>
   <data name="Commands.Category.Plugins" xml:space="preserve"><value>Programtillegg</value></data>
-  <data name="Commands.AppOpen" xml:space="preserve"><value>Åpne Backpack</value></data>
+  <data name="Commands.AppOpen" xml:space="preserve"><value>Åpne Space.tools</value></data>
   <data name="Commands.ProfileNext" xml:space="preserve"><value>Last inn neste profil</value></data>
   <data name="Commands.Drawing" xml:space="preserve"><value>Tegning</value></data>
   <data name="Commands.MarkersReset" xml:space="preserve"><value>Tilbakestill nummereringen</value></data>
   <data name="Commands.Scope.Global" xml:space="preserve"><value>global</value></data>
-  <data name="Commands.Scope.Local" xml:space="preserve"><value>i Backpack-vinduer</value></data>
+  <data name="Commands.Scope.Local" xml:space="preserve"><value>i Space.tools-vinduer</value></data>
   <data name="Commands.Scope.Tool" xml:space="preserve"><value>bare i verktøyet</value></data>
   <data name="Commands.LocalOnly" xml:space="preserve"><value>fast</value></data>
   <data name="Commands.Rules.Title" xml:space="preserve"><value>Regler</value></data>
   <data name="Commands.Rules" xml:space="preserve"><value>Globale snarveier krever Ctrl, Alt eller Win. Verktøysnarveier virker bare mens verktøyet er aktivt (der er F2–F24 alene tillatt). Å holde nede en tast gjentar ikke en kommando; en snarvei hopper aldri over en bekreftelse.</value></data>
   <data name="Plugins.BuiltIn.Title" xml:space="preserve"><value>Innebygde verktøy</value></data>
-  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>Taster og musen ved pekeren er en del av Backpack; alt annet er programtillegg.</value></data>
+  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>Taster og musen ved pekeren er en del av Space.tools; alt annet er programtillegg.</value></data>
   <data name="Plugins.On" xml:space="preserve"><value>på</value></data>
   <data name="Plugins.Off" xml:space="preserve"><value>av</value></data>
   <data name="Plugins.External.Title" xml:space="preserve"><value>Eksterne programtillegg</value></data>
   <data name="Plugins.External.Hint" xml:space="preserve"><value>Stjernen viser et programtillegg i sidemenyen. Den slår ikke tillegget på og fjerner det ikke.</value></data>
-  <data name="Plugins.TrustNote" xml:space="preserve"><value>Et programtillegg er et program som kjører med brukerrettighetene dine i en egen prosess. Backpack begrenser hva det sender til tillegget (ingen skjulte inndata, ikke feltinnhold, ikke skjermen), men kan ikke beskytte deg mot skadelig kode. Slå bare på programtillegg fra en kilde du stoler på.</value></data>
+  <data name="Plugins.TrustNote" xml:space="preserve"><value>Et programtillegg er et program som kjører med brukerrettighetene dine i en egen prosess. Space.tools begrenser hva det sender til tillegget (ingen skjulte inndata, ikke feltinnhold, ikke skjermen), men kan ikke beskytte deg mot skadelig kode. Slå bare på programtillegg fra en kilde du stoler på.</value></data>
   <data name="Plugins.SafeMode" xml:space="preserve"><value>Sikker oppstart: programtillegg startes ikke i denne økten (--no-plugins).</value></data>
   <data name="Plugins.Favorite" xml:space="preserve"><value>I menyen</value></data>
   <data name="Plugins.Details" xml:space="preserve"><value>Detaljer</value></data>
@@ -779,12 +779,12 @@ Du kan la × avslutte i stedet under Innstillinger → Program.</value></data>
   <data name="Plugins.Remove" xml:space="preserve"><value>Fjern</value></data>
   <data name="Plugins.Update" xml:space="preserve"><value>Oppdater fra en fil</value></data>
   <data name="Plugins.Import" xml:space="preserve"><value>Importer et programtillegg</value></data>
-  <data name="Plugins.FileFilter" xml:space="preserve"><value>Backpack-programtillegg</value></data>
+  <data name="Plugins.FileFilter" xml:space="preserve"><value>Space.tools-programtillegg</value></data>
   <data name="Plugins.Imported" xml:space="preserve"><value>«{0}» er installert og slått av. Åpne det for å se gjennom detaljene og slå det på.</value></data>
   <data name="Plugins.Updated" xml:space="preserve"><value>«{0}» ble oppdatert fra {1} til {2} og er slått av til du slår det på igjen.</value></data>
   <data name="Plugins.ImportFailed" xml:space="preserve"><value>Pakken ble ikke installert:</value></data>
   <data name="Plugins.Trust.Title" xml:space="preserve"><value>Slå på et programtillegg</value></data>
-  <data name="Plugins.Trust.Message" xml:space="preserve"><value>«{0}» fra {1} er et program. Det kjører i en egen prosess med brukerrettighetene dine. Backpack kan ikke beskytte deg mot skadelig kode i et programtillegg. Slå det bare på hvis du stoler på kilden.</value></data>
+  <data name="Plugins.Trust.Message" xml:space="preserve"><value>«{0}» fra {1} er et program. Det kjører i en egen prosess med brukerrettighetene dine. Space.tools kan ikke beskytte deg mot skadelig kode i et programtillegg. Slå det bare på hvis du stoler på kilden.</value></data>
   <data name="Plugins.Trust.Yes" xml:space="preserve"><value>Jeg stoler på det, slå på</value></data>
   <data name="Plugins.Remove.Title" xml:space="preserve"><value>Fjern et programtillegg</value></data>
   <data name="Plugins.Remove.Message" xml:space="preserve"><value>Fjerne «{0}» og innstillingene?</value></data>
@@ -826,7 +826,7 @@ Du kan la × avslutte i stedet under Innstillinger → Program.</value></data>
   <data name="App.More.Title" xml:space="preserve"><value>Mer i denne delen</value></data>
   <data name="App.More.Hint" xml:space="preserve"><value>Disse sidene finnes også i menyen til venstre, under Appinnstillinger.</value></data>
   <data name="Material.Title" xml:space="preserve"><value>Vindusmateriale</value></data>
-  <data name="Material.Hint" xml:space="preserve"><value>Gjelder alle Backpack-vinduer: selve vinduet, sidepanelet, kort, menyer og dialogbokser. Tekst og kontroller forblir alltid ugjennomsiktige.</value></data>
+  <data name="Material.Hint" xml:space="preserve"><value>Gjelder alle Space.tools-vinduer: selve vinduet, sidepanelet, kort, menyer og dialogbokser. Tekst og kontroller forblir alltid ugjennomsiktige.</value></data>
   <data name="Material.Kind" xml:space="preserve"><value>Materiale</value></data>
   <data name="Material.Opaque" xml:space="preserve"><value>Ugjennomsiktig</value></data>
   <data name="Material.Mica" xml:space="preserve"><value>Mica</value></data>
@@ -839,7 +839,7 @@ Du kan la × avslutte i stedet under Innstillinger → Program.</value></data>
   <data name="Material.Active" xml:space="preserve"><value>I bruk nå: {0}.</value></data>
   <data name="Material.Fallback.NotSupported" xml:space="preserve"><value>Mica og Akryl krever Windows 11 versjon 22H2 eller nyere. På denne datamaskinen brukes det ugjennomsiktige utseendet.</value></data>
   <data name="Material.Fallback.TransparencyOff" xml:space="preserve"><value>Gjennomsiktighetseffekter er slått av i Windows (Personalisering → Farger). Det ugjennomsiktige utseendet brukes til du slår dem på.</value></data>
-  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>Høy kontrast er på: Backpack bruker ugjennomsiktige flater og ingen glød.</value></data>
+  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>Høy kontrast er på: Space.tools bruker ugjennomsiktige flater og ingen glød.</value></data>
   <data name="Material.Note" xml:space="preserve"><value>Menyer og verktøytips er egne hurtigvinduer; Windows gir dem ikke systemmaterialet, så de har tett fyll.</value></data>
   <data name="Glow.Title" xml:space="preserve"><value>Aksentglød</value></data>
   <data name="Glow.Enable" xml:space="preserve"><value>Glød rundt aksentelementer</value></data>
@@ -848,7 +848,7 @@ Du kan la × avslutte i stedet under Innstillinger → Program.</value></data>
   <data name="Glow.Intensity" xml:space="preserve"><value>Glødens styrke</value></data>
   <data name="Fonts.Ui.Title" xml:space="preserve"><value>Skrift for overskrifter</value></data>
   <data name="Fonts.Ui" xml:space="preserve"><value>Overskrifter og programnavn</value></data>
-  <data name="Fonts.UiHint" xml:space="preserve"><value>Side- og kortoverskrifter og navnet «Backpack». All annen tekst holdes i standardskriften for lesbarhetens skyld. Lagres i profilen.</value></data>
+  <data name="Fonts.UiHint" xml:space="preserve"><value>Side- og kortoverskrifter og navnet «Space.tools». All annen tekst holdes i standardskriften for lesbarhetens skyld. Lagres i profilen.</value></data>
   <data name="Fonts.UiNote" xml:space="preserve"><value>Begge skriftene er innebygd og ikke installert i Windows.</value></data>
   <data name="Fonts.Keycap.Title" xml:space="preserve"><value>Skrift for taster</value></data>
   <data name="Fonts.Keycap" xml:space="preserve"><value>Skrift for tasteetiketter</value></data>
@@ -936,7 +936,7 @@ Du kan la × avslutte i stedet under Innstillinger → Program.</value></data>
   <data name="Plugins.Command.Hold" xml:space="preserve"><value>Virker mens den holdes nede</value></data>
   <data name="Plugins.Command.Off" xml:space="preserve"><value>Tilgjengelig etter at programtillegget er slått på.</value></data>
   <data name="Plugins.Bundled.Title" xml:space="preserve"><value>Programtillegg fra skaperen som ikke er installert</value></data>
-  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>De følger med Backpack. Et programtillegg du har fjernet, legges ikke til igjen av seg selv; legg det til her. Innstillinger og snarveier fra de tidligere innebygde verktøyene overføres. Slå deretter på hvert av dem — Backpack ber deg først bekrefte at du stoler på dem.</value></data>
+  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>De følger med Space.tools. Et programtillegg du har fjernet, legges ikke til igjen av seg selv; legg det til her. Innstillinger og snarveier fra de tidligere innebygde verktøyene overføres. Slå deretter på hvert av dem — Space.tools ber deg først bekrefte at du stoler på dem.</value></data>
   <data name="Plugins.Bundled.Import" xml:space="preserve"><value>Legg til igjen</value></data>
   <data name="Plugins.Bundled.Done" xml:space="preserve"><value>Lagt til: {0}. Slå på programtilleggene på kortene deres.</value></data>
   <data name="Draw.OpacityValue" xml:space="preserve"><value>Dekkevne: {0} %</value></data>
@@ -953,8 +953,8 @@ Du kan la × avslutte i stedet under Innstillinger → Program.</value></data>
   <data name="Labels.SizeHint" xml:space="preserve"><value>Andel av etikettens standardstørrelse.</value></data>
   <data name="Labels.OffsetX" xml:space="preserve"><value>Vannrett forskyvning</value></data>
   <data name="Labels.OffsetY" xml:space="preserve"><value>Loddrett forskyvning</value></data>
-  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>forstørrelsesglass tegnet av Backpack (ingen skjermbilder sendes til programtillegget)</value></data>
-  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>demping rundt et område, tegnet av Backpack</value></data>
+  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>forstørrelsesglass tegnet av Space.tools (ingen skjermbilder sendes til programtillegget)</value></data>
+  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>demping rundt et område, tegnet av Space.tools</value></data>
   <data name="Labels.MainSize" xml:space="preserve"><value>Størrelse på hovedetikett</value></data>
   <data name="Labels.MainSizeHint" xml:space="preserve"><value>Andel av etikettens standardstørrelse; i modus med to etiketter er hovedbokstaven litt mindre.</value></data>
   <data name="Labels.OffsetHint" xml:space="preserve"><value>Fra det trygge punktet i det valgte hjørnet; positive verdier flytter mot midten av tasteflaten.</value></data>
@@ -968,7 +968,7 @@ Du kan la × avslutte i stedet under Innstillinger → Program.</value></data>
   <data name="Surface.LiquidGlass" xml:space="preserve"><value>Liquid Glass</value></data>
   <data name="Surface.Neon" xml:space="preserve"><value>Backpack Neon</value></data>
   <data name="Surface.Standard.Hint" xml:space="preserve"><value>Rolige kort med myke nøytrale kanter.</value></data>
-  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Glasskort med et høylys og lyse gradientkanter. Dette er Backpack-utseendet, ikke en Windows-systemeffekt; med Mica eller Akryl skinner materialet gjennom.</value></data>
+  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Glasskort med et høylys og lyse gradientkanter. Dette er Space.tools-utseendet, ikke en Windows-systemeffekt; med Mica eller Akryl skinner materialet gjennom.</value></data>
   <data name="Surface.Neon.Hint" xml:space="preserve"><value>Den mørkeste basen, tynne kanter i temaets glødfarge og en myk glød på aktive elementer. Kortene forblir rolige, feltene tydeligere, markeringen er klarest. Teksten gløder ikke.</value></data>
   <data name="Surface.HighContrast" xml:space="preserve"><value>Høy kontrast er på: standardstilen brukes til den slås av.</value></data>
   <data name="Backdrop.Kind" xml:space="preserve"><value>Materiale</value></data>
@@ -990,10 +990,10 @@ Du kan la × avslutte i stedet under Innstillinger → Program.</value></data>
   <data name="IndicatorStyle.Hint" xml:space="preserve"><value>Utseendet som programtillegget Oppsettsindikator bruker når Utseende er satt til «Indikatorstil». Når og hvor den vises, stilles inn på siden til programtillegget.</value></data>
   <data name="App.Shot.Hint" xml:space="preserve"><value>Skjermbilder tatt på tegnelerretet lagres her.</value></data>
   <data name="Plugins.Creator" xml:space="preserve"><value>Fra skaperen</value></data>
-  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Levert med denne versjonen av Backpack: den installerte pakken samsvarer med leveringsindeksen etter SHA-256-kontrollsummen. Dette er ikke en kryptografisk utgiversignatur.</value></data>
+  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Levert med denne versjonen av Space.tools: den installerte pakken samsvarer med leveringsindeksen etter SHA-256-kontrollsummen. Dette er ikke en kryptografisk utgiversignatur.</value></data>
   <data name="Note.ToolsArePlugins" xml:space="preserve"><value>Tegning og oppsettsindikatoren er nå programtillegg: {0}. Innstillingene og snarveiene dine er overført. De forblir av til du slår dem på under Programtillegg.</value></data>
-  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>tegnelerret tegnet av Backpack (programtillegget får verken tegninger eller skjermbilder)</value></data>
-  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>indikator over skjermen tegnet av Backpack</value></data>
+  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>tegnelerret tegnet av Space.tools (programtillegget får verken tegninger eller skjermbilder)</value></data>
+  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>indikator over skjermen tegnet av Space.tools</value></data>
   <data name="Plugins.Cap.input.layout" xml:space="preserve"><value>endringer i tastaturoppsett (ingen tastetrykk)</value></data>
   <data name="Plugins.Display.Title" xml:space="preserve"><value>Visning</value></data>
   <data name="Plugins.Symbol" xml:space="preserve"><value>Ikon</value></data>
@@ -1025,5 +1025,9 @@ Du kan la × avslutte i stedet under Innstillinger → Program.</value></data>
   <data name="Snapshot.Button.Replace" xml:space="preserve"><value>Erstatt: fang et nytt område</value></data>
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Skjul (klippet blir i minnet)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Slett klippet</value></data>
-  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>klipp av et skjermområde tegnet av Backpack (tillegget får ikke bildet)</value></data>
+  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>klipp av et skjermområde tegnet av Space.tools (tillegget får ikke bildet)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>Programikon</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>I vinduene, menyen og på programmets snarveier.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>Farge</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Svart-hvitt</value></data>
 </root>

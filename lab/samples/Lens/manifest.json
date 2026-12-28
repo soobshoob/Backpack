@@ -46,7 +46,7 @@
   },
   "author": "Backpack",
   "symbol": "scan-search",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "sdk": "1.1",
   "entry": "lib/Lens.dll",
   "type": "Lens.LensPlugin",
@@ -453,9 +453,10 @@
         "lt": "Rėmelio spalva",
         "el": "Χρώμα περιγράμματος"
       },
-      "default": "#31C99A",
+      "default": "#568CFF",
       "previousDefaults": [
-        "#D4D4D4"
+        "#D4D4D4",
+        "#31C99A"
       ]
     },
     {

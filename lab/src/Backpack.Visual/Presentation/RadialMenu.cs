@@ -63,7 +63,7 @@ public sealed class RadialMenu : Canvas
     private static readonly Brush IdleFill = Frozen(Color.FromArgb(0xF0, 0x1E, 0x22, 0x21));
     private static readonly Brush HoverFill = Frozen(Color.FromArgb(0xFF, 0x2E, 0x35, 0x33));
     private static readonly Brush SelectedFill = Frozen(Color.FromArgb(0xFF, 0x0B, 0x6B, 0x4D));
-    private static readonly Brush FocusRing = Frozen(Color.FromRgb(0x31, 0xC9, 0x9A));
+    private static readonly Brush FocusRing = Frozen(Color.FromRgb(0x56, 0x8C, 0xFF));
     private static readonly Brush Edge = Frozen(Color.FromArgb(0x50, 0xFF, 0xFF, 0xFF));
     private static readonly Brush Ink = Frozen(Color.FromRgb(0xF2, 0xF5, 0xF3));
 

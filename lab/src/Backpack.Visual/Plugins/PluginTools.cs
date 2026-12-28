@@ -119,7 +119,7 @@ public static partial class PluginToolParser
                 (string?)o[key] is { } s && allowed.Contains(s) ? s : fallback;
             var r = new DrawRequest(
                 One(msg, "tool", "smartpen", DrawToolNames),
-                Color(msg, "color", "#00FF9C"),
+                Color(msg, "color", "#3D9BFF"),
                 Num(msg, "thickness", 4, 1, 40),
                 One(msg, "dash", "solid", "solid", "dashed", "dotted"),
                 (int)Num(msg, "fadeSec", 0, 0, 120),

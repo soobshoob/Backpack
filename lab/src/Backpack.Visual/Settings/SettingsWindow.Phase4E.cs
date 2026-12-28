@@ -32,7 +32,9 @@ public sealed partial class SettingsWindow
             _ui.Row(Loc.T("App.Palette"), null, _ui.Segmented(Math.Max(0, palettes.ToList().FindIndex(x => x.Id == p.ColorTheme)), palettes.Select(x => Loc.T(x.NameKey)).ToArray(),
                 i => SetPrefs4(x => x with { ColorTheme = palettes[i].Id }))),
             _ui.Row(Loc.T("App.Theme"), Loc.T("App.Theme.Hint"), _ui.Segmented((int)p.Theme, [Loc.T("App.Theme.System"), Loc.T("App.Theme.Light"), Loc.T("App.Theme.Dark")],
-                i => SetPrefs(x => x with { Theme = (UiThemeMode)i })))));
+                i => SetPrefs(x => x with { Theme = (UiThemeMode)i }))),
+            _ui.Row(Loc.T("App.Icon"), Loc.T("App.Icon.Hint"), _ui.Segmented(p.MonoIcon ? 1 : 0, [Loc.T("App.Icon.Color"), Loc.T("App.Icon.Mono")],
+                i => SetPrefs4(x => x with { MonoIcon = i == 1 })))));
 
         var m = p.MaterialOrDefault;
 

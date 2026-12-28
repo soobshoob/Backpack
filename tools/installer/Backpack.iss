@@ -28,20 +28,20 @@
 
 [Setup]
 AppId={{E35DC09A-A4B5-40CC-9F2C-4EEB4E73E264}
-AppName=Backpack
+AppName=Space.tools (Backpack)
 AppVersion={#AppVersion}
-AppVerName=Backpack {#AppVersion}
+AppVerName=Space.tools (Backpack) {#AppVersion}
 AppPublisher=soobshoob
 AppPublisherURL=https://github.com/soobshoob/Backpack
 AppSupportURL=https://github.com/soobshoob/Backpack/issues
 AppUpdatesURL=https://github.com/soobshoob/Backpack/releases
 AppCopyright=Copyright soobshoob
 VersionInfoVersion={#AppVersionNumeric}
-VersionInfoProductName=Backpack
+VersionInfoProductName=Space.tools (Backpack)
 VersionInfoProductTextVersion={#AppVersion}
-VersionInfoDescription=Backpack {#AppVersion} Setup
+VersionInfoDescription=Space.tools {#AppVersion} Setup
 DefaultDirName={autopf}\Backpack
-DefaultGroupName=Backpack
+DefaultGroupName=Space.tools
 DisableProgramGroupPage=yes
 DisableDirPage=auto
 PrivilegesRequired=lowest
@@ -53,7 +53,7 @@ OutputDir={#OutputDir}
 OutputBaseFilename=Backpack-{#AppVersion}-win-x64-setup
 SetupIconFile={#RepoRoot}\lab\src\Backpack.App\Assets\Backpack.ico
 UninstallDisplayIcon={app}\Backpack.exe
-UninstallDisplayName=Backpack
+UninstallDisplayName=Space.tools (Backpack)
 LicenseFile={#SourceDir}\LICENSE.txt
 Compression=lzma2/max
 SolidCompression=yes
@@ -74,16 +74,19 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 ; Поставляемые плагины и их исходники — ровно этой версии (индекс bundled.json); пакеты прежних версий не остаются.
 Type: filesandordirs; Name: "{app}\Plugins"
 Type: filesandordirs; Name: "{app}\Samples"
+; Ярлыки под прежним именем (до 0.5.0): программа теперь называется Space.tools.
+Type: files; Name: "{autoprograms}\Backpack.lnk"
+Type: files; Name: "{autodesktop}\Backpack.lnk"
 
 [Files]
 Source: "{#SourceDir}\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Icons]
-Name: "{autoprograms}\Backpack"; Filename: "{app}\Backpack.exe"
-Name: "{autodesktop}\Backpack"; Filename: "{app}\Backpack.exe"; Tasks: desktopicon
+Name: "{autoprograms}\Space.tools"; Filename: "{app}\Backpack.exe"
+Name: "{autodesktop}\Space.tools"; Filename: "{app}\Backpack.exe"; Tasks: desktopicon
 
 [Run]
-Filename: "{app}\Backpack.exe"; Description: "{cm:LaunchProgram,Backpack}"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\Backpack.exe"; Description: "{cm:LaunchProgram,Space.tools}"; Flags: nowait postinstall skipifsilent
 
 [Code]
 const

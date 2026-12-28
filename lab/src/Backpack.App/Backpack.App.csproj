@@ -7,7 +7,7 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <!-- Один исполняемый файл для пользователя и стенда: инструменты стенда включаются только параметром lab (см. LabOptions). -->
     <AssemblyName>Backpack</AssemblyName>
-    <Title>Backpack</Title>
+    <Title>Space.tools (Backpack)</Title>
     <!-- NotifyIcon для значка в области уведомлений; типы WinForms подключаются только явно (без глобального using). -->
     <UseWindowsForms>true</UseWindowsForms>
     <!-- WFO0003 рассчитан на WinForms-приложения; это WPF-приложение, DPI (PerMonitorV2) задаётся манифестом. -->

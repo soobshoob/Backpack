@@ -27,7 +27,7 @@ public static class PluginPreviews
                 var v = values();
                 return new CursorZoomSettings(true, CursorZoomMode.Always, N(v, "zoom", 1.5), N(v, "size", 220),
                     S(v, "shape", "circle") == "circle" ? CursorZoomShape.Circle : CursorZoomShape.RoundedRect, 50,
-                    N(v, "borderWidth", 2), S(v, "borderColor", "#31C99A"), B(v, "shadow", true));
+                    N(v, "borderWidth", 2), S(v, "borderColor", "#568CFF"), B(v, "shadow", true));
             }, animate),
             "magnifier.region" => LivePreview.Focus(() =>
             {
@@ -46,7 +46,7 @@ public static class PluginPreviews
             {
                 var v = values();
                 double total = (N(v, "minutes", 5) * 60) + N(v, "seconds", 0);
-                return (Math.Max(1, total), N(v, "fontSize", 40), N(v, "opacity", 90) / 100, S(v, "accent", "#31C99A"), B(v, "progress", true));
+                return (Math.Max(1, total), N(v, "fontSize", 40), N(v, "opacity", 90) / 100, S(v, "accent", "#568CFF"), B(v, "progress", true));
             }, animate),
             _ => null,
         };

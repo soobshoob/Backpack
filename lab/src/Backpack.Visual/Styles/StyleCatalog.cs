@@ -58,6 +58,8 @@ public static class BuiltInStyles
 
     private static readonly Dictionary<string, Func<string>> Names = new()
     {
+        [BrandStyles.SpaceKeycapId] = () => BrandStyles.SpaceName,
+        [BrandStyles.SpaceMouseId] = () => BrandStyles.SpaceName,
         [BrandStyles.KeycapId] = () => BrandStyles.Name,
         [BrandStyles.MouseId] = () => BrandStyles.Name,
         ["backpack.lowprofile.classic"] = () => Loc.T("Style.LowProfileClassic"),
@@ -99,6 +101,7 @@ public static class BuiltInStyles
 
         return
         [
+            K(BrandStyles.SpaceKeycapId, BrandStyles.SpaceKeycap),
             K(BrandStyles.KeycapId, BrandStyles.Keycap),
             K("backpack.lowprofile.classic", d),
             K("backpack.lowprofile.graphite", d with
@@ -154,6 +157,7 @@ public static class BuiltInStyles
             I("backpack.indicator.accent", new IndicatorVisual(C("#2563EBF0"), White, C("#FFFFFF40"), 1, 0.35, 36)),
             I("backpack.indicator.outline", new IndicatorVisual(C("#0000004D"), White, White, 2, 1, 36)),
 
+            M(BrandStyles.SpaceMouseId, BrandStyles.SpaceMouse),
             M(BrandStyles.MouseId, BrandStyles.Mouse),
             M("backpack.mouse.outline-light", dm),
             M("backpack.mouse.outline-dark", dm with { IconForeground = C("#111111"), IconBackground = C("#FFFFFFCC"), IconAccent = C("#2563EB") }),

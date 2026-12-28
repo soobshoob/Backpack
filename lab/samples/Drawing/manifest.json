@@ -46,7 +46,7 @@
   },
   "author": "Backpack",
   "symbol": "pen-tool",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "sdk": "1.2",
   "entry": "lib/Drawing.dll",
   "type": "Drawing.DrawingPlugin",
@@ -874,7 +874,10 @@
         "lt": "Spalva",
         "el": "Χρώμα"
       },
-      "default": "#00FF9C"
+      "default": "#3D9BFF",
+      "previousDefaults": [
+        "#00FF9C"
+      ]
     },
     {
       "key": "thickness",

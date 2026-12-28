@@ -183,7 +183,7 @@ public class Phase4ATests
         Assert.Equal(0x087F5Bu, e["Ko.AccentBrush"]);
         Assert.Equal(0x31C99Au, e["Ko.GlowBrush"]);
         Assert.Equal(0xF2F5F3u, e["Ko.TextBrush"]);
-        Assert.Equal("emerald", UiPalettes.DefaultId);
+        Assert.Equal("sapphire", UiPalettes.DefaultId); // 0.5.0: общий синий семьи Space
     }
 
     [Fact]
@@ -219,7 +219,7 @@ public class Phase4ATests
     }
 
     [Fact]
-    public void App_preferences_v2_migrate_to_v3_with_emerald_and_new_sections_round_trip()
+    public void App_preferences_v2_migrate_to_the_default_palette_and_new_sections_round_trip()
     {
         string dir = Path.Combine(Path.GetTempPath(), "bp-test-" + Guid.NewGuid().ToString("N")[..8]);
         Directory.CreateDirectory(dir);
@@ -229,7 +229,7 @@ public class Phase4ATests
             File.WriteAllText(path, """{"format":"backpack-app","formatVersion":2,"language":"uk","theme":"dark"}""");
             var store = AppPreferencesStore.Load(path);
             Assert.Equal(2, store.LoadedVersion);
-            Assert.Equal("emerald", store.Current.ColorTheme);
+            Assert.Equal(UiPalettes.DefaultId, store.Current.ColorTheme);
             Assert.Equal(UiThemeMode.Dark, store.Current.Theme); // светлая/тёмная — отдельная настройка, сохраняется
 
             var p = store.Current with

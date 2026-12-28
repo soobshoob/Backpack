@@ -144,7 +144,7 @@ public sealed class FocusEditWindow : InteractiveOverlayWindow
     private const double Grip = 14;
     private readonly Canvas _canvas = new() { Background = new SolidColorBrush(Color.FromArgb(0x01, 0, 0, 0)) };
     private readonly Rectangle _box = new() { Stroke = Brushes.White, StrokeThickness = 2, StrokeDashArray = [4, 3], Fill = new SolidColorBrush(Color.FromArgb(0x10, 0xFF, 0xFF, 0xFF)) };
-    private readonly Rectangle _src = new() { Stroke = new SolidColorBrush(Color.FromRgb(0x31, 0xC9, 0x9A)), StrokeThickness = 1.5, StrokeDashArray = [2, 2] };
+    private readonly Rectangle _src = new() { Stroke = new SolidColorBrush(Color.FromRgb(0x56, 0x8C, 0xFF)), StrokeThickness = 1.5, StrokeDashArray = [2, 2] };
     private readonly TextBlock _hint = new() { Foreground = Brushes.White, FontSize = 14, Padding = new Thickness(10, 6, 10, 6), Background = new SolidColorBrush(Color.FromArgb(0xCC, 0x11, 0x15, 0x13)) };
     private Point _down;
     private string? _drag;
@@ -511,7 +511,7 @@ public sealed class FocusController : IDisposable
         _source ??= new SourceOutline();
         // Масштаб — того монитора, где источник (он может быть на другом мониторе, чем линза, с другим DPI).
         var at = MonitorResolver.UnderCursor(_monitors(), (rect.Left + (rect.Width / 2), rect.Top + (rect.Height / 2))) ?? _monitor;
-        _source.Place(rect, at.Scale, color ?? "#31C99A");
+        _source.Place(rect, at.Scale, color ?? "#568CFF");
         if (!_source.IsVisible)
         {
             _source.Show();

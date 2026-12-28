@@ -21,7 +21,7 @@ Opens from “App settings” → “Checks” → “Diagnostics window” → 
 | Export aggregated JSON… | a file with counters and delays only |
 | Freeze UI for 3 s | an overload check; capture keeps working |
 | Reset state | treats all keys as released |
-| Minimize to tray | hides the Backpack windows |
+| Minimize to tray | hides the Space.tools windows |
 | Exit | quit completely |
 
 The manual check list is at the bottom; the button above it folds it away.
@@ -40,7 +40,7 @@ Key codes, typed text, key sequences, the pointer position, windows, titles and 
 
 ## Privacy on a stream
 
-Backpack shows key presses to everyone who sees the screen. Before typing a password:
+Space.tools shows key presses to everyone who sees the screen. Before typing a password:
 
 - hide the display with the hotkey or “Show display” in the icon menu; or
 - turn on “Combinations only”.
@@ -50,7 +50,7 @@ While the overlay is hidden, presses and releases are still tracked, so no keys 
 ## Known limitations
 
 - Presses on the lock screen, in a UAC prompt and in Ctrl+Alt+Del are invisible to all programs.
-- Whether Backpack sees input in programs run as administrator is still being checked.
+- Whether Space.tools sees input in programs run as administrator is still being checked.
 - Full-screen games in exclusive mode can cover the overlay.
 - The overlay is shown on the primary monitor.
 - Layout detection has not been confirmed by a manual check in every program.

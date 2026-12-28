@@ -58,7 +58,7 @@ public sealed class PluginPanelWindow : NoActivateWindow
     public void Set(PluginPanelSpec p)
     {
         State = p.State;
-        var accent = p.Accent is { } a && ThemeColor.TryParse(a, out var c) ? c.ToWpf() : Color.FromRgb(0x31, 0xC9, 0x9A);
+        var accent = p.Accent is { } a && ThemeColor.TryParse(a, out var c) ? c.ToWpf() : Color.FromRgb(0x56, 0x8C, 0xFF);
         var warm = Color.FromRgb(0xF5, 0xB4, 0x3C);
         var stateColor = p.State switch { "warning" => warm, "finished" => accent, _ => accent };
         _title.Text = p.Title;

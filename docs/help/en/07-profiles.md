@@ -16,9 +16,9 @@ The current profile name is shown on the “Profiles” page and in the tray ico
 
 - A number or colour that is still being typed is not saved: a value is accepted on Enter or when you leave the field, and an incomplete colour such as `#FF0` never reaches the profile.
 - If a profile file cannot be written (the disk is full, the folder is read-only), the settings window shows “Changes could not be saved” with the reason and **Try again**. The changes stay applied and are not lost.
-- A read-only profile file (a reference profile) is never overwritten: on the first change Backpack creates a working copy “… — my copy” and continues in it.
+- A read-only profile file (a reference profile) is never overwritten: on the first change Space.tools creates a working copy “… — my copy” and continues in it.
 
-When Backpack 0.4.0-preview.3 starts for the first time, profiles saved by earlier versions are moved to the new model without losing anything: if the applied settings differed from the saved profile, the applied settings become the profile and the previously saved version stays as a separate profile (the start message names it).
+When Space.tools 0.4.0-preview.3 starts for the first time, profiles saved by earlier versions are moved to the new model without losing anything: if the applied settings differed from the saved profile, the applied settings become the profile and the previously saved version stays as a separate profile (the start message names it).
 
 ## Create and switch profiles
 
@@ -40,8 +40,8 @@ When Backpack 0.4.0-preview.3 starts for the first time, profiles saved by earli
 
 ## Import and export
 
-- An imported file is checked completely first: format, version, every field and range. If even one problem is found, nothing is added or changed, and Backpack shows the list of problems.
-- An imported profile gets a new id, so it never replaces your profiles. After the import Backpack offers to load it.
+- An imported file is checked completely first: format, version, every field and range. If even one problem is found, nothing is added or changed, and Space.tools shows the list of problems.
+- An imported profile gets a new id, so it never replaces your profiles. After the import Space.tools offers to load it.
 - Position margins and offsets that are too large are reduced on loading, so the row is visible on this screen.
 - Profiles are written through a temporary file: a failure while writing does not damage the previous file.
 - File dialogs are Windows system dialogs: they follow the Windows theme and language.

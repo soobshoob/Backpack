@@ -108,12 +108,12 @@ public sealed partial class SettingsWindow
     private Border Feature(string glyph, string title, string hint, (Button? Primary, Button? Secondary) actions)
     {
         var p = new StackPanel();
-        var head = new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(0, 0, 0, 4) };
+        var head = new DockPanel { Margin = new Thickness(0, 0, 0, 4) }; // заголовок переносится, а не обрезается в узкой карточке
         var icon = Icons.Lucide.Icon(glyph, 22, "Ko.GlowBrush");
         icon.Margin = new Thickness(0, 0, 10, 0);
         icon.VerticalAlignment = VerticalAlignment.Center;
         head.Children.Add(icon);
-        head.Children.Add(new TextBlock { Text = title, Style = UiTheme.Resources.StyleOf("Ko.H2"), Margin = new Thickness(0), VerticalAlignment = VerticalAlignment.Center });
+        head.Children.Add(new TextBlock { Text = title, Style = UiTheme.Resources.StyleOf("Ko.H2"), Margin = new Thickness(0), TextWrapping = TextWrapping.Wrap, VerticalAlignment = VerticalAlignment.Center });
         p.Children.Add(head);
         p.Children.Add(new TextBlock { Text = hint, Style = UiTheme.Resources.StyleOf("Ko.Hint"), TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 0, 0, 10) });
         var bar = new ButtonBar();
@@ -560,7 +560,7 @@ public sealed partial class SettingsWindow
         Canvas.SetLeft(text, w * 0.48);
         Canvas.SetTop(text, h * 0.44);
         canvas.Children.Add(text);
-        var marker = new Border { Width = 52 * k, Height = 52 * k, CornerRadius = new CornerRadius(26 * k), Background = new SolidColorBrush(Color.FromRgb(0x31, 0xC9, 0x9A)), Child = new TextBlock { Text = "1", Foreground = Brushes.Black, FontWeight = FontWeights.Bold, FontSize = 28 * k, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center } };
+        var marker = new Border { Width = 52 * k, Height = 52 * k, CornerRadius = new CornerRadius(26 * k), Background = new SolidColorBrush(Color.FromRgb(0x56, 0x8C, 0xFF)), Child = new TextBlock { Text = "1", Foreground = Brushes.Black, FontWeight = FontWeights.Bold, FontSize = 28 * k, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center } };
         Canvas.SetLeft(marker, w * 0.2);
         Canvas.SetTop(marker, h * 0.72);
         canvas.Children.Add(marker);

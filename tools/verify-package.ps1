@@ -116,7 +116,7 @@ while ((Get-Date) -lt $deadline -and -not $title) {
     $p2.Refresh()
     $title = $p2.MainWindowTitle
 }
-if (-not $p2.HasExited -and $title -eq 'Backpack') { Pass 'обычный запуск: главное окно «Backpack» открыто' } else { Fail "обычный запуск: окно «$title», процесс завершён: $($p2.HasExited)" }
+if (-not $p2.HasExited -and $title -eq 'Space.tools') { Pass 'обычный запуск: главное окно «Space.tools» открыто' } else { Fail "обычный запуск: окно «$title», процесс завершён: $($p2.HasExited)" }
 if (-not $p2.HasExited) { Stop-Process -Id $p2.Id -Force; $p2.WaitForExit(5000) | Out-Null }
 if ($SelfTestUi) {
     $uiSummary = Join-Path $data 'selftest-ui.json'

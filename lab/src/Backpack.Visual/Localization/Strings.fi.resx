@@ -7,14 +7,14 @@
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <data name="About.Author" xml:space="preserve"><value>Tekijä</value></data>
   <data name="About.AutoCheck" xml:space="preserve"><value>Tarkista automaattisesti</value></data>
-  <data name="About.AutoCheckHint" xml:space="preserve"><value>Kerran päivässä, kun Backpack on käynnissä. Vain pyyntö GitHubiin; asetuksia ja kirjoitettua tekstiä ei koskaan lähetetä.</value></data>
+  <data name="About.AutoCheckHint" xml:space="preserve"><value>Kerran päivässä, kun Space.tools on käynnissä. Vain pyyntö GitHubiin; asetuksia ja kirjoitettua tekstiä ei koskaan lähetetä.</value></data>
   <data name="About.Channel" xml:space="preserve"><value>Kanava</value></data>
   <data name="About.ChannelHint" xml:space="preserve"><value>Vakaa ei koskaan tarjoa esiversioita.</value></data>
   <data name="About.Check" xml:space="preserve"><value>Tarkista</value></data>
   <data name="About.Checking" xml:space="preserve"><value>Tarkistetaan…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Tarkista nyt</value></data>
   <data name="About.License" xml:space="preserve"><value>Lisenssi</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Backpackin ydin. Koko teksti: tiedosto LICENSE ohjelman vieressä ja lähdekoodisäilössä; tekijänoikeusilmoitus on tiedostossa NOTICE. Laajennusten SDK:lla ja tekijän laajennuksilla on omat ehtonsa (LICENSE-STATUS.md). Painike avaa virallisen sivun.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Space.tools:in ydin. Koko teksti: tiedosto LICENSE ohjelman vieressä ja lähdekoodisäilössä; tekijänoikeusilmoitus on tiedostossa NOTICE. Laajennusten SDK:lla ja tekijän laajennuksilla on omat ehtonsa (LICENSE-STATUS.md). Painike avaa virallisen sivun.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>Tekijä ei ole vielä valinnut projektin lisenssiä.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>ei vielä valittu</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>ei määritetty</value></data>
@@ -28,8 +28,8 @@
   <data name="About.ThirdParty" xml:space="preserve"><value>Kolmansien osapuolten osat</value></data>
   <data name="About.ThirdPartyLine" xml:space="preserve"><value>{0} · {1}</value></data>
   <data name="About.ThirdPartyNote" xml:space="preserve"><value>Lisenssitekstit ovat ohjelman vieressä kansiossa Licenses.</value></data>
-  <data name="About.Title" xml:space="preserve"><value>Backpack</value></data>
-  <data name="About.UpdateNote" xml:space="preserve"><value>Backpack ei koskaan lataa eikä suorita päivityksiä itse: lataussivu avautuu selaimessa.</value></data>
+  <data name="About.Title" xml:space="preserve"><value>Space.tools (Backpack)</value></data>
+  <data name="About.UpdateNote" xml:space="preserve"><value>Space.tools ei koskaan lataa eikä suorita päivityksiä itse: lataussivu avautuu selaimessa.</value></data>
   <data name="About.Updates" xml:space="preserve"><value>Päivitykset</value></data>
   <data name="About.UpdateSource" xml:space="preserve"><value>Julkaisujen lähde</value></data>
   <data name="About.UpdateSourceNone" xml:space="preserve"><value>Tässä versiossa ei ole määritetty julkaisujen säilöä, joten päivityksiä ei voi tarkistaa.</value></data>
@@ -53,7 +53,7 @@
   <data name="App.Language.Title" xml:space="preserve"><value>Kieli</value></data>
   <data name="App.Theme" xml:space="preserve"><value>Vaalea vai tumma</value></data>
   <data name="App.Theme.Dark" xml:space="preserve"><value>Tumma</value></data>
-  <data name="App.Theme.Hint" xml:space="preserve"><value>Backpackin vaaleat tai tummat ikkunat. Näppäimet, ilmaisin ja hiiri säilyttävät omat värinsä.</value></data>
+  <data name="App.Theme.Hint" xml:space="preserve"><value>Space.tools:in vaaleat tai tummat ikkunat. Näppäimet, ilmaisin ja hiiri säilyttävät omat värinsä.</value></data>
   <data name="App.Theme.Light" xml:space="preserve"><value>Vaalea</value></data>
   <data name="App.Theme.System" xml:space="preserve"><value>Järjestelmä</value></data>
   <data name="App.Tray.Close" xml:space="preserve"><value>Pääikkunan sulkeminen</value></data>
@@ -64,7 +64,7 @@
   <data name="App.Tray.Note" xml:space="preserve"><value>Windows päättää, onko kuvake tehtäväpalkissa vai nuolen ^ alla.</value></data>
   <data name="App.Autostart.Title" xml:space="preserve"><value>Käynnistys</value></data>
   <data name="App.Autostart" xml:space="preserve"><value>Käynnistä Windowsin mukana</value></data>
-  <data name="App.Autostart.Hint" xml:space="preserve"><value>Backpack käynnistyy ilmaisinalueelle, kun kirjaudut Windowsiin. Järjestelmänvalvojan oikeuksia ei tarvita.</value></data>
+  <data name="App.Autostart.Hint" xml:space="preserve"><value>Space.tools käynnistyy ilmaisinalueelle, kun kirjaudut Windowsiin. Järjestelmänvalvojan oikeuksia ei tarvita.</value></data>
   <data name="App.Autostart.OtherCopy" xml:space="preserve"><value>Automaattinen käynnistys on asetettu toiselle kopiolle: {0}. Ota käyttöön, niin tämä kopio käynnistyy sen sijaan.</value></data>
   <data name="App.Autostart.Missing" xml:space="preserve"><value>Automaattinen käynnistys osoittaa tiedostoon, jota ei enää ole: {0}. Ota käyttöön, niin tämä kopio käynnistyy.</value></data>
   <data name="App.Autostart.Disabled" xml:space="preserve"><value>Poistettu käytöstä Windowsin käynnistyssovellusten luettelossa. Ota käyttöön tässä salliaksesi sen uudelleen.</value></data>
@@ -143,7 +143,7 @@
   <data name="Demo.TrailFade.Title" xml:space="preserve"><value>Häipyvä jälki</value></data>
   <data name="Demo.TrailNone.Text" xml:space="preserve"><value>Jokainen uusi kirjain korvaa edellisen; näytöllä on vain nykyinen näppäin.</value></data>
   <data name="Demo.TrailNone.Title" xml:space="preserve"><value>Rauhallinen kirjoittaminen</value></data>
-  <data name="Demo.WindowTitle" xml:space="preserve"><value>Backpack — esimerkki</value></data>
+  <data name="Demo.WindowTitle" xml:space="preserve"><value>Space.tools — esimerkki</value></data>
   <data name="Diag.BuildError" xml:space="preserve"><value>Diagnostiikkaa ei voitu muodostaa: {0}</value></data>
   <data name="Diag.Checklist" xml:space="preserve"><value>1. Näytön alareunan päällyste ei ota kohdistusta: kirjoita Muistioon — kohdistin pysyy Muistiossa.
 2. Napsauta päällysteen näppäintä — napsautus menee alla olevaan ikkunaan.
@@ -183,7 +183,7 @@ compare-tilaan: samat vaiheet; vertaa EventsTotal- ja Comparator-arvoja luokitta
   <data name="Diag.Layout.NotStarted" xml:space="preserve"><value>ei käynnistetty</value></data>
   <data name="Diag.Layout.Off" xml:space="preserve"><value>pois</value></data>
   <data name="Diag.Layout.Polling" xml:space="preserve"><value>seurataan</value></data>
-  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   kyselyt {0}: ei ikkunaa {1}, ei HKL:ää {2}, Backpack-ikkunat {3}; perusarvot {4}; näytetty ikkunassa {5}, vaihdettaessa {6}, piilotettu asetuksella {7}</value></data>
+  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   kyselyt {0}: ei ikkunaa {1}, ei HKL:ää {2}, Space.tools-ikkunat {3}; perusarvot {4}; näytetty ikkunassa {5}, vaihdettaessa {6}, piilotettu asetuksella {7}</value></data>
   <data name="Diag.Layout.Source" xml:space="preserve"><value>   HKL:n lähde: kohdistetun ikkunan säie {0}, aktiivinen ikkuna {1}, ikkunan omistaja {2}; kohdistuksen säie ≠ ikkunan säie: {3}; kohdistuksen HKL ≠ omistajan HKL: {4}</value></data>
   <data name="Diag.ModeFromSettings" xml:space="preserve"><value>Tila: {0}, päälähde: {1}, näyttöaika: {2} ms (asetuksista)</value></data>
   <data name="Diag.ModeOverride" xml:space="preserve"><value>Tila: {0}, päälähde: {1}, näyttöaika: {2} ms (--linger-ms)</value></data>
@@ -212,7 +212,7 @@ compare-tilaan: samat vaiheet; vertaa EventsTotal- ja Comparator-arvoja luokitta
   <data name="Diag.UpToUs" xml:space="preserve"><value>≤{0} µs</value></data>
   <data name="Diag.Us" xml:space="preserve"><value>{0} µs</value></data>
   <data name="Diag.Visible" xml:space="preserve"><value>näkyy</value></data>
-  <data name="Diag.WindowTitle" xml:space="preserve"><value>Backpack — diagnostiikka</value></data>
+  <data name="Diag.WindowTitle" xml:space="preserve"><value>Space.tools — diagnostiikka</value></data>
   <data name="Dialog.Cancel" xml:space="preserve"><value>Peruuta</value></data>
   <data name="Dialog.Ok" xml:space="preserve"><value>OK</value></data>
   <data name="Draw.Clear" xml:space="preserve"><value>Tyhjennä kaikki</value></data>
@@ -299,7 +299,7 @@ compare-tilaan: samat vaiheet; vertaa EventsTotal- ja Comparator-arvoja luokitta
   <data name="Help.ImageZoomHint" xml:space="preserve"><value>Suurenna napsauttamalla</value></data>
   <data name="Help.NothingFound" xml:space="preserve"><value>Mitään ei löytynyt</value></data>
   <data name="Help.Search" xml:space="preserve"><value>Hae ohjeesta</value></data>
-  <data name="Help.WindowTitle" xml:space="preserve"><value>Backpackin ohje — {0}</value></data>
+  <data name="Help.WindowTitle" xml:space="preserve"><value>Space.tools:in ohje — {0}</value></data>
   <data name="Help.ZoomIn" xml:space="preserve"><value>Suurempi teksti</value></data>
   <data name="Help.ZoomOut" xml:space="preserve"><value>Pienempi teksti</value></data>
   <data name="HelpSection.Diag.Title" xml:space="preserve"><value>Tarkistukset</value></data>
@@ -348,7 +348,7 @@ compare-tilaan: samat vaiheet; vertaa EventsTotal- ja Comparator-arvoja luokitta
   <data name="Hotkeys.Hide.Title" xml:space="preserve"><value>Mitä ”piilota näkymä” piilottaa</value></data>
   <data name="Hotkeys.Hint" xml:space="preserve"><value>Tämän tietokoneen asetukset: profiilin tuonti ei muuta niitä. Napsauta kenttää ja paina yhdistelmää.</value></data>
   <data name="Hotkeys.Lens" xml:space="preserve"><value>Reaaliaikainen suurennuslasi</value></data>
-  <data name="Hotkeys.Note" xml:space="preserve"><value>F1 toimii vain Backpackin ikkunoissa. Yleinen pikanäppäin sieppaa vain oman yhdistelmänsä; muuta syötettä ei estetä. Näppäinten pitäminen pohjassa ei toista toimintoa.</value></data>
+  <data name="Hotkeys.Note" xml:space="preserve"><value>F1 toimii vain Space.tools:in ikkunoissa. Yleinen pikanäppäin sieppaa vain oman yhdistelmänsä; muuta syötettä ei estetä. Näppäinten pitäminen pohjassa ei toista toimintoa.</value></data>
   <data name="Hotkeys.NotSet" xml:space="preserve"><value>ei asetettu</value></data>
   <data name="Hotkeys.PressKeys" xml:space="preserve"><value>Paina yhdistelmää…</value></data>
   <data name="Hotkeys.Radial" xml:space="preserve"><value>Ympyrävalikko (piirtotilassa)</value></data>
@@ -356,7 +356,7 @@ compare-tilaan: samat vaiheet; vertaa EventsTotal- ja Comparator-arvoja luokitta
   <data name="Hotkeys.Screenshot" xml:space="preserve"><value>Kuvakaappaus (piirtotilassa)</value></data>
   <data name="Hotkeys.ScreenshotNote" xml:space="preserve"><value>Kuvakaappausnäppäin toimii vain piirtotilassa, joten yksittäinen näppäin, kuten F2, on sallittu.</value></data>
   <data name="Hotkeys.Status.Busy" xml:space="preserve"><value>Toinen ohjelma käyttää sitä. Valitse toinen yhdistelmä.</value></data>
-  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Toinen Backpack-toiminto käyttää sitä jo.</value></data>
+  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Toinen Space.tools-toiminto käyttää sitä jo.</value></data>
   <data name="Hotkeys.Status.Failed" xml:space="preserve"><value>Windows ei rekisteröinyt yhdistelmää.</value></data>
   <data name="Hotkeys.Status.Invalid" xml:space="preserve"><value>Vaatii Ctrl-, Alt- tai Win-näppäimen sekä toisen näppäimen.</value></data>
   <data name="Hotkeys.Status.NotSet" xml:space="preserve"><value>Ei asetettu.</value></data>
@@ -372,7 +372,7 @@ compare-tilaan: samat vaiheet; vertaa EventsTotal- ja Comparator-arvoja luokitta
   <data name="Keys.Chords" xml:space="preserve"><value>Näppäinten yhdistäminen</value></data>
   <data name="Keys.Chords.AnyHeld" xml:space="preserve"><value>Mitkä tahansa yhdessä pidetyt näppäimet</value></data>
   <data name="Keys.Chords.Hint" xml:space="preserve"><value>Riippumaton valinnasta ”Kaikki näppäimet / Vain yhdistelmät”.</value></data>
-  <data name="Keys.Chords.Limits" xml:space="preserve"><value>Backpack näyttää sen, mitä näppäimistö ja Windows ilmoittavat. Windows tai muut sovellukset sieppaavat jotkin yhdistelmät ensin, eivätkä kaikki näppäimistöt pysty ilmoittamaan niitä.</value></data>
+  <data name="Keys.Chords.Limits" xml:space="preserve"><value>Space.tools näyttää sen, mitä näppäimistö ja Windows ilmoittavat. Windows tai muut sovellukset sieppaavat jotkin yhdistelmät ensin, eivätkä kaikki näppäimistöt pysty ilmoittamaan niitä.</value></data>
   <data name="Keys.Chords.Modifiers" xml:space="preserve"><value>Ctrl-, Alt-, Shift- tai Win-näppäimen kanssa</value></data>
   <data name="Keys.Chords.Note" xml:space="preserve"><value>Näppäimet muodostavat ryhmän vain, kun niitä todella pidetään yhdessä kynnystä pidempään; nopean kirjoittamisen päällekkäiset painallukset pysyvät erillään.</value></data>
   <data name="Keys.Chords.Title" xml:space="preserve"><value>Mikä muodostaa yhdistelmän</value></data>
@@ -456,7 +456,7 @@ compare-tilaan: samat vaiheet; vertaa EventsTotal- ja Comparator-arvoja luokitta
   <data name="Mouse.SideButtons" xml:space="preserve"><value>Sivupainikkeet</value></data>
   <data name="Mouse.SideButtons.Hidden" xml:space="preserve"><value>Piilotettu</value></data>
   <data name="Mouse.SideButtons.Left" xml:space="preserve"><value>Vasen</value></data>
-  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Näytetään: X1 (takaisin) ja X2 (eteenpäin). Hiiren ohjaimen uudelleen määrittämät painikkeet eivät tule Backpackiin erillisinä painikkeina.</value></data>
+  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Näytetään: X1 (takaisin) ja X2 (eteenpäin). Hiiren ohjaimen uudelleen määrittämät painikkeet eivät tule Space.tools:iin erillisinä painikkeina.</value></data>
   <data name="Mouse.SideButtons.One" xml:space="preserve"><value>Yksi</value></data>
   <data name="Mouse.SideButtons.Right" xml:space="preserve"><value>Oikea</value></data>
   <data name="Mouse.SideButtons.Side" xml:space="preserve"><value>Puoli</value></data>
@@ -481,7 +481,7 @@ compare-tilaan: samat vaiheet; vertaa EventsTotal- ja Comparator-arvoja luokitta
   <data name="Outcome.Baseline" xml:space="preserve"><value>lähtöarvo muistissa</value></data>
   <data name="Outcome.NoForeground" xml:space="preserve"><value>ei aktiivista ikkunaa</value></data>
   <data name="Outcome.NotStarted" xml:space="preserve"><value>ei vielä</value></data>
-  <data name="Outcome.OwnWindow" xml:space="preserve"><value>Backpack-ikkuna (ei lasketa)</value></data>
+  <data name="Outcome.OwnWindow" xml:space="preserve"><value>Space.tools-ikkuna (ei lasketa)</value></data>
   <data name="Outcome.ShownInWindow" xml:space="preserve"><value>näytetty: muutos ikkunassa</value></data>
   <data name="Outcome.ShownWindowSwitch" xml:space="preserve"><value>näytetty: siirtyminen ikkunaan, jossa on eri kieli</value></data>
   <data name="Outcome.SuppressedWindowSwitch" xml:space="preserve"><value>ei näytetty: ikkunoiden välillä vaihtaminen (pois asetuksista)</value></data>
@@ -504,7 +504,7 @@ compare-tilaan: samat vaiheet; vertaa EventsTotal- ja Comparator-arvoja luokitta
   <data name="Profile.Error.Name" xml:space="preserve"><value>Profiilin nimi puuttuu tai on yli 64 merkkiä pitkä.</value></data>
   <data name="Profile.Error.Newer" xml:space="preserve"><value>Profiili on luotu uudemmalla versiolla (muoto {0}).</value></data>
   <data name="Profile.Error.NoSettings" xml:space="preserve"><value>Profiilissa ei ole asetusosiota.</value></data>
-  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Tämä ei ole Backpack-profiilitiedosto.</value></data>
+  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Tämä ei ole Space.tools-profiilitiedosto.</value></data>
   <data name="Profile.Error.NoVersion" xml:space="preserve"><value>Profiilin muotoversio puuttuu.</value></data>
   <data name="Profile.Error.ReadFailed" xml:space="preserve"><value>Profiilitiedostoa ei voitu lukea ({0}).</value></data>
   <data name="Profile.Error.Styles" xml:space="preserve"><value>”styles”-luettelo on vioittunut tai liian pitkä (enintään 16 tyyliä).</value></data>
@@ -523,8 +523,8 @@ compare-tilaan: samat vaiheet; vertaa EventsTotal- ja Comparator-arvoja luokitta
   <data name="Profiles.Duplicate" xml:space="preserve"><value>Monista</value></data>
   <data name="Profiles.Error.Name" xml:space="preserve"><value>Anna 1–64 merkin nimi.</value></data>
   <data name="Profiles.Export" xml:space="preserve"><value>Vie…</value></data>
-  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>Windowsin tiedostovalintaikkunat noudattavat Windowsin teemaa ja kieltä, eivät Backpackin asetuksia.</value></data>
-  <data name="Profiles.FileFilter" xml:space="preserve"><value>Backpack-profiili</value></data>
+  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>Windowsin tiedostovalintaikkunat noudattavat Windowsin teemaa ja kieltä, eivät Space.tools:in asetuksia.</value></data>
+  <data name="Profiles.FileFilter" xml:space="preserve"><value>Space.tools-profiili</value></data>
   <data name="Profiles.Import" xml:space="preserve"><value>Tuo…</value></data>
   <data name="Profiles.Imported.Later" xml:space="preserve"><value>Myöhemmin</value></data>
   <data name="Profiles.Imported.Message" xml:space="preserve"><value>Profiili ”{0}” lisättiin luetteloon. Ladataanko se nyt?</value></data>
@@ -569,7 +569,7 @@ compare-tilaan: samat vaiheet; vertaa EventsTotal- ja Comparator-arvoja luokitta
   <data name="Settings.Problem.Enum" xml:space="preserve"><value>{0}: ”{1}” ei ole mikään arvoista {2}; käytetään oletusarvoa.</value></data>
   <data name="Settings.Problem.Integer" xml:space="preserve"><value>{0}: odotetaan kokonaislukua; käytetään arvoa {1}.</value></data>
   <data name="Settings.Problem.Newer" xml:space="preserve"><value>Asetukset on tallentanut uudempi versio (muoto {0}); käytetään oletusasetuksia, eikä tiedostoa korvata.</value></data>
-  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>Tiedosto ei ole Backpackin asetustiedosto; käytetään oletusasetuksia.</value></data>
+  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>Tiedosto ei ole Space.tools:in asetustiedosto; käytetään oletusasetuksia.</value></data>
   <data name="Settings.Problem.NotObject" xml:space="preserve"><value>Asetustiedostossa ei ole JSON-objektia; käytetään oletusasetuksia.</value></data>
   <data name="Settings.Problem.NotSection" xml:space="preserve"><value>”{0}” on oltava objekti; sille käytetään oletusarvoja.</value></data>
   <data name="Settings.Problem.NoVersion" xml:space="preserve"><value>Asetusten muotoversio puuttuu; käytetään oletusasetuksia.</value></data>
@@ -582,13 +582,13 @@ compare-tilaan: samat vaiheet; vertaa EventsTotal- ja Comparator-arvoja luokitta
   <data name="Settings.Problem.Unsupported" xml:space="preserve"><value>Asetusten muotoversiota ei tueta: {0}; käytetään oletusasetuksia.</value></data>
   <data name="Settings.ResetSection" xml:space="preserve"><value>Palauta osio</value></data>
   <data name="Settings.ToTray" xml:space="preserve"><value>Pienennä ilmoitusalueelle</value></data>
-  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Piilottaa kaikki Backpackin ikkunat; näkymä toimii edelleen. Tuo ne takaisin ilmoitusalueen kuvakkeesta.</value></data>
-  <data name="Settings.WindowTitle" xml:space="preserve"><value>Backpack</value></data>
+  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Piilottaa kaikki Space.tools:in ikkunat; näkymä toimii edelleen. Tuo ne takaisin ilmoitusalueen kuvakkeesta.</value></data>
+  <data name="Settings.WindowTitle" xml:space="preserve"><value>Space.tools</value></data>
   <data name="Style.Error.Id" xml:space="preserve"><value>Tyylin tunnus on virheellinen.</value></data>
   <data name="Style.Error.Kind" xml:space="preserve"><value>Tuntematon tyylilaji (odotetaan keycap, indicator tai mouse).</value></data>
-  <data name="Style.Error.Newer" xml:space="preserve"><value>Tyyli on luotu uudemmalla Backpackilla (muoto {0}). Päivitä Backpack käyttääksesi sitä.</value></data>
+  <data name="Style.Error.Newer" xml:space="preserve"><value>Tyyli on luotu uudemmalla Space.tools:illa (muoto {0}). Päivitä Space.tools käyttääksesi sitä.</value></data>
   <data name="Style.Error.NoLook" xml:space="preserve"><value>Tyylissä ei ole ”look”-osiota.</value></data>
-  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Tämä ei ole Backpackin tyylitiedosto.</value></data>
+  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Tämä ei ole Space.tools:in tyylitiedosto.</value></data>
   <data name="Style.Error.TooLarge" xml:space="preserve"><value>Tyylitiedosto on liian suuri (yli 64 kt).</value></data>
   <data name="Style.ImportedName" xml:space="preserve"><value>{0} (tuotu)</value></data>
   <data name="Style.IndicatorAccent" xml:space="preserve"><value>Korostus</value></data>
@@ -621,7 +621,7 @@ compare-tilaan: samat vaiheet; vertaa EventsTotal- ja Comparator-arvoja luokitta
   <data name="Styles.Delete.Message" xml:space="preserve"><value>Poistetaanko tyyli ”{0}”? Sitä käyttävät profiilit säilyttävät ulkoasunsa: parametrit on tallennettu profiiliin.</value></data>
   <data name="Styles.Delete.Title" xml:space="preserve"><value>Poista tyyli</value></data>
   <data name="Styles.Duplicate" xml:space="preserve"><value>Monista</value></data>
-  <data name="Styles.FileFilter" xml:space="preserve"><value>Backpack-tyyli</value></data>
+  <data name="Styles.FileFilter" xml:space="preserve"><value>Space.tools-tyyli</value></data>
   <data name="Styles.FolderFailed" xml:space="preserve"><value>Kansiota {0} ei voitu avata.</value></data>
   <data name="Styles.Imported.Added" xml:space="preserve"><value>Tyyli ”{0}” lisättiin luetteloon.</value></data>
   <data name="Styles.Imported.OtherKind" xml:space="preserve"><value>Tyyli ”{0}” lisättiin toisen osan luetteloon (näppäimet, ilmaisin tai hiiri).</value></data>
@@ -650,28 +650,28 @@ compare-tilaan: samat vaiheet; vertaa EventsTotal- ja Comparator-arvoja luokitta
   <data name="Styles.Status.Modified" xml:space="preserve"><value>Pohjana {0} • muutettu. Tallenna se omaksi tyyliksi tai palauta alkuperäinen.</value></data>
   <data name="Styles.Status.Selected" xml:space="preserve"><value>Valittu: {0}.</value></data>
   <data name="Tray.CombosOnly" xml:space="preserve"><value>Vain yhdistelmät</value></data>
-  <data name="Tray.Exit" xml:space="preserve"><value>Lopeta Backpack</value></data>
+  <data name="Tray.Exit" xml:space="preserve"><value>Lopeta Space.tools</value></data>
   <data name="Tray.FirstHide.Exit" xml:space="preserve"><value>Lopeta sen sijaan</value></data>
   <data name="Tray.FirstHide.Message" xml:space="preserve"><value>Ikkuna on piilotettu; näkymä toimii edelleen.
 
-Backpackin kuvake on tehtäväpalkin ilmoitusalueella. Windows voi siirtää sen piilotettujen kuvakkeiden joukkoon (nuoli ^).
+Space.tools:in kuvake on tehtäväpalkin ilmoitusalueella. Windows voi siirtää sen piilotettujen kuvakkeiden joukkoon (nuoli ^).
 
-Napsauta kuvaketta tuodaksesi ikkunat takaisin. Hiiren oikealla painikkeella saat pikavalinnat ja ”Lopeta Backpack”.
+Napsauta kuvaketta tuodaksesi ikkunat takaisin. Hiiren oikealla painikkeella saat pikavalinnat ja ”Lopeta Space.tools”.
 
 Voit asettaa × lopettamaan sovelluksen kohdassa Asetukset → Sovellus.</value></data>
   <data name="Tray.FirstHide.Ok" xml:space="preserve"><value>Selvä</value></data>
-  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>Backpack on yhä käynnissä</value></data>
+  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>Space.tools on yhä käynnissä</value></data>
   <data name="Tray.Help" xml:space="preserve"><value>Ohje</value></data>
   <data name="Tray.LayoutIndicator" xml:space="preserve"><value>Asettelun ilmaisin</value></data>
   <data name="Tray.MouseCircle" xml:space="preserve"><value>Napsautusympyrä osoittimen luona</value></data>
   <data name="Tray.MouseIcon" xml:space="preserve"><value>Hiirikuvake osoittimen luona</value></data>
   <data name="Tray.MouseInRow" xml:space="preserve"><value>Hiiren painikkeet rivissä</value></data>
-  <data name="Tray.OpenSettings" xml:space="preserve"><value>Avaa Backpack</value></data>
+  <data name="Tray.OpenSettings" xml:space="preserve"><value>Avaa Space.tools</value></data>
   <data name="Tray.Profile" xml:space="preserve"><value>Profiili: {0}</value></data>
   <data name="Tray.ShowOverlay" xml:space="preserve"><value>Näytä näkymä</value></data>
-  <data name="Tray.ShowWindows" xml:space="preserve"><value>Näytä Backpackin ikkunat</value></data>
-  <data name="Tray.Tooltip" xml:space="preserve"><value>Backpack</value></data>
-  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Backpack — näkymä piilotettu</value></data>
+  <data name="Tray.ShowWindows" xml:space="preserve"><value>Näytä Space.tools:in ikkunat</value></data>
+  <data name="Tray.Tooltip" xml:space="preserve"><value>Space.tools</value></data>
+  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Space.tools — näkymä piilotettu</value></data>
   <data name="Unit.Ms" xml:space="preserve"><value>ms</value></data>
   <data name="Unit.Sec" xml:space="preserve"><value>s</value></data>
   <data name="Update.Available" xml:space="preserve"><value>Versio {0} on saatavilla.</value></data>
@@ -683,7 +683,7 @@ Voit asettaa × lopettamaan sovelluksen kohdassa Asetukset → Sovellus.</value>
   <data name="Update.RateLimited" xml:space="preserve"><value>GitHub rajoitti pyyntöjen määrää. Yritä myöhemmin uudelleen.</value></data>
   <data name="Update.Timeout" xml:space="preserve"><value>GitHub ei vastannut ajoissa.</value></data>
   <data name="Update.UpToDate" xml:space="preserve"><value>Sinulla on tämän kanavan uusin versio.</value></data>
-  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Ikkunoiden teema on nyt Backpack Emerald. Palaa aiempaan ulkoasuun: Sovelluksen asetukset → Väriteema → Klassinen.</value></data>
+  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Ikkunoiden teema on nyt Safiiri. Palaa aiempaan ulkoasuun: Sovelluksen asetukset → Väriteema → Klassinen.</value></data>
   <data name="Note.PrivacyFailed" xml:space="preserve"><value>Dynaaminen yksityisyys ei voinut seurata syötteen kohdistusta ({0}, virhe {1}); näppäinten näyttö pysyy piilossa, kun yksityisyys on käytössä.</value></data>
   <data name="Privacy.Status.Password" xml:space="preserve"><value>Suojattu kenttä</value></data>
   <data name="Privacy.Status.BlockedApp" xml:space="preserve"><value>Piilotettu tässä sovelluksessa</value></data>
@@ -727,7 +727,7 @@ Voit asettaa × lopettamaan sovelluksen kohdassa Asetukset → Sovellus.</value>
   <data name="Draw.Markers.Size" xml:space="preserve"><value>Merkin koko</value></data>
   <data name="Draw.Markers.Note" xml:space="preserve"><value>Napsauta asettaaksesi seuraavan numeron, vedä siirtääksesi sitä. Kumoa pitää numeroinnin johdonmukaisena.</value></data>
   <data name="App.Palette.Title" xml:space="preserve"><value>Väriteema</value></data>
-  <data name="App.Palette.Hint" xml:space="preserve"><value>Backpackin ikkunoiden värit. Riippumaton vaaleasta tai tummasta tilasta ja työkalujen tyyleistä (näppäimet, Kohdistuksen kehys).</value></data>
+  <data name="App.Palette.Hint" xml:space="preserve"><value>Space.tools:in ikkunoiden värit. Riippumaton vaaleasta tai tummasta tilasta ja työkalujen tyyleistä (näppäimet, Kohdistuksen kehys).</value></data>
   <data name="App.Palette" xml:space="preserve"><value>Värit</value></data>
   <data name="App.ReducedMotion" xml:space="preserve"><value>Vähennä liikettä</value></data>
   <data name="App.ReducedMotionHint" xml:space="preserve"><value>Aloitussivun esittely ei käynnisty itsestään.</value></data>
@@ -754,23 +754,23 @@ Voit asettaa × lopettamaan sovelluksen kohdassa Asetukset → Sovellus.</value>
   <data name="Commands.Category.Drawing" xml:space="preserve"><value>Piirtäminen</value></data>
   <data name="Commands.Category.Settings" xml:space="preserve"><value>Avaa asetukset</value></data>
   <data name="Commands.Category.Plugins" xml:space="preserve"><value>Laajennukset</value></data>
-  <data name="Commands.AppOpen" xml:space="preserve"><value>Avaa Backpack</value></data>
+  <data name="Commands.AppOpen" xml:space="preserve"><value>Avaa Space.tools</value></data>
   <data name="Commands.ProfileNext" xml:space="preserve"><value>Lataa seuraava profiili</value></data>
   <data name="Commands.Drawing" xml:space="preserve"><value>Piirtäminen</value></data>
   <data name="Commands.MarkersReset" xml:space="preserve"><value>Nollaa numerointi</value></data>
   <data name="Commands.Scope.Global" xml:space="preserve"><value>yleinen</value></data>
-  <data name="Commands.Scope.Local" xml:space="preserve"><value>Backpackin ikkunoissa</value></data>
+  <data name="Commands.Scope.Local" xml:space="preserve"><value>Space.tools:in ikkunoissa</value></data>
   <data name="Commands.Scope.Tool" xml:space="preserve"><value>vain työkalun sisällä</value></data>
   <data name="Commands.LocalOnly" xml:space="preserve"><value>kiinteä</value></data>
   <data name="Commands.Rules.Title" xml:space="preserve"><value>Säännöt</value></data>
   <data name="Commands.Rules" xml:space="preserve"><value>Yleiset pikanäppäimet vaativat Ctrl-, Alt- tai Win-näppäimen. Työkalujen pikanäppäimet toimivat vain, kun työkalu on aktiivinen (siellä F2–F24 sallitaan yksinään). Näppäimen pitäminen pohjassa ei toista komentoa; pikanäppäin ei koskaan ohita vahvistusta.</value></data>
   <data name="Plugins.BuiltIn.Title" xml:space="preserve"><value>Sisäänrakennetut työkalut</value></data>
-  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>Näppäimet ja osoittimen luona oleva hiiri kuuluvat Backpackiin; kaikki muu on laajennuksia.</value></data>
+  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>Näppäimet ja osoittimen luona oleva hiiri kuuluvat Space.tools:iin; kaikki muu on laajennuksia.</value></data>
   <data name="Plugins.On" xml:space="preserve"><value>päällä</value></data>
   <data name="Plugins.Off" xml:space="preserve"><value>pois</value></data>
   <data name="Plugins.External.Title" xml:space="preserve"><value>Ulkoiset laajennukset</value></data>
   <data name="Plugins.External.Hint" xml:space="preserve"><value>Tähti näyttää laajennuksen sivuvalikossa. Se ei ota laajennusta käyttöön eikä poista sitä.</value></data>
-  <data name="Plugins.TrustNote" xml:space="preserve"><value>Laajennus on ohjelma, joka toimii käyttäjäoikeuksillasi omassa prosessissaan. Backpack rajoittaa, mitä se välittää laajennukselle (ei piilotettua syötettä, ei kenttien sisältöä, ei näyttöä), mutta ei voi suojata sinua haitalliselta koodilta. Ota käyttöön vain luotettavasta lähteestä peräisin olevia laajennuksia.</value></data>
+  <data name="Plugins.TrustNote" xml:space="preserve"><value>Laajennus on ohjelma, joka toimii käyttäjäoikeuksillasi omassa prosessissaan. Space.tools rajoittaa, mitä se välittää laajennukselle (ei piilotettua syötettä, ei kenttien sisältöä, ei näyttöä), mutta ei voi suojata sinua haitalliselta koodilta. Ota käyttöön vain luotettavasta lähteestä peräisin olevia laajennuksia.</value></data>
   <data name="Plugins.SafeMode" xml:space="preserve"><value>Turvallinen käynnistys: laajennuksia ei käynnistetä tässä istunnossa (--no-plugins).</value></data>
   <data name="Plugins.Favorite" xml:space="preserve"><value>Valikossa</value></data>
   <data name="Plugins.Details" xml:space="preserve"><value>Tiedot</value></data>
@@ -779,12 +779,12 @@ Voit asettaa × lopettamaan sovelluksen kohdassa Asetukset → Sovellus.</value>
   <data name="Plugins.Remove" xml:space="preserve"><value>Poista</value></data>
   <data name="Plugins.Update" xml:space="preserve"><value>Päivitä tiedostosta</value></data>
   <data name="Plugins.Import" xml:space="preserve"><value>Tuo laajennus</value></data>
-  <data name="Plugins.FileFilter" xml:space="preserve"><value>Backpack-laajennus</value></data>
+  <data name="Plugins.FileFilter" xml:space="preserve"><value>Space.tools-laajennus</value></data>
   <data name="Plugins.Imported" xml:space="preserve"><value>”{0}” on asennettu ja poistettu käytöstä. Avaa se tarkistaaksesi tiedot ja ottaaksesi sen käyttöön.</value></data>
   <data name="Plugins.Updated" xml:space="preserve"><value>”{0}” päivitettiin versiosta {1} versioon {2}, ja se on poissa käytöstä, kunnes otat sen uudelleen käyttöön.</value></data>
   <data name="Plugins.ImportFailed" xml:space="preserve"><value>Pakettia ei asennettu:</value></data>
   <data name="Plugins.Trust.Title" xml:space="preserve"><value>Ota laajennus käyttöön</value></data>
-  <data name="Plugins.Trust.Message" xml:space="preserve"><value>”{0}” ({1}) on ohjelma. Se toimii omassa prosessissaan käyttäjäoikeuksillasi. Backpack ei voi suojata sinua laajennuksen haitalliselta koodilta. Ota se käyttöön vain, jos luotat sen lähteeseen.</value></data>
+  <data name="Plugins.Trust.Message" xml:space="preserve"><value>”{0}” ({1}) on ohjelma. Se toimii omassa prosessissaan käyttäjäoikeuksillasi. Space.tools ei voi suojata sinua laajennuksen haitalliselta koodilta. Ota se käyttöön vain, jos luotat sen lähteeseen.</value></data>
   <data name="Plugins.Trust.Yes" xml:space="preserve"><value>Luotan, ota käyttöön</value></data>
   <data name="Plugins.Remove.Title" xml:space="preserve"><value>Poista laajennus</value></data>
   <data name="Plugins.Remove.Message" xml:space="preserve"><value>Poistetaanko ”{0}” ja sen asetukset?</value></data>
@@ -826,7 +826,7 @@ Voit asettaa × lopettamaan sovelluksen kohdassa Asetukset → Sovellus.</value>
   <data name="App.More.Title" xml:space="preserve"><value>Lisää tässä osiossa</value></data>
   <data name="App.More.Hint" xml:space="preserve"><value>Nämä sivut ovat myös vasemmassa valikossa kohdassa Sovelluksen asetukset.</value></data>
   <data name="Material.Title" xml:space="preserve"><value>Ikkunan materiaali</value></data>
-  <data name="Material.Hint" xml:space="preserve"><value>Koskee jokaista Backpackin ikkunaa: itse ikkunaa, sivupaneelia, kortteja, valikoita ja valintaikkunoita. Teksti ja ohjausobjektit pysyvät aina peittävinä.</value></data>
+  <data name="Material.Hint" xml:space="preserve"><value>Koskee jokaista Space.tools:in ikkunaa: itse ikkunaa, sivupaneelia, kortteja, valikoita ja valintaikkunoita. Teksti ja ohjausobjektit pysyvät aina peittävinä.</value></data>
   <data name="Material.Kind" xml:space="preserve"><value>Materiaali</value></data>
   <data name="Material.Opaque" xml:space="preserve"><value>Peittävä</value></data>
   <data name="Material.Mica" xml:space="preserve"><value>Mica</value></data>
@@ -839,7 +839,7 @@ Voit asettaa × lopettamaan sovelluksen kohdassa Asetukset → Sovellus.</value>
   <data name="Material.Active" xml:space="preserve"><value>Käytössä nyt: {0}.</value></data>
   <data name="Material.Fallback.NotSupported" xml:space="preserve"><value>Mica ja Akryyli vaativat Windows 11 -version 22H2 tai uudemman. Tässä tietokoneessa käytetään peittävää ulkoasua.</value></data>
   <data name="Material.Fallback.TransparencyOff" xml:space="preserve"><value>Läpinäkyvyystehosteet ovat pois käytöstä Windowsissa (Mukauttaminen → Värit). Peittävää ulkoasua käytetään, kunnes otat ne käyttöön.</value></data>
-  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>Suuri kontrasti on käytössä: Backpack käyttää peittäviä pintoja eikä hehkua.</value></data>
+  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>Suuri kontrasti on käytössä: Space.tools käyttää peittäviä pintoja eikä hehkua.</value></data>
   <data name="Material.Note" xml:space="preserve"><value>Valikot ja työkaluvihjeet ovat erillisiä ponnahdusikkunoita; Windows ei anna niille järjestelmämateriaalia, joten niissä on tiivis täyttö.</value></data>
   <data name="Glow.Title" xml:space="preserve"><value>Korostehehku</value></data>
   <data name="Glow.Enable" xml:space="preserve"><value>Korosteosien hehku</value></data>
@@ -848,7 +848,7 @@ Voit asettaa × lopettamaan sovelluksen kohdassa Asetukset → Sovellus.</value>
   <data name="Glow.Intensity" xml:space="preserve"><value>Hehkun voimakkuus</value></data>
   <data name="Fonts.Ui.Title" xml:space="preserve"><value>Otsikoiden fontti</value></data>
   <data name="Fonts.Ui" xml:space="preserve"><value>Otsikot ja ohjelman nimi</value></data>
-  <data name="Fonts.UiHint" xml:space="preserve"><value>Sivujen ja korttien otsikot sekä nimi ”Backpack”. Kaikki muu teksti pysyy luettavuuden vuoksi vakiofontissa. Tallennetaan profiiliin.</value></data>
+  <data name="Fonts.UiHint" xml:space="preserve"><value>Sivujen ja korttien otsikot sekä nimi ”Space.tools”. Kaikki muu teksti pysyy luettavuuden vuoksi vakiofontissa. Tallennetaan profiiliin.</value></data>
   <data name="Fonts.UiNote" xml:space="preserve"><value>Molemmat fontit ovat sisäänrakennettuja eikä niitä asenneta Windowsiin.</value></data>
   <data name="Fonts.Keycap.Title" xml:space="preserve"><value>Näppäinten fontti</value></data>
   <data name="Fonts.Keycap" xml:space="preserve"><value>Näppäinmerkintöjen fontti</value></data>
@@ -936,7 +936,7 @@ Voit asettaa × lopettamaan sovelluksen kohdassa Asetukset → Sovellus.</value>
   <data name="Plugins.Command.Hold" xml:space="preserve"><value>Toimii pidettäessä</value></data>
   <data name="Plugins.Command.Off" xml:space="preserve"><value>Käytettävissä, kun laajennus on otettu käyttöön.</value></data>
   <data name="Plugins.Bundled.Title" xml:space="preserve"><value>Tekijän laajennukset, joita ei ole asennettu</value></data>
-  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>Ne toimitetaan Backpackin mukana. Poistamaasi laajennusta ei lisätä takaisin itsestään; lisää se tästä. Aiempien sisäänrakennettujen työkalujen asetukset ja pikanäppäimet siirretään. Ota sen jälkeen kukin käyttöön — Backpack pyytää ensin vahvistamaan luottamuksen.</value></data>
+  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>Ne toimitetaan Space.tools:in mukana. Poistamaasi laajennusta ei lisätä takaisin itsestään; lisää se tästä. Aiempien sisäänrakennettujen työkalujen asetukset ja pikanäppäimet siirretään. Ota sen jälkeen kukin käyttöön — Space.tools pyytää ensin vahvistamaan luottamuksen.</value></data>
   <data name="Plugins.Bundled.Import" xml:space="preserve"><value>Lisää takaisin</value></data>
   <data name="Plugins.Bundled.Done" xml:space="preserve"><value>Lisätty: {0}. Ota laajennukset käyttöön niiden korteista.</value></data>
   <data name="Draw.OpacityValue" xml:space="preserve"><value>Peittävyys: {0} %</value></data>
@@ -953,8 +953,8 @@ Voit asettaa × lopettamaan sovelluksen kohdassa Asetukset → Sovellus.</value>
   <data name="Labels.SizeHint" xml:space="preserve"><value>Osuus merkinnän vakiokoosta.</value></data>
   <data name="Labels.OffsetX" xml:space="preserve"><value>Vaakasiirtymä</value></data>
   <data name="Labels.OffsetY" xml:space="preserve"><value>Pystysiirtymä</value></data>
-  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>Backpackin piirtämä suurennuslasi (laajennukselle ei välitetä näyttökuvaa)</value></data>
-  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>alueen ympärillä oleva himmennys, jonka Backpack piirtää</value></data>
+  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>Space.tools:in piirtämä suurennuslasi (laajennukselle ei välitetä näyttökuvaa)</value></data>
+  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>alueen ympärillä oleva himmennys, jonka Space.tools piirtää</value></data>
   <data name="Labels.MainSize" xml:space="preserve"><value>Päämerkinnän koko</value></data>
   <data name="Labels.MainSizeHint" xml:space="preserve"><value>Osuus merkinnän vakiokoosta; kahden merkinnän tilassa pääkirjain on hieman pienempi.</value></data>
   <data name="Labels.OffsetHint" xml:space="preserve"><value>Valitun kulman turvallisesta pisteestä; positiiviset arvot siirtävät näppäimen pinnan keskustaa kohti.</value></data>
@@ -968,7 +968,7 @@ Voit asettaa × lopettamaan sovelluksen kohdassa Asetukset → Sovellus.</value>
   <data name="Surface.LiquidGlass" xml:space="preserve"><value>Liquid Glass</value></data>
   <data name="Surface.Neon" xml:space="preserve"><value>Backpack Neon</value></data>
   <data name="Surface.Standard.Hint" xml:space="preserve"><value>Rauhalliset kortit pehmeillä neutraaleilla reunoilla.</value></data>
-  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Lasikortit, joissa on kiilto ja vaaleat liukuvärireunat. Tämä on Backpackin ulkoasu, ei Windowsin järjestelmätehoste; Mican tai Akryylin kanssa materiaali kuultaa läpi.</value></data>
+  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Lasikortit, joissa on kiilto ja vaaleat liukuvärireunat. Tämä on Space.tools:in ulkoasu, ei Windowsin järjestelmätehoste; Mican tai Akryylin kanssa materiaali kuultaa läpi.</value></data>
   <data name="Surface.Neon.Hint" xml:space="preserve"><value>Tummin pohja, ohuet reunat teeman hehkuvärissä ja pehmeä hehku aktiivisissa osissa. Kortit pysyvät rauhallisina, kentät selkeämpinä, valinta on kirkkain. Teksti ei hehku.</value></data>
   <data name="Surface.HighContrast" xml:space="preserve"><value>Suuri kontrasti on käytössä: vakiotyyliä käytetään, kunnes se poistetaan käytöstä.</value></data>
   <data name="Backdrop.Kind" xml:space="preserve"><value>Materiaali</value></data>
@@ -990,10 +990,10 @@ Voit asettaa × lopettamaan sovelluksen kohdassa Asetukset → Sovellus.</value>
   <data name="IndicatorStyle.Hint" xml:space="preserve"><value>Ulkoasu, jota Asettelun ilmaisin -laajennus käyttää, kun sen Ulkoasu on ”Ilmaisimen tyyli”. Milloin ja missä se näkyy, asetetaan laajennuksen sivulla.</value></data>
   <data name="App.Shot.Hint" xml:space="preserve"><value>Piirtopohjalla otetut kuvakaappaukset tallennetaan tänne.</value></data>
   <data name="Plugins.Creator" xml:space="preserve"><value>Tekijältä</value></data>
-  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Toimitettu tämän Backpack-version mukana: asennettu paketti vastaa toimitusluetteloa SHA-256-tarkistussumman perusteella. Tämä ei ole julkaisijan kryptografinen allekirjoitus.</value></data>
+  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Toimitettu tämän Space.tools-version mukana: asennettu paketti vastaa toimitusluetteloa SHA-256-tarkistussumman perusteella. Tämä ei ole julkaisijan kryptografinen allekirjoitus.</value></data>
   <data name="Note.ToolsArePlugins" xml:space="preserve"><value>Piirtäminen ja asettelun ilmaisin ovat nyt laajennuksia: {0}. Asetuksesi ja pikanäppäimesi siirrettiin. Ne pysyvät pois käytöstä, kunnes otat ne käyttöön kohdassa Laajennukset.</value></data>
-  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>Backpackin piirtämä piirtopohja (laajennus ei saa piirroksia eikä näyttökuvia)</value></data>
-  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>Backpackin piirtämä ilmaisin näytön päällä</value></data>
+  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>Space.tools:in piirtämä piirtopohja (laajennus ei saa piirroksia eikä näyttökuvia)</value></data>
+  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>Space.tools:in piirtämä ilmaisin näytön päällä</value></data>
   <data name="Plugins.Cap.input.layout" xml:space="preserve"><value>näppäimistöasettelun muutokset (ei näppäinpainalluksia)</value></data>
   <data name="Plugins.Display.Title" xml:space="preserve"><value>Näkymä</value></data>
   <data name="Plugins.Symbol" xml:space="preserve"><value>Kuvake</value></data>
@@ -1025,5 +1025,9 @@ Voit asettaa × lopettamaan sovelluksen kohdassa Asetukset → Sovellus.</value>
   <data name="Snapshot.Button.Replace" xml:space="preserve"><value>Korvaa: kaappaa uusi alue</value></data>
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Piilota (kaappaus jää muistiin)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Poista kaappaus</value></data>
-  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>Backpackin piirtämä kaappaus näytön alueesta (laajennus ei saa kuvaa)</value></data>
+  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>Space.tools:in piirtämä kaappaus näytön alueesta (laajennus ei saa kuvaa)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>Ohjelman kuvake</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>Ikkunoissa, valikossa ja ohjelman pikakuvakkeissa.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>Värillinen</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Mustavalkoinen</value></data>
 </root>

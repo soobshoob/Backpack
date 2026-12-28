@@ -61,7 +61,7 @@ public partial class OverlayWindow : Window
         {
             Child = row,
             Background = new SolidColorBrush(Color.FromArgb(0xD9, 0x11, 0x15, 0x13)),
-            BorderBrush = new SolidColorBrush(Color.FromArgb(0x66, 0x31, 0xC9, 0x9A)),
+            BorderBrush = new SolidColorBrush(Color.FromArgb(0x66, 0x56, 0x8C, 0xFF)),
             BorderThickness = new Thickness(1),
             CornerRadius = new CornerRadius(12),
             Padding = new Thickness(12, 6, 14, 6),

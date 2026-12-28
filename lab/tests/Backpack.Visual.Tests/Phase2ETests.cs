@@ -732,12 +732,13 @@ public class Phase2ETests
 
             string svg = LogoArt.ToSvg();
             Assert.DoesNotContain("<text", svg);
-            // Backpack (Phase 4E): только контур рюкзака без подложки — линии без заливки, без градиента и прямоугольника фона.
-            Assert.Contains("<title>Backpack</title>", svg);
+            // Backpack (Phase 4E): только контур рюкзака без подложки — линии без заливки, цветом семьи Space (градиент), без прямоугольника фона.
+            Assert.Contains("<title>Space.tools</title>", svg);
             Assert.DoesNotContain("<rect", svg);
-            Assert.DoesNotContain("linearGradient", svg);
+            Assert.Contains("linearGradient", svg);
+            Assert.DoesNotContain("linearGradient", LogoArt.ToSvg(color: LogoArt.IconColor));
             Assert.Equal(LogoArt.Spec.Full.Paths.Count, System.Text.RegularExpressions.Regex.Matches(svg, "<path ").Count);
-            Assert.Contains("fill=\"none\" stroke=\"" + LogoArt.IconColor + "\"", svg);
+            Assert.Contains("fill=\"none\" stroke=\"url(#s)\"", svg);
 
             var bmp = LogoArt.Render(16, simplified: true);
             var px = new byte[16 * 16 * 4];

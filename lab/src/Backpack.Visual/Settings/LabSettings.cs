@@ -213,7 +213,7 @@ public sealed record MouseCursorSettings(bool Enabled, bool ShowIcon, bool ShowC
 {
     public static MouseCursorSettings Default { get; } = new(false, true, true, 22, 22);
 
-    public static readonly ThemeColor DefaultHighlight = new(0x31, 0xC9, 0x9A, 0x55);
+    public static readonly ThemeColor DefaultHighlight = new(0x56, 0x8C, 0xFF, 0x55);
 
     public ThemeColor Highlight => HighlightColor ?? DefaultHighlight;
 }

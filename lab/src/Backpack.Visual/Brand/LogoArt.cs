@@ -22,10 +22,26 @@ namespace Backpack.Visual.Brand;
 public static class LogoArt
 {
     /// <summary>
-    /// Цвет файлов значка программы (ICO, SVG): изумрудный между акцентом (#087F5B) и свечением (#31C99A) сайта. Свечение сайта на
-    /// светлой панели задач Windows даёт контраст около 2:1 и теряется; этот оттенок читается на светлой и на тёмной панели.
+    /// Средний цвет значка программы. Сам значок (ICO, SVG, окно) — градиент семьи Space (<see cref="IconStops"/>): общий синий
+    /// слева сверху, свой цвет программы — изумрудный, прежний цвет рюкзака, — справа снизу. Рисунок тот же.
     /// </summary>
-    public const string IconColor = "#1FA67C";
+    public const string IconColor = "#3FA2EE";
+
+    /// <summary>Градиент значка (доля пути и цвет), от точки (4, 2) до (20, 22) сетки 24×24. Общий источник — space.explore/brand/family.</summary>
+    public static readonly (double Offset, string Color)[] IconStops = [(0, "#62B6FF"), (0.45, "#3FA2EE"), (1, "#2CCB97")];
+
+    /// <summary>Кисть градиента в координатах сетки: рисунок из нескольких контуров красится как одно целое.</summary>
+    public static LinearGradientBrush IconBrush()
+    {
+        var b = new LinearGradientBrush { MappingMode = BrushMappingMode.Absolute, StartPoint = new Point(4, 2), EndPoint = new Point(20, 22) };
+        foreach (var (offset, color) in IconStops)
+        {
+            b.GradientStops.Add(new GradientStop(Hex(color), offset));
+        }
+
+        b.Freeze();
+        return b;
+    }
 
     /// <summary>Источник знака (для «О программе», отчётов и проверок).</summary>
     public const string Source = "lucide-react 0.468.0 · icons/backpack.js (Website/src/App.tsx → .brand)";
@@ -55,13 +71,13 @@ public static class LogoArt
 
     private static Color Hex(string hex) => (Color)ColorConverter.ConvertFromString(hex);
 
-    /// <summary>Рисунок логотипа в квадрате <paramref name="size"/>: контур цветом <paramref name="color"/> (без подложки).</summary>
+    /// <summary>Рисунок логотипа в квадрате <paramref name="size"/>: контур цветом <paramref name="color"/>, без цвета — градиентом (без подложки).</summary>
     public static DrawingGroup Drawing(double size, bool simplified = false, Color? color = null, bool iconFrame = false)
     {
         var spec = simplified || size <= 24 ? Spec.Small : Spec.Full;
         double k = size / spec.Canvas;
         double stroke = iconFrame ? IconStroke(size, spec) : spec.Stroke;
-        var pen = new Pen(new SolidColorBrush(color ?? Hex(IconColor)), stroke) { StartLineCap = PenLineCap.Round, EndLineCap = PenLineCap.Round, LineJoin = PenLineJoin.Round };
+        var pen = new Pen(color is { } c ? new SolidColorBrush(c) : IconBrush(), stroke) { StartLineCap = PenLineCap.Round, EndLineCap = PenLineCap.Round, LineJoin = PenLineJoin.Round };
         var geometries = spec.Paths.Select(Geometry.Parse).ToList();
         var g = new DrawingGroup();
         using (var dc = g.Open())
@@ -143,7 +159,7 @@ public static class LogoArt
     /// <summary>Изображение значка заданного цвета (то же, что <see cref="WindowIcon"/>).</summary>
     public static ImageSource Image(double size, Color? color = null) => WindowIcon(color);
 
-    /// <summary>Логотип для окон: вектор с кистью темы <c>Ko.LogoBrush</c> (меняется вместе с темой без перестройки).</summary>
+    /// <summary>Логотип для окон: вектор с кистью темы <c>Ko.LogoMarkBrush</c> (меняется вместе с темой без перестройки).</summary>
     public static FrameworkElement Themed(double size)
     {
         var spec = size <= 24 ? Spec.Small : Spec.Full;
@@ -158,26 +174,32 @@ public static class LogoArt
                 StrokeEndLineCap = PenLineCap.Round,
                 StrokeLineJoin = PenLineJoin.Round,
             };
-            p.SetResourceReference(Shape.StrokeProperty, "Ko.LogoBrush");
+            p.SetResourceReference(Shape.StrokeProperty, "Ko.LogoMarkBrush");
             canvas.Children.Add(p);
         }
 
         var box = new Viewbox { Width = size, Height = size, Child = canvas, Stretch = Stretch.Uniform };
-        System.Windows.Automation.AutomationProperties.SetName(box, "Backpack");
+        System.Windows.Automation.AutomationProperties.SetName(box, AppInfo.ProductName);
         return box;
     }
 
-    /// <summary>Редактируемый исходник SVG из тех же контуров (цвет — <paramref name="color"/>).</summary>
-    public static string ToSvg(bool simplified = false, string color = IconColor)
+    /// <summary>Редактируемый исходник SVG из тех же контуров (цвет — <paramref name="color"/>, без него — градиент).</summary>
+    public static string ToSvg(bool simplified = false, string? color = null)
     {
         var s = simplified ? Spec.Small : Spec.Full;
         var inv = CultureInfo.InvariantCulture;
         string F(double v) => Math.Round(v, 3).ToString(inv);
         var sb = new StringBuilder();
         sb.AppendLine($"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"{F(s.Canvas)}\" height=\"{F(s.Canvas)}\" viewBox=\"0 0 {F(s.Canvas)} {F(s.Canvas)}\">");
-        sb.AppendLine("  <title>Backpack</title>");
-        sb.AppendLine("  <!-- Backpack logo: backpack outline only, no background. Generated by LogoArt.ToSvg; edit Spec there to keep the app icon in sync. -->");
-        sb.AppendLine($"  <g fill=\"none\" stroke=\"{color}\" stroke-width=\"{F(s.Stroke)}\" stroke-linecap=\"round\" stroke-linejoin=\"round\">");
+        sb.AppendLine($"  <title>{AppInfo.ProductName}</title>");
+        sb.AppendLine("  <!-- Space.tools logo: backpack outline only, no background. Generated by LogoArt.ToSvg; edit Spec there to keep the app icon in sync. -->");
+        if (color is null)
+        {
+            sb.AppendLine("  <defs><linearGradient id=\"s\" gradientUnits=\"userSpaceOnUse\" x1=\"4\" y1=\"2\" x2=\"20\" y2=\"22\">" +
+                string.Concat(IconStops.Select(x => $"<stop offset=\"{F(x.Offset)}\" stop-color=\"{x.Color}\"/>")) + "</linearGradient></defs>");
+        }
+
+        sb.AppendLine($"  <g fill=\"none\" stroke=\"{color ?? "url(#s)"}\" stroke-width=\"{F(s.Stroke)}\" stroke-linecap=\"round\" stroke-linejoin=\"round\">");
         foreach (var d in s.Paths)
         {
             sb.AppendLine($"    <path d=\"{d}\"/>");
@@ -190,7 +212,7 @@ public static class LogoArt
 
     /// <summary>
     /// Файл ICO с несколькими размерами (PNG внутри). До 24 px включительно — упрощённая версия, начиная с 32 px — полная (при
-    /// <paramref name="simplifiedOnly"/> — везде упрощённая, для трея). Цвет — <paramref name="color"/> (по умолчанию изумрудный).
+    /// <paramref name="simplifiedOnly"/> — везде упрощённая, для трея). Цвет — <paramref name="color"/> (по умолчанию градиент).
     /// </summary>
     public static byte[] Ico(IReadOnlyList<int> sizes, bool simplifiedOnly = false, Color? color = null)
     {

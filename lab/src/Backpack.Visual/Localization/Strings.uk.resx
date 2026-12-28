@@ -7,14 +7,14 @@
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <data name="About.Author" xml:space="preserve"><value>Автор</value></data>
   <data name="About.AutoCheck" xml:space="preserve"><value>Перевіряти автоматично</value></data>
-  <data name="About.AutoCheckHint" xml:space="preserve"><value>Раз на добу, поки працює Backpack. Лише запит до GitHub; налаштування й введення не надсилаються.</value></data>
+  <data name="About.AutoCheckHint" xml:space="preserve"><value>Раз на добу, поки працює Space.tools. Лише запит до GitHub; налаштування й введення не надсилаються.</value></data>
   <data name="About.Channel" xml:space="preserve"><value>Канал</value></data>
   <data name="About.ChannelHint" xml:space="preserve"><value>Stable ніколи не пропонує попередні версії.</value></data>
   <data name="About.Check" xml:space="preserve"><value>Перевірити</value></data>
   <data name="About.Checking" xml:space="preserve"><value>Перевірка…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Перевірити зараз</value></data>
   <data name="About.License" xml:space="preserve"><value>Ліцензія</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Ядро Backpack. Повний текст — файл LICENSE поруч із програмою та в репозиторії; повідомлення про авторські права — у NOTICE. SDK плагінів і плагіни від творця мають окремі умови (LICENSE-STATUS.md). Кнопка відкриває офіційну сторінку.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Ядро Space.tools. Повний текст — файл LICENSE поруч із програмою та в репозиторії; повідомлення про авторські права — у NOTICE. SDK плагінів і плагіни від творця мають окремі умови (LICENSE-STATUS.md). Кнопка відкриває офіційну сторінку.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>Автор ще не вибрав ліцензію проєкту.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>ще не вибрано</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>не налаштовано</value></data>
@@ -28,8 +28,8 @@
   <data name="About.ThirdParty" xml:space="preserve"><value>Сторонні компоненти</value></data>
   <data name="About.ThirdPartyLine" xml:space="preserve"><value>{0} · {1}</value></data>
   <data name="About.ThirdPartyNote" xml:space="preserve"><value>Тексти ліцензій — у папці Licenses поруч із програмою.</value></data>
-  <data name="About.Title" xml:space="preserve"><value>Backpack</value></data>
-  <data name="About.UpdateNote" xml:space="preserve"><value>Backpack ніколи не завантажує й не запускає оновлення сама: сторінка завантаження відкривається у браузері.</value></data>
+  <data name="About.Title" xml:space="preserve"><value>Space.tools (Backpack)</value></data>
+  <data name="About.UpdateNote" xml:space="preserve"><value>Space.tools ніколи не завантажує й не запускає оновлення сама: сторінка завантаження відкривається у браузері.</value></data>
   <data name="About.Updates" xml:space="preserve"><value>Оновлення</value></data>
   <data name="About.UpdateSource" xml:space="preserve"><value>Джерело випусків</value></data>
   <data name="About.UpdateSourceNone" xml:space="preserve"><value>Репозиторій із випусками в цій збірці не задано, тому оновлення перевірити не можна.</value></data>
@@ -53,7 +53,7 @@
   <data name="App.Language.Title" xml:space="preserve"><value>Мова</value></data>
   <data name="App.Theme" xml:space="preserve"><value>Світла чи темна</value></data>
   <data name="App.Theme.Dark" xml:space="preserve"><value>Темна</value></data>
-  <data name="App.Theme.Hint" xml:space="preserve"><value>Світлі або темні вікна Backpack. Кейкапи, індикатор і миша зберігають власні кольори.</value></data>
+  <data name="App.Theme.Hint" xml:space="preserve"><value>Світлі або темні вікна Space.tools. Кейкапи, індикатор і миша зберігають власні кольори.</value></data>
   <data name="App.Theme.Light" xml:space="preserve"><value>Світла</value></data>
   <data name="App.Theme.System" xml:space="preserve"><value>Системна</value></data>
   <data name="App.Tray.Close" xml:space="preserve"><value>Закриття головного вікна</value></data>
@@ -64,7 +64,7 @@
   <data name="App.Tray.Note" xml:space="preserve"><value>Windows сама вирішує, чи буде значок на панелі, чи під стрілкою ^.</value></data>
   <data name="App.Autostart.Title" xml:space="preserve"><value>Автозапуск</value></data>
   <data name="App.Autostart" xml:space="preserve"><value>Запускати разом із Windows</value></data>
-  <data name="App.Autostart.Hint" xml:space="preserve"><value>Backpack запускається в області сповіщень під час входу в Windows. Права адміністратора не потрібні.</value></data>
+  <data name="App.Autostart.Hint" xml:space="preserve"><value>Space.tools запускається в області сповіщень під час входу в Windows. Права адміністратора не потрібні.</value></data>
   <data name="App.Autostart.OtherCopy" xml:space="preserve"><value>Автозапуск налаштовано для іншої копії: {0}. Увімкніть, щоб натомість запускалася ця копія.</value></data>
   <data name="App.Autostart.Missing" xml:space="preserve"><value>Автозапуск указує на файл, якого вже немає: {0}. Увімкніть, щоб запускалася ця копія.</value></data>
   <data name="App.Autostart.Disabled" xml:space="preserve"><value>Вимкнено у списку автозавантаження Windows. Увімкніть тут, щоб знову дозволити.</value></data>
@@ -143,7 +143,7 @@
   <data name="Demo.TrailFade.Title" xml:space="preserve"><value>Слід, що згасає</value></data>
   <data name="Demo.TrailNone.Text" xml:space="preserve"><value>Кожна нова літера замінює попередню; на екрані лише поточна клавіша.</value></data>
   <data name="Demo.TrailNone.Title" xml:space="preserve"><value>Спокійний набір</value></data>
-  <data name="Demo.WindowTitle" xml:space="preserve"><value>Backpack — приклад</value></data>
+  <data name="Demo.WindowTitle" xml:space="preserve"><value>Space.tools — приклад</value></data>
   <data name="Diag.BuildError" xml:space="preserve"><value>Не вдалося побудувати діагностику: {0}</value></data>
   <data name="Diag.Checklist" xml:space="preserve"><value>1. Оверлей унизу екрана не забирає фокус: друкуйте в Блокноті — курсор лишається в Блокноті.
 2. Клацніть кейкап на оверлеї — клацання доходить до вікна під ним.
@@ -183,7 +183,7 @@
   <data name="Diag.Layout.NotStarted" xml:space="preserve"><value>не запущено</value></data>
   <data name="Diag.Layout.Off" xml:space="preserve"><value>вимкнено</value></data>
   <data name="Diag.Layout.Polling" xml:space="preserve"><value>спостереження триває</value></data>
-  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   опитувань {0}: немає вікна {1}, немає HKL {2}, вікна Backpack {3}; вихідних значень {4}; показано у вікні {5}, під час переходу {6}, приховано налаштуванням {7}</value></data>
+  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   опитувань {0}: немає вікна {1}, немає HKL {2}, вікна Space.tools {3}; вихідних значень {4}; показано у вікні {5}, під час переходу {6}, приховано налаштуванням {7}</value></data>
   <data name="Diag.Layout.Source" xml:space="preserve"><value>   джерело HKL: потік вікна з фокусом {0}, активного вікна {1}, власника вікна {2}; потік фокуса ≠ потоку вікна: {3}; HKL фокуса ≠ HKL власника: {4}</value></data>
   <data name="Diag.ModeFromSettings" xml:space="preserve"><value>Режим: {0}, основне джерело: {1}, затримка: {2} мс (з налаштувань)</value></data>
   <data name="Diag.ModeOverride" xml:space="preserve"><value>Режим: {0}, основне джерело: {1}, затримка: {2} мс (--linger-ms)</value></data>
@@ -212,7 +212,7 @@
   <data name="Diag.UpToUs" xml:space="preserve"><value>≤{0} мкс</value></data>
   <data name="Diag.Us" xml:space="preserve"><value>{0} мкс</value></data>
   <data name="Diag.Visible" xml:space="preserve"><value>видно</value></data>
-  <data name="Diag.WindowTitle" xml:space="preserve"><value>Backpack — діагностика</value></data>
+  <data name="Diag.WindowTitle" xml:space="preserve"><value>Space.tools — діагностика</value></data>
   <data name="Dialog.Cancel" xml:space="preserve"><value>Скасувати</value></data>
   <data name="Dialog.Ok" xml:space="preserve"><value>OK</value></data>
   <data name="Draw.Clear" xml:space="preserve"><value>Очистити все</value></data>
@@ -299,7 +299,7 @@
   <data name="Help.ImageZoomHint" xml:space="preserve"><value>Клацніть, щоб збільшити</value></data>
   <data name="Help.NothingFound" xml:space="preserve"><value>Нічого не знайдено</value></data>
   <data name="Help.Search" xml:space="preserve"><value>Пошук у довідці</value></data>
-  <data name="Help.WindowTitle" xml:space="preserve"><value>Довідка Backpack — {0}</value></data>
+  <data name="Help.WindowTitle" xml:space="preserve"><value>Довідка Space.tools — {0}</value></data>
   <data name="Help.ZoomIn" xml:space="preserve"><value>Більший текст</value></data>
   <data name="Help.ZoomOut" xml:space="preserve"><value>Менший текст</value></data>
   <data name="HelpSection.Diag.Title" xml:space="preserve"><value>Перевірки</value></data>
@@ -348,7 +348,7 @@
   <data name="Hotkeys.Hide.Title" xml:space="preserve"><value>Що приховує «приховати відображення»</value></data>
   <data name="Hotkeys.Hint" xml:space="preserve"><value>Налаштування цього комп’ютера: імпорт профілю їх не змінює. Клацніть поле й натисніть сполучення.</value></data>
   <data name="Hotkeys.Lens" xml:space="preserve"><value>Жива лінза</value></data>
-  <data name="Hotkeys.Note" xml:space="preserve"><value>F1 залишається локальною у вікнах Backpack. Глобальна гаряча клавіша перехоплює лише своє сполучення; інше введення не пригнічується. Утримання клавіш не повторює дію.</value></data>
+  <data name="Hotkeys.Note" xml:space="preserve"><value>F1 залишається локальною у вікнах Space.tools. Глобальна гаряча клавіша перехоплює лише своє сполучення; інше введення не пригнічується. Утримання клавіш не повторює дію.</value></data>
   <data name="Hotkeys.NotSet" xml:space="preserve"><value>не призначено</value></data>
   <data name="Hotkeys.PressKeys" xml:space="preserve"><value>Натисніть сполучення…</value></data>
   <data name="Hotkeys.Radial" xml:space="preserve"><value>Радіальне меню (у режимі малювання)</value></data>
@@ -356,7 +356,7 @@
   <data name="Hotkeys.Screenshot" xml:space="preserve"><value>Знімок екрана (у режимі малювання)</value></data>
   <data name="Hotkeys.ScreenshotNote" xml:space="preserve"><value>Клавіша знімка діє лише в режимі малювання, тому для неї можна вибрати одну клавішу, наприклад F2.</value></data>
   <data name="Hotkeys.Status.Busy" xml:space="preserve"><value>Зайнято іншою програмою. Виберіть інше сполучення.</value></data>
-  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Уже використовується іншою дією Backpack.</value></data>
+  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Уже використовується іншою дією Space.tools.</value></data>
   <data name="Hotkeys.Status.Failed" xml:space="preserve"><value>Windows не зареєструвала сполучення.</value></data>
   <data name="Hotkeys.Status.Invalid" xml:space="preserve"><value>Потрібні Ctrl, Alt або Win і ще одна клавіша.</value></data>
   <data name="Hotkeys.Status.NotSet" xml:space="preserve"><value>Не призначено.</value></data>
@@ -372,7 +372,7 @@
   <data name="Keys.Chords" xml:space="preserve"><value>Об’єднувати клавіші</value></data>
   <data name="Keys.Chords.AnyHeld" xml:space="preserve"><value>Будь-які одночасно утримувані клавіші</value></data>
   <data name="Keys.Chords.Hint" xml:space="preserve"><value>Не залежить від «Усі клавіші / Лише сполучення».</value></data>
-  <data name="Keys.Chords.Limits" xml:space="preserve"><value>Backpack показує те, що повідомляють клавіатура й Windows. Деякі сполучення раніше перехоплюють Windows чи інші програми, а деякі клавіатури їх не передають.</value></data>
+  <data name="Keys.Chords.Limits" xml:space="preserve"><value>Space.tools показує те, що повідомляють клавіатура й Windows. Деякі сполучення раніше перехоплюють Windows чи інші програми, а деякі клавіатури їх не передають.</value></data>
   <data name="Keys.Chords.Modifiers" xml:space="preserve"><value>З Ctrl, Alt, Shift, Win</value></data>
   <data name="Keys.Chords.Note" xml:space="preserve"><value>Клавіші об’єднуються, лише коли справді утримуються разом довше за поріг; перекриття під час швидкого набору не об’єднується.</value></data>
   <data name="Keys.Chords.Title" xml:space="preserve"><value>Що утворює сполучення</value></data>
@@ -456,7 +456,7 @@
   <data name="Mouse.SideButtons" xml:space="preserve"><value>Бічні кнопки</value></data>
   <data name="Mouse.SideButtons.Hidden" xml:space="preserve"><value>Приховати</value></data>
   <data name="Mouse.SideButtons.Left" xml:space="preserve"><value>Ліворуч</value></data>
-  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Показуються X1 (назад) і X2 (уперед). Кнопки, перепризначені драйвером миші, не надходять до Backpack окремо.</value></data>
+  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Показуються X1 (назад) і X2 (уперед). Кнопки, перепризначені драйвером миші, не надходять до Space.tools окремо.</value></data>
   <data name="Mouse.SideButtons.One" xml:space="preserve"><value>Одна</value></data>
   <data name="Mouse.SideButtons.Right" xml:space="preserve"><value>Праворуч</value></data>
   <data name="Mouse.SideButtons.Side" xml:space="preserve"><value>Сторона</value></data>
@@ -481,7 +481,7 @@
   <data name="Outcome.Baseline" xml:space="preserve"><value>запам’ятано вихідне значення</value></data>
   <data name="Outcome.NoForeground" xml:space="preserve"><value>немає активного вікна</value></data>
   <data name="Outcome.NotStarted" xml:space="preserve"><value>ще немає</value></data>
-  <data name="Outcome.OwnWindow" xml:space="preserve"><value>вікно Backpack (не враховується)</value></data>
+  <data name="Outcome.OwnWindow" xml:space="preserve"><value>вікно Space.tools (не враховується)</value></data>
   <data name="Outcome.ShownInWindow" xml:space="preserve"><value>показано: зміна у вікні</value></data>
   <data name="Outcome.ShownWindowSwitch" xml:space="preserve"><value>показано: перехід у вікно з іншою мовою</value></data>
   <data name="Outcome.SuppressedWindowSwitch" xml:space="preserve"><value>не показано: перехід між вікнами (вимкнено в налаштуваннях)</value></data>
@@ -504,7 +504,7 @@
   <data name="Profile.Error.Name" xml:space="preserve"><value>Назва профілю відсутня або довша за 64 символи.</value></data>
   <data name="Profile.Error.Newer" xml:space="preserve"><value>Профіль створено новішою версією (формат {0}).</value></data>
   <data name="Profile.Error.NoSettings" xml:space="preserve"><value>У профілі немає розділу налаштувань.</value></data>
-  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Це не файл профілю Backpack.</value></data>
+  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Це не файл профілю Space.tools.</value></data>
   <data name="Profile.Error.NoVersion" xml:space="preserve"><value>Не вказано версію формату профілю.</value></data>
   <data name="Profile.Error.ReadFailed" xml:space="preserve"><value>Не вдалося прочитати файл профілю ({0}).</value></data>
   <data name="Profile.Error.Styles" xml:space="preserve"><value>Список «styles» пошкоджений або задовгий (не більше 16 стилів).</value></data>
@@ -523,8 +523,8 @@
   <data name="Profiles.Duplicate" xml:space="preserve"><value>Дублювати</value></data>
   <data name="Profiles.Error.Name" xml:space="preserve"><value>Введіть назву від 1 до 64 символів.</value></data>
   <data name="Profiles.Export" xml:space="preserve"><value>Експорт…</value></data>
-  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>Файлові діалоги Windows мають тему й мову Windows, а не налаштувань Backpack.</value></data>
-  <data name="Profiles.FileFilter" xml:space="preserve"><value>Профіль Backpack</value></data>
+  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>Файлові діалоги Windows мають тему й мову Windows, а не налаштувань Space.tools.</value></data>
+  <data name="Profiles.FileFilter" xml:space="preserve"><value>Профіль Space.tools</value></data>
   <data name="Profiles.Import" xml:space="preserve"><value>Імпорт…</value></data>
   <data name="Profiles.Imported.Later" xml:space="preserve"><value>Пізніше</value></data>
   <data name="Profiles.Imported.Message" xml:space="preserve"><value>Профіль «{0}» додано до списку. Завантажити його зараз?</value></data>
@@ -569,7 +569,7 @@
   <data name="Settings.Problem.Enum" xml:space="preserve"><value>{0}: «{1}» не входить до {2}; використано типове значення.</value></data>
   <data name="Settings.Problem.Integer" xml:space="preserve"><value>{0}: очікується ціле число; використано {1}.</value></data>
   <data name="Settings.Problem.Newer" xml:space="preserve"><value>Налаштування збережено новішою версією (формат {0}); використано типові налаштування, файл не перезаписується.</value></data>
-  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>Файл не є файлом налаштувань Backpack; використано типові налаштування.</value></data>
+  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>Файл не є файлом налаштувань Space.tools; використано типові налаштування.</value></data>
   <data name="Settings.Problem.NotObject" xml:space="preserve"><value>Файл налаштувань не містить об’єкта JSON; використано типові налаштування.</value></data>
   <data name="Settings.Problem.NotSection" xml:space="preserve"><value>«{0}» має бути об’єктом; для нього використано типові значення.</value></data>
   <data name="Settings.Problem.NoVersion" xml:space="preserve"><value>Не вказано версію формату налаштувань; використано типові налаштування.</value></data>
@@ -582,13 +582,13 @@
   <data name="Settings.Problem.Unsupported" xml:space="preserve"><value>Непідтримувана версія формату налаштувань: {0}; використано типові налаштування.</value></data>
   <data name="Settings.ResetSection" xml:space="preserve"><value>Скинути розділ</value></data>
   <data name="Settings.ToTray" xml:space="preserve"><value>Згорнути в трей</value></data>
-  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Ховає всі вікна Backpack; оверлей продовжує працювати. Повернути — значком в області сповіщень.</value></data>
-  <data name="Settings.WindowTitle" xml:space="preserve"><value>Backpack</value></data>
+  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Ховає всі вікна Space.tools; оверлей продовжує працювати. Повернути — значком в області сповіщень.</value></data>
+  <data name="Settings.WindowTitle" xml:space="preserve"><value>Space.tools</value></data>
   <data name="Style.Error.Id" xml:space="preserve"><value>Ідентифікатор стилю недійсний.</value></data>
   <data name="Style.Error.Kind" xml:space="preserve"><value>Невідомий вид стилю (очікується keycap, indicator або mouse).</value></data>
-  <data name="Style.Error.Newer" xml:space="preserve"><value>Стиль створено новішою версією Backpack (формат {0}). Оновіть Backpack, щоб його використати.</value></data>
+  <data name="Style.Error.Newer" xml:space="preserve"><value>Стиль створено новішою версією Space.tools (формат {0}). Оновіть Space.tools, щоб його використати.</value></data>
   <data name="Style.Error.NoLook" xml:space="preserve"><value>У стилі немає розділу «look».</value></data>
-  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Це не файл стилю Backpack.</value></data>
+  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Це не файл стилю Space.tools.</value></data>
   <data name="Style.Error.TooLarge" xml:space="preserve"><value>Файл стилю завеликий (понад 64 КБ).</value></data>
   <data name="Style.ImportedName" xml:space="preserve"><value>{0} (імпортовано)</value></data>
   <data name="Style.IndicatorAccent" xml:space="preserve"><value>Акцент</value></data>
@@ -621,7 +621,7 @@
   <data name="Styles.Delete.Message" xml:space="preserve"><value>Видалити стиль «{0}»? Профілі, що його використовують, зберігають вигляд: параметри записано в профілі.</value></data>
   <data name="Styles.Delete.Title" xml:space="preserve"><value>Видалити стиль</value></data>
   <data name="Styles.Duplicate" xml:space="preserve"><value>Дублювати</value></data>
-  <data name="Styles.FileFilter" xml:space="preserve"><value>Стиль Backpack</value></data>
+  <data name="Styles.FileFilter" xml:space="preserve"><value>Стиль Space.tools</value></data>
   <data name="Styles.FolderFailed" xml:space="preserve"><value>Не вдалося відкрити папку {0}.</value></data>
   <data name="Styles.Imported.Added" xml:space="preserve"><value>Стиль «{0}» додано до каталогу.</value></data>
   <data name="Styles.Imported.OtherKind" xml:space="preserve"><value>Стиль «{0}» додано до каталогу іншого елемента (кейкапи, індикатор або миша).</value></data>
@@ -650,28 +650,28 @@
   <data name="Styles.Status.Modified" xml:space="preserve"><value>На основі {0} • змінено. Збережіть як свій стиль або відновіть оригінал.</value></data>
   <data name="Styles.Status.Selected" xml:space="preserve"><value>Вибрано: {0}.</value></data>
   <data name="Tray.CombosOnly" xml:space="preserve"><value>Лише сполучення</value></data>
-  <data name="Tray.Exit" xml:space="preserve"><value>Вийти з Backpack</value></data>
+  <data name="Tray.Exit" xml:space="preserve"><value>Вийти з Space.tools</value></data>
   <data name="Tray.FirstHide.Exit" xml:space="preserve"><value>Краще вийти</value></data>
   <data name="Tray.FirstHide.Message" xml:space="preserve"><value>Вікно сховано; оверлей працює далі.
 
-Значок Backpack — в області сповіщень панелі завдань. Windows може помістити його серед прихованих значків (стрілка ^).
+Значок Space.tools — в області сповіщень панелі завдань. Windows може помістити його серед прихованих значків (стрілка ^).
 
-Клацніть значок, щоб повернути вікна. Правою кнопкою — швидкі перемикачі та «Вийти з Backpack».
+Клацніть значок, щоб повернути вікна. Правою кнопкою — швидкі перемикачі та «Вийти з Space.tools».
 
 Щоб × завершував роботу, змініть це в «Налаштування → Застосунок».</value></data>
   <data name="Tray.FirstHide.Ok" xml:space="preserve"><value>Зрозуміло</value></data>
-  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>Backpack працює далі</value></data>
+  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>Space.tools працює далі</value></data>
   <data name="Tray.Help" xml:space="preserve"><value>Довідка</value></data>
   <data name="Tray.LayoutIndicator" xml:space="preserve"><value>Індикатор розкладки</value></data>
   <data name="Tray.MouseCircle" xml:space="preserve"><value>Коло клацання біля курсора</value></data>
   <data name="Tray.MouseIcon" xml:space="preserve"><value>Значок миші біля курсора</value></data>
   <data name="Tray.MouseInRow" xml:space="preserve"><value>Кнопки миші в ряду</value></data>
-  <data name="Tray.OpenSettings" xml:space="preserve"><value>Відкрити Backpack</value></data>
+  <data name="Tray.OpenSettings" xml:space="preserve"><value>Відкрити Space.tools</value></data>
   <data name="Tray.Profile" xml:space="preserve"><value>Профіль: {0}</value></data>
   <data name="Tray.ShowOverlay" xml:space="preserve"><value>Показувати відображення</value></data>
-  <data name="Tray.ShowWindows" xml:space="preserve"><value>Показати вікна Backpack</value></data>
-  <data name="Tray.Tooltip" xml:space="preserve"><value>Backpack</value></data>
-  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Backpack — відображення приховано</value></data>
+  <data name="Tray.ShowWindows" xml:space="preserve"><value>Показати вікна Space.tools</value></data>
+  <data name="Tray.Tooltip" xml:space="preserve"><value>Space.tools</value></data>
+  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Space.tools — відображення приховано</value></data>
   <data name="Unit.Ms" xml:space="preserve"><value>мс</value></data>
   <data name="Unit.Sec" xml:space="preserve"><value>с</value></data>
   <data name="Update.Available" xml:space="preserve"><value>Доступна версія {0}.</value></data>
@@ -683,7 +683,7 @@
   <data name="Update.RateLimited" xml:space="preserve"><value>GitHub обмежив кількість запитів. Спробуйте пізніше.</value></data>
   <data name="Update.Timeout" xml:space="preserve"><value>GitHub не відповів вчасно.</value></data>
   <data name="Update.UpToDate" xml:space="preserve"><value>У вас найновіша версія для цього каналу.</value></data>
-  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Тему вікон змінено на Backpack Emerald. Повернути попередній вигляд: Налаштування застосунку → Колірна тема → Класична.</value></data>
+  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Тему вікон змінено на Сапфір. Повернути попередній вигляд: Налаштування застосунку → Колірна тема → Класична.</value></data>
   <data name="Note.PrivacyFailed" xml:space="preserve"><value>Динамічна приватність не змогла стежити за фокусом введення ({0}, помилка {1}); поки приватність увімкнена, клавіші не показуються.</value></data>
   <data name="Privacy.Status.Password" xml:space="preserve"><value>Захищене поле</value></data>
   <data name="Privacy.Status.BlockedApp" xml:space="preserve"><value>Приховано для цього застосунку</value></data>
@@ -727,7 +727,7 @@
   <data name="Draw.Markers.Size" xml:space="preserve"><value>Розмір позначки</value></data>
   <data name="Draw.Markers.Note" xml:space="preserve"><value>Клацніть, щоб поставити наступний номер, перетягніть, щоб перемістити. Скасування зберігає нумерацію.</value></data>
   <data name="App.Palette.Title" xml:space="preserve"><value>Колірна тема</value></data>
-  <data name="App.Palette.Hint" xml:space="preserve"><value>Кольори вікон Backpack. Не залежить від світлого чи темного режиму і від стилів інструментів (кейкапи, рамка «Фокуса»).</value></data>
+  <data name="App.Palette.Hint" xml:space="preserve"><value>Кольори вікон Space.tools. Не залежить від світлого чи темного режиму і від стилів інструментів (кейкапи, рамка «Фокуса»).</value></data>
   <data name="App.Palette" xml:space="preserve"><value>Кольори</value></data>
   <data name="App.ReducedMotion" xml:space="preserve"><value>Менше руху</value></data>
   <data name="App.ReducedMotionHint" xml:space="preserve"><value>Демонстрація на головній не відтворюється сама.</value></data>
@@ -754,23 +754,23 @@
   <data name="Commands.Category.Drawing" xml:space="preserve"><value>Малювання</value></data>
   <data name="Commands.Category.Settings" xml:space="preserve"><value>Відкрити налаштування</value></data>
   <data name="Commands.Category.Plugins" xml:space="preserve"><value>Плагіни</value></data>
-  <data name="Commands.AppOpen" xml:space="preserve"><value>Відкрити Backpack</value></data>
+  <data name="Commands.AppOpen" xml:space="preserve"><value>Відкрити Space.tools</value></data>
   <data name="Commands.ProfileNext" xml:space="preserve"><value>Завантажити наступний профіль</value></data>
   <data name="Commands.Drawing" xml:space="preserve"><value>Малювання</value></data>
   <data name="Commands.MarkersReset" xml:space="preserve"><value>Скинути нумерацію</value></data>
   <data name="Commands.Scope.Global" xml:space="preserve"><value>глобальне</value></data>
-  <data name="Commands.Scope.Local" xml:space="preserve"><value>у вікнах Backpack</value></data>
+  <data name="Commands.Scope.Local" xml:space="preserve"><value>у вікнах Space.tools</value></data>
   <data name="Commands.Scope.Tool" xml:space="preserve"><value>лише в інструменті</value></data>
   <data name="Commands.LocalOnly" xml:space="preserve"><value>незмінне</value></data>
   <data name="Commands.Rules.Title" xml:space="preserve"><value>Правила</value></data>
   <data name="Commands.Rules" xml:space="preserve"><value>Глобальні сполучення потребують Ctrl, Alt або Win. Сполучення інструмента діють, лише поки він активний (там дозволені F2–F24 без модифікаторів). Утримання не повторює команду; сполучення не пропускає підтвердження.</value></data>
   <data name="Plugins.BuiltIn.Title" xml:space="preserve"><value>Вбудовані інструменти</value></data>
-  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>Клавіші та миша біля вказівника — частина Backpack; усе інше — плагіни.</value></data>
+  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>Клавіші та миша біля вказівника — частина Space.tools; усе інше — плагіни.</value></data>
   <data name="Plugins.On" xml:space="preserve"><value>увімкнено</value></data>
   <data name="Plugins.Off" xml:space="preserve"><value>вимкнено</value></data>
   <data name="Plugins.External.Title" xml:space="preserve"><value>Зовнішні плагіни</value></data>
   <data name="Plugins.External.Hint" xml:space="preserve"><value>Зірочка показує плагін у боковому меню. Вона не вмикає і не видаляє плагін.</value></data>
-  <data name="Plugins.TrustNote" xml:space="preserve"><value>Плагін — це програма, що працює з вашими правами користувача в окремому процесі. Backpack обмежує те, що передає плагіну (без прихованого введення, вмісту полів і екрана), але не може захистити від шкідливого коду. Вмикайте лише плагіни з джерела, якому довіряєте.</value></data>
+  <data name="Plugins.TrustNote" xml:space="preserve"><value>Плагін — це програма, що працює з вашими правами користувача в окремому процесі. Space.tools обмежує те, що передає плагіну (без прихованого введення, вмісту полів і екрана), але не може захистити від шкідливого коду. Вмикайте лише плагіни з джерела, якому довіряєте.</value></data>
   <data name="Plugins.SafeMode" xml:space="preserve"><value>Безпечний запуск: плагіни в цьому сеансі не запускаються (--no-plugins).</value></data>
   <data name="Plugins.Favorite" xml:space="preserve"><value>У меню</value></data>
   <data name="Plugins.Details" xml:space="preserve"><value>Докладно</value></data>
@@ -779,12 +779,12 @@
   <data name="Plugins.Remove" xml:space="preserve"><value>Видалити</value></data>
   <data name="Plugins.Update" xml:space="preserve"><value>Оновити з файлу</value></data>
   <data name="Plugins.Import" xml:space="preserve"><value>Імпортувати плагін</value></data>
-  <data name="Plugins.FileFilter" xml:space="preserve"><value>Плагін Backpack</value></data>
+  <data name="Plugins.FileFilter" xml:space="preserve"><value>Плагін Space.tools</value></data>
   <data name="Plugins.Imported" xml:space="preserve"><value>«{0}» встановлено і вимкнено. Відкрийте його, щоб переглянути відомості та увімкнути.</value></data>
   <data name="Plugins.Updated" xml:space="preserve"><value>«{0}» оновлено з {1} до {2} і вимкнено, доки ви не ввімкнете його знову.</value></data>
   <data name="Plugins.ImportFailed" xml:space="preserve"><value>Пакет не встановлено:</value></data>
   <data name="Plugins.Trust.Title" xml:space="preserve"><value>Увімкнути плагін</value></data>
-  <data name="Plugins.Trust.Message" xml:space="preserve"><value>«{0}» від {1} — це програма. Вона працюватиме в окремому процесі з вашими правами користувача. Backpack не може захистити від шкідливого коду в плагіні. Вмикайте, лише якщо довіряєте джерелу.</value></data>
+  <data name="Plugins.Trust.Message" xml:space="preserve"><value>«{0}» від {1} — це програма. Вона працюватиме в окремому процесі з вашими правами користувача. Space.tools не може захистити від шкідливого коду в плагіні. Вмикайте, лише якщо довіряєте джерелу.</value></data>
   <data name="Plugins.Trust.Yes" xml:space="preserve"><value>Довіряю, увімкнути</value></data>
   <data name="Plugins.Remove.Title" xml:space="preserve"><value>Видалити плагін</value></data>
   <data name="Plugins.Remove.Message" xml:space="preserve"><value>Видалити «{0}» та його налаштування?</value></data>
@@ -826,7 +826,7 @@
   <data name="App.More.Title" xml:space="preserve"><value>Ще в цьому розділі</value></data>
   <data name="App.More.Hint" xml:space="preserve"><value>Ці сторінки є і в меню ліворуч, у групі «Налаштування застосунку».</value></data>
   <data name="Material.Title" xml:space="preserve"><value>Матеріал вікон</value></data>
-  <data name="Material.Hint" xml:space="preserve"><value>Діє на всі вікна Backpack: саме вікно, бічну панель, картки, меню й діалоги. Текст і елементи керування завжди непрозорі.</value></data>
+  <data name="Material.Hint" xml:space="preserve"><value>Діє на всі вікна Space.tools: саме вікно, бічну панель, картки, меню й діалоги. Текст і елементи керування завжди непрозорі.</value></data>
   <data name="Material.Kind" xml:space="preserve"><value>Матеріал</value></data>
   <data name="Material.Opaque" xml:space="preserve"><value>Непрозорий</value></data>
   <data name="Material.Mica" xml:space="preserve"><value>Mica</value></data>
@@ -839,7 +839,7 @@
   <data name="Material.Active" xml:space="preserve"><value>Зараз діє: {0}.</value></data>
   <data name="Material.Fallback.NotSupported" xml:space="preserve"><value>Mica і Acrylic потребують Windows 11 22H2 або новішої. На цьому комп’ютері діє непрозорий вигляд.</value></data>
   <data name="Material.Fallback.TransparencyOff" xml:space="preserve"><value>Ефекти прозорості вимкнено у Windows (Персоналізація → Кольори). Діє непрозорий вигляд, доки їх не ввімкнути.</value></data>
-  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>Увімкнено високу контрастність: Backpack використовує непрозорі поверхні без світіння.</value></data>
+  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>Увімкнено високу контрастність: Space.tools використовує непрозорі поверхні без світіння.</value></data>
   <data name="Material.Note" xml:space="preserve"><value>Меню й підказки — окремі спливні вікна; Windows не дає їм системного матеріалу, тому вони мають щільну заливку.</value></data>
   <data name="Glow.Title" xml:space="preserve"><value>Світіння акцентів</value></data>
   <data name="Glow.Enable" xml:space="preserve"><value>Світіння акцентних елементів</value></data>
@@ -848,7 +848,7 @@
   <data name="Glow.Intensity" xml:space="preserve"><value>Сила світіння</value></data>
   <data name="Fonts.Ui.Title" xml:space="preserve"><value>Шрифт заголовків</value></data>
   <data name="Fonts.Ui" xml:space="preserve"><value>Заголовки й назва програми</value></data>
-  <data name="Fonts.UiHint" xml:space="preserve"><value>Заголовки сторінок і карток та назва «Backpack». Решта тексту — стандартним шрифтом для кращої читабельності. Зберігається в профілі.</value></data>
+  <data name="Fonts.UiHint" xml:space="preserve"><value>Заголовки сторінок і карток та назва «Space.tools». Решта тексту — стандартним шрифтом для кращої читабельності. Зберігається в профілі.</value></data>
   <data name="Fonts.UiNote" xml:space="preserve"><value>Обидва шрифти вбудовані й не встановлюються у Windows.</value></data>
   <data name="Fonts.Keycap.Title" xml:space="preserve"><value>Шрифт кейкапів</value></data>
   <data name="Fonts.Keycap" xml:space="preserve"><value>Шрифт підписів на кейкапах</value></data>
@@ -936,7 +936,7 @@
   <data name="Plugins.Command.Hold" xml:space="preserve"><value>Діє, поки утримується</value></data>
   <data name="Plugins.Command.Off" xml:space="preserve"><value>Доступна після ввімкнення плагіна.</value></data>
   <data name="Plugins.Bundled.Title" xml:space="preserve"><value>Плагіни від творця, які не встановлено</value></data>
-  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>Вони постачаються з Backpack. Видалений вами плагін сам не повертається; додайте його тут. Налаштування й сполучення колишніх вбудованих інструментів переносяться. Потім увімкніть кожен — Backpack спершу попросить підтвердити довіру.</value></data>
+  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>Вони постачаються з Space.tools. Видалений вами плагін сам не повертається; додайте його тут. Налаштування й сполучення колишніх вбудованих інструментів переносяться. Потім увімкніть кожен — Space.tools спершу попросить підтвердити довіру.</value></data>
   <data name="Plugins.Bundled.Import" xml:space="preserve"><value>Додати знову</value></data>
   <data name="Plugins.Bundled.Done" xml:space="preserve"><value>Додано: {0}. Увімкніть плагіни в їхніх картках.</value></data>
   <data name="Draw.OpacityValue" xml:space="preserve"><value>Непрозорість: {0} %</value></data>
@@ -953,8 +953,8 @@
   <data name="Labels.SizeHint" xml:space="preserve"><value>Частка стандартного розміру підпису.</value></data>
   <data name="Labels.OffsetX" xml:space="preserve"><value>Зсув по горизонталі</value></data>
   <data name="Labels.OffsetY" xml:space="preserve"><value>Зсув по вертикалі</value></data>
-  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>збільшення, яке малює Backpack (зображення екрана плагін не отримує)</value></data>
-  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>затемнення навколо ділянки, яке малює Backpack</value></data>
+  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>збільшення, яке малює Space.tools (зображення екрана плагін не отримує)</value></data>
+  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>затемнення навколо ділянки, яке малює Space.tools</value></data>
   <data name="Labels.MainSize" xml:space="preserve"><value>Розмір основного підпису</value></data>
   <data name="Labels.MainSizeHint" xml:space="preserve"><value>Частка стандартного розміру підпису; у режимі двох підписів основна літера трохи менша.</value></data>
   <data name="Labels.OffsetHint" xml:space="preserve"><value>Від безпечної точки біля вибраного кута; додатні значення — до центру грані кейкапа.</value></data>
@@ -968,7 +968,7 @@
   <data name="Surface.LiquidGlass" xml:space="preserve"><value>Liquid Glass</value></data>
   <data name="Surface.Neon" xml:space="preserve"><value>Backpack Neon</value></data>
   <data name="Surface.Standard.Hint" xml:space="preserve"><value>Спокійні картки з м’якими нейтральними рамками.</value></data>
-  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Скляні картки з відблиском і світлими градієнтними рамками. Це оформлення Backpack, а не системний ефект Windows; з Mica або Acrylic матеріал просвічує.</value></data>
+  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Скляні картки з відблиском і світлими градієнтними рамками. Це оформлення Space.tools, а не системний ефект Windows; з Mica або Acrylic матеріал просвічує.</value></data>
   <data name="Surface.Neon.Hint" xml:space="preserve"><value>Найтемніша основа, тонкі рамки кольору світіння теми та м’яке світіння активних елементів. Картки спокійні, поля помітніші, вибране найяскравіше. Текст не світиться.</value></data>
   <data name="Surface.HighContrast" xml:space="preserve"><value>Увімкнено високу контрастність: діє стандартний стиль, доки її не вимкнено.</value></data>
   <data name="Backdrop.Kind" xml:space="preserve"><value>Матеріал</value></data>
@@ -990,10 +990,10 @@
   <data name="IndicatorStyle.Hint" xml:space="preserve"><value>Вигляд, який використовує плагін «Індикатор розкладки», коли в ньому вибрано «Стиль індикатора». Коли й де він з’являється — на сторінці плагіна.</value></data>
   <data name="App.Shot.Hint" xml:space="preserve"><value>Знімки, зроблені на полотні малювання, зберігаються сюди.</value></data>
   <data name="Plugins.Creator" xml:space="preserve"><value>Від творця</value></data>
-  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Постачається з цією версією Backpack: встановлений пакет збігається з індексом постачання за контрольною сумою SHA-256. Це не криптографічний підпис видавця.</value></data>
+  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Постачається з цією версією Space.tools: встановлений пакет збігається з індексом постачання за контрольною сумою SHA-256. Це не криптографічний підпис видавця.</value></data>
   <data name="Note.ToolsArePlugins" xml:space="preserve"><value>Малювання та індикатор розкладки тепер плагіни: {0}. Ваші налаштування й сполучення перенесено. Вони вимкнені, доки ви не ввімкнете їх у «Плагінах».</value></data>
-  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>Полотно малювання, яке малює Backpack (плагін не отримує ні малюнків, ні зображення екрана)</value></data>
-  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>Індикатор поверх екрана, який малює Backpack</value></data>
+  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>Полотно малювання, яке малює Space.tools (плагін не отримує ні малюнків, ні зображення екрана)</value></data>
+  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>Індикатор поверх екрана, який малює Space.tools</value></data>
   <data name="Plugins.Cap.input.layout" xml:space="preserve"><value>Зміни розкладки клавіатури (без натискань клавіш)</value></data>
   <data name="Plugins.Display.Title" xml:space="preserve"><value>Відображення</value></data>
   <data name="Plugins.Symbol" xml:space="preserve"><value>Значок</value></data>
@@ -1025,5 +1025,9 @@
   <data name="Snapshot.Button.Replace" xml:space="preserve"><value>Замінити: зняти нову ділянку</value></data>
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Сховати (знімок лишається в пам'яті)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Видалити знімок</value></data>
-  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>Знімок ділянки екрана, який малює Backpack (плагін не отримує зображення)</value></data>
+  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>Знімок ділянки екрана, який малює Space.tools (плагін не отримує зображення)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>Значок програми</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>У вікнах, меню та на ярликах програми.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>Кольоровий</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Чорно-білий</value></data>
 </root>

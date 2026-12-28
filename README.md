@@ -1,13 +1,19 @@
-# Backpack
+<p align="center"><img src="docs/brand/backpack-logo-512.png" width="96" alt="Space.tools"></p>
+<h1 align="center">Space.tools</h1>
+<p align="center">(Backpack)</p>
 
-Backpack is a toolkit for clear presentations, tutorial videos and screen demos on Windows 10 and 11 (x64): it shows the
+Space.tools, known until 0.5.0 as Backpack, is a toolkit for clear presentations, tutorial videos and screen demos on Windows 10 and 11 (x64): it shows the
 keys and mouse buttons you press, and its plugins add drawing, a lens, focus, a cursor magnifier, a timer and a floating screen snapshot.
 
-![Backpack main window, Home page, in the default Backpack Neon Emerald look](docs/images/main-window.png)
+It belongs to the Space family: [Space.explore](https://github.com/soobshoob/Space.explore) (file manager),
+[Space.desk](https://github.com/soobshoob/Space.desk) (desktop shell) and [Space.pdf](https://github.com/soobshoob/Space.pdf)
+(PDF editor). These are personal programs: one person says what is needed, AI does the development.
+
+![Space.tools main window, Home page, in the default look](docs/images/main-window.png)
 
 ## The core
 
-- **Keys**: keycaps in six renderers — the brand **Backpack Neon Emerald** (default), low profile, laptop, PBT, minimal
+- **Keys**: keycaps in six renderers — neon (**Space Sapphire**, the default, and **Backpack Neon Emerald**), low profile, laptop, PBT, minimal
   and volumetric — combinations, a second label for another keyboard layout, labels for Windows, macOS and Linux
   keyboards; on the primary monitor, a selected one, several, or the one under the pointer.
 - **Mouse**: clicks, side buttons and scroll direction on an icon next to the pointer and in the keycap row. The Windows
@@ -16,31 +22,31 @@ keys and mouse buttons you press, and its plugins add drawing, a lens, focus, a 
   Automation `IsPassword`) or in apps you list. Windows has no universal way to recognize password fields — see the help.
 - **Commands and hotkeys** for every action; **profiles and styles**; themes (Emerald, Classic, Sapphire, Amber; light,
   dark or as in Windows; Standard, Liquid Glass or Neon surfaces); built-in help.
-- **Start with Windows** (optional): Backpack starts in the tray when you sign in, also as a portable copy, without
+- **Start with Windows** (optional): Space.tools starts in the tray when you sign in, also as a portable copy, without
   administrator rights. A second start opens the running copy instead of a new one.
-- **Plugins**: `.bppkg` packages run in their own process and only after you confirm trust; Backpack draws their
+- **Plugins**: `.bppkg` packages run in their own process and only after you confirm trust; Space.tools draws their
   windows, so a plugin never receives screen images, drawings or text you type.
 
 | Keycaps | Mouse indicator |
 |---|---|
-| ![Backpack Neon Emerald keycaps showing Ctrl+Shift+P and Alt+Tab](docs/images/keycaps.png) | ![Backpack Neon Emerald mouse indicator next to the pointer and in three states](docs/images/mouse-indicator.png) |
+| ![Keycaps showing Ctrl+Shift+P and Alt+Tab](docs/images/keycaps.png) | ![Mouse indicator next to the pointer and in three states](docs/images/mouse-indicator.png) |
 
-![Keycap styles page with the Backpack Neon Emerald style selected and a live preview](docs/images/keycap-styles.png)
+![Keycap styles page with the Space Sapphire style selected and a live preview](docs/images/keycap-styles.png)
 
 ## Default look
 
-A new installation uses **Backpack Neon Emerald**: Backpack Emerald colours with the Backpack Neon surface style,
-light or dark as in Windows, the Acrylic material with 25 % transparency, the built-in Spectral font for headings and
-keycap labels, the Neon Emerald keycaps and mouse icon, and the active keyboard layout as the second keycap label. Lens and
-Focus use emerald frames; the plugins from the creator come with hotkeys (Lens Ctrl+Alt+Shift+X, Focus Ctrl+Alt+Shift+F,
-timer Ctrl+Alt+Shift+T, cursor magnifier Ctrl+Alt+Shift+Z). “Reset section” returns these values; an update never
-overwrites the theme, fonts, styles or profiles you saved.
+A new installation uses the look of the Space family: Sapphire colours with the Liquid Glass surface style, light or dark as in
+Windows, the Acrylic material with 45 % transparency, the Space Sapphire keycaps and mouse icon, and the active keyboard layout as
+the second keycap label. Frames of the plugins are the same blue. The plugins from the creator come with hotkeys (Lens
+Ctrl+Alt+Shift+X, Focus Ctrl+Alt+Shift+F, timer Ctrl+Alt+Shift+T, cursor magnifier Ctrl+Alt+Shift+Z, snapshot Ctrl+Alt+Shift+S).
+“Reset section” returns these values. The former look, Backpack Neon Emerald, can still be chosen; an update replaces it only where
+you never changed anything, and never touches the theme, fonts, styles or profiles you chose yourself.
 
 ![Appearance page with the default settings](docs/images/interface-theme.png)
 
 ## The seven plugins from the creator
 
-They ship with Backpack turned off (Plugins → turn on) and are also the SDK samples (`lab/samples`).
+They ship with Space.tools turned off (Plugins → turn on) and are also the SDK samples (`lab/samples`).
 
 | Plugin | What it does |
 |---|---|
@@ -52,9 +58,9 @@ They ship with Backpack turned off (Plugins → turn on) and are also the SDK sa
 | **Presentation timer** | a countdown panel for talks |
 | **Snapshot overlay** | a still snapshot of a screen area in a floating window on top: move, resize, double-click or Space to expand it almost to full screen and back — e.g. a drawing next to your CAD model on one monitor ([details](docs/plugins/snapshot-overlay.md)) |
 
-![Plugins page with the six plugins from the creator](docs/images/plugins.png)
+![Plugins page with the seven plugins from the creator](docs/images/plugins.png)
 
-The illustrations are rendered from Backpack's own windows and overlay elements with demonstration data — no capture of
+The illustrations are rendered from the program's own windows and overlay elements with demonstration data — no capture of
 a desktop and no personal data. Window surfaces use Acrylic in the application; Windows does not hand the system material
 to a rendered image, so a dark backdrop stands in for it.
 
@@ -67,7 +73,7 @@ English, Ukrainian and Russian; in the other languages it shows the English text
 ## Privacy
 
 Key presses are shown on screen and kept only in memory. Settings, profiles and diagnostics contain no typed text, key
-codes, key sequences, pointer positions or screen content. Backpack needs no administrator rights, does not inject input,
+codes, key sequences, pointer positions or screen content. Space.tools needs no administrator rights, does not inject input,
 and never downloads or runs updates by itself. Plugins are programs: turn on only plugins you trust
 ([ADR-0001](docs/plugins/ADR-0001-plugin-trust.md)).
 
@@ -90,6 +96,8 @@ Settings are kept in `%APPDATA%\Backpack`. For portable mode put an empty file `
 Start without plugins: `Backpack.exe --no-plugins`. Settings of 0.4.0-preview.6 and earlier are not read by
 0.4.0-preview.7 and later; see the [release notes](docs/release/RELEASE-NOTES-0.4.0-preview.8.md).
 
+The program is still `Backpack.exe`, and its settings stay in `%APPDATA%\Backpack`: an update from Backpack keeps everything.
+
 ## Build from source
 
 Requirements: Windows 10/11 x64 and the .NET 10 SDK (tested with 10.0.401). PowerShell 7 for the packaging scripts.
@@ -103,7 +111,7 @@ dotnet run --project lab/src/Backpack.App
 Plugins build separately, for example
 `dotnet build lab/samples/Drawing/Drawing.csproj -c Release`, and are packed by `tools/pack-plugin.ps1`.
 `tools/package-release.ps1 -ReleaseDate <yyyy-mm-dd>` builds the portable package and `tools/verify-package.ps1 -Zip <zip>`
-checks it. Releases are built by GitHub Actions from a version tag ([RELEASING](docs/release/RELEASING.md)).
+checks it. Releases are built by GitHub Actions: Actions → Release → Run workflow, or a version tag ([RELEASING](docs/release/RELEASING.md)).
 `Backpack.exe --lab --render-readme-images=docs\images` renders the illustrations above.
 
 ## Documentation

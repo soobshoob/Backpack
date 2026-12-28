@@ -59,7 +59,7 @@ public sealed record FocusSettings(
     double DimOpacity = 0.7,
     double Radius = 16,
     double BorderWidth = 2,
-    string BorderColor = "#31C99A", // изумрудная рамка Backpack Neon Emerald
+    string BorderColor = "#568CFF", // синяя рамка семьи Space
     double EdgeSoftness = 0,
     int AppearMs = 150,
     bool Shadow = true,
@@ -135,7 +135,7 @@ public sealed record CursorZoomSettings(
     CursorZoomShape Shape = CursorZoomShape.Circle,
     int SmoothingMs = 50,
     double BorderWidth = 2,
-    string BorderColor = "#31C99A",
+    string BorderColor = "#568CFF",
     bool Shadow = true,
     CursorIconInteraction Icon = CursorIconInteraction.KeepBeside)
 {
@@ -151,7 +151,7 @@ public sealed record CursorZoomSettings(
         Diameter = FocusSettings.Clamp(Diameter, DiameterRange, 220),
         SmoothingMs = (int)FocusSettings.Clamp(SmoothingMs, (SmoothingRange.Min, SmoothingRange.Max), 50),
         BorderWidth = FocusSettings.Clamp(BorderWidth, FocusSettings.BorderRange, 2),
-        BorderColor = ThemeColor.TryParse(BorderColor, out _) ? BorderColor : "#31C99A",
+        BorderColor = ThemeColor.TryParse(BorderColor, out _) ? BorderColor : "#568CFF",
     };
 }
 

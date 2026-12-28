@@ -93,7 +93,7 @@ public partial class App : Application
         }
         catch (ArgumentException ex)
         {
-            MessageBox.Show(ex.Message + "\n\n" + LabOptions.Usage, "Backpack", MessageBoxButton.OK, MessageBoxImage.Warning);
+            MessageBox.Show(ex.Message + "\n\n" + LabOptions.Usage, Backpack.Visual.Brand.AppInfo.ProductName, MessageBoxButton.OK, MessageBoxImage.Warning);
             Shutdown(2);
             return;
         }
@@ -151,7 +151,15 @@ public partial class App : Application
         _store = SettingsStore.Load(_options.SettingsPath ?? _data.SettingsPath);
         // Общие предпочтения (язык, тема интерфейса, трей) — отдельный файл рядом с настройками, не часть профиля.
         _prefs = AppPreferencesStore.Load(AppPreferencesStore.PathNextTo(_store.FilePath));
+        if (_prefs.LoadedVersion is > 0 and < 6)
+        {
+            // 0.5.0: вид семьи Space. Прежнее оформление по умолчанию, которого не касались, заменяется один раз.
+            _store.Update(Backpack.Visual.Styles.BrandStyles.Modernize);
+            _prefs.Rewrite();
+        }
+
         Loc.Set(_prefs.Current.Language);
+        UiTheme.SetMonoIcon(_prefs.Current.MonoIcon);
         UiTheme.SetPalette(_prefs.Current.ColorTheme);
         UiTheme.SetMaterial(_prefs.Current.MaterialOrDefault);
         UiTheme.Set(_prefs.Current.Theme);
@@ -213,6 +221,11 @@ public partial class App : Application
         _controller.DisplaysChanged += OnDisplaysChanged;
         ApplyPrivacy(_prefs.Current);
         _prefs.Changed += OnPrefsChanged;
+        if (_prefs.Current.MonoIcon && !_options.Lab)
+        {
+            ShortcutIcons.Apply(true, Path.GetDirectoryName(_prefs.FilePath)!); // установщик новой версии создаёт ярлыки заново
+        }
+
 
         _indicator = new LayoutIndicatorController(new Win32LayoutProbe(),
             m => _overlays.FirstOrDefault(o => o.Monitor.Id == m.Id) is { } o && _controller.OverlayIntendedVisible ? o.GroupLocalRect : null,
@@ -913,6 +926,12 @@ public partial class App : Application
         ApplyPrivacy(p);
         ApplyTools(p);
         ApplyCommandHotkeys();
+        if (UiTheme.MonoIcon != p.MonoIcon)
+        {
+            UiTheme.SetMonoIcon(p.MonoIcon);
+            ShortcutIcons.Apply(p.MonoIcon, Path.GetDirectoryName(_prefs!.FilePath)!);
+        }
+
         if (UiTheme.PaletteId != p.ColorTheme)
         {
             UiTheme.SetPalette(p.ColorTheme);

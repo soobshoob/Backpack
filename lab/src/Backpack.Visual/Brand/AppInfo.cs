@@ -23,6 +23,13 @@ public sealed record AppInfo(
     IReadOnlyList<ThirdPartyNotice> ThirdParty,
     string? LicenseUrl = null)
 {
+    /// <summary>
+    /// Название программы в семье Space (0.5.0). «Backpack» остаётся вторым именем и во всём, что связывает установленные копии:
+    /// Backpack.exe, %APPDATA%\Backpack, форматы файлов, автозапуск, SDK плагинов.
+    /// </summary>
+    public const string ProductName = "Space.tools";
+    public const string FullName = "Space.tools (Backpack)";
+
     public const string AuthorName = "soobshoob";
     public const string AuthorLink = "https://github.com/soobshoob";
 
@@ -40,7 +47,7 @@ public sealed record AppInfo(
 
         string? Meta(string key) => assembly.GetCustomAttributes<AssemblyMetadataAttribute>().FirstOrDefault(a => a.Key == key)?.Value is { Length: > 0 } v ? v : null;
         return new AppInfo(
-            "Backpack",
+            ProductName,
             version,
             Meta("BackpackChannel") ?? "Development",
             Meta("BackpackReleaseDate"),

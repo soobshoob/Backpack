@@ -339,7 +339,7 @@ public sealed class LivePreview : Viewbox, IDisposable
             lens.Width = lens.Height = d;
             lens.CornerRadius = new CornerRadius(z.Shape == CursorZoomShape.Circle ? d / 2 : Math.Min(18, d / 4));
             lens.BorderThickness = new Thickness(z.BorderWidth);
-            lens.BorderBrush = ColorBrush(z.BorderColor, Color.FromRgb(0x31, 0xC9, 0x9A));
+            lens.BorderBrush = ColorBrush(z.BorderColor, Color.FromRgb(0x56, 0x8C, 0xFF));
             lens.Effect = z.Shadow ? new DropShadowEffect { BlurRadius = 14, ShadowDepth = 3, Direction = 270, Opacity = 0.45 } : null;
             Canvas.SetLeft(lens, follow.X - (d / 2));
             Canvas.SetTop(lens, follow.Y - (d / 2));
@@ -379,7 +379,7 @@ public sealed class LivePreview : Viewbox, IDisposable
         }, v => t =>
         {
             var (total, font, opacity, accentHex, progress) = settings();
-            var accent = ThemeColor.TryParse(accentHex, out var ac) ? Color.FromRgb(ac.R, ac.G, ac.B) : Color.FromRgb(0x31, 0xC9, 0x9A);
+            var accent = ThemeColor.TryParse(accentHex, out var ac) ? Color.FromRgb(ac.R, ac.G, ac.B) : Color.FromRgb(0x56, 0x8C, 0xFF);
             var warm = Color.FromRgb(0xF5, 0xB4, 0x3C);
             double cycle = t % 16;
             double left = Math.Max(0, Math.Min(total, 12) - cycle);

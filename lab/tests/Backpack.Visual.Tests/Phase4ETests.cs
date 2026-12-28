@@ -402,9 +402,9 @@ public class Phase4ETests
     }
 
     [Fact]
-    public void App_v4_material_round_trip_sanitizes_and_defaults_glow_on()
+    public void App_v4_material_round_trip_sanitizes_and_defaults_glow_off()
     {
-        Assert.True(AppPreferences.Default.MaterialOrDefault.Glow);
+        Assert.False(AppPreferences.Default.MaterialOrDefault.Glow); // 0.5.0: вид семьи Space — без свечения
         var p = AppPreferences.Default with { Material = new AppearanceMaterial(WindowMaterial.Acrylic, 0.8, false, 0.2, SurfaceStyle.Neon) };
         Assert.Equal(p, AppPreferencesStore.Parse(AppPreferencesStore.Write(p)));
         // Phase 4H: прежний материал Liquid Glass — теперь стиль поверхностей поверх Acrylic.
@@ -435,7 +435,7 @@ public class Phase4ETests
             UiTheme.SetPalette("classic");                       // «Классическая» — не драгоценный камень: свечения нет
             Assert.False(UiTheme.GlowActive);
             Assert.Null(UiTheme.Resources["Ko.AccentGlowEffect"]);
-            UiTheme.SetMaterial(new AppearanceMaterial(WindowMaterial.Opaque, Surface: SurfaceStyle.Neon)); // Neon светится при любой палитре
+            UiTheme.SetMaterial(new AppearanceMaterial(WindowMaterial.Opaque, Glow: true, Surface: SurfaceStyle.Neon)); // Neon светится при любой палитре
             Assert.True(UiTheme.GlowActive == !SystemParameters.HighContrast);
             UiTheme.SetMaterial(new AppearanceMaterial(WindowMaterial.Mica, Surface: SurfaceStyle.Standard));
             Assert.Equal(UiTheme.SystemBackdropSupported && UiTheme.TransparencyEnabled() && !SystemParameters.HighContrast ? WindowMaterial.Mica : WindowMaterial.Opaque, UiTheme.EffectiveMaterial);

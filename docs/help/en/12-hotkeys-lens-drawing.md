@@ -2,7 +2,7 @@
 
 ## Commands and hotkeys
 
-“App settings” → “Commands and hotkeys”. Every action of Backpack is one command: a button, a tray menu item, a radial menu sector and a hotkey run the same implementation. Click a field and press the combination; Esc cancels, Backspace removes it.
+“App settings” → “Commands and hotkeys”. Every action of Space.tools is one command: a button, a tray menu item, a radial menu sector and a hotkey run the same implementation. Click a field and press the combination; Esc cancels, Backspace removes it.
 
 ![Example: the “Commands and hotkeys” page](../images/en/settings-hotkeys.png)
 
@@ -20,9 +20,9 @@ Plugin commands appear only while the plugin is on. Other commands (magnifier, l
 - One combination cannot serve two commands.
 - Tool commands work only while the tool is open (for a plugin: while one of its tools is open), so a single key F2–F24 can be used for them. Outside the tool the key stays with other programs.
 - A hotkey intercepts only its own combination. Holding the keys does not repeat the command.
-- Hotkeys are settings of this computer: importing a profile does not change them. F1 stays local to Backpack windows.
+- Hotkeys are settings of this computer: importing a profile does not change them. F1 stays local to Space.tools windows.
 
-**Moved from earlier versions.** The separate hotkeys of early Backpack versions are ordinary commands with the same keys. Hotkeys of the former built-in drawing, layout indicator, magnifier, lens and Focus move to the plugin commands when Backpack is updated; a hotkey you had removed stays removed.
+**Moved from earlier versions.** The separate hotkeys of early Space.tools versions are ordinary commands with the same keys. Hotkeys of the former built-in drawing, layout indicator, magnifier, lens and Focus move to the plugin commands when Space.tools is updated; a hotkey you had removed stays removed.
 
 ## Show and hide the display
 
@@ -30,7 +30,7 @@ By default the command hides the keycaps, the layout indicator and the mouse at 
 
 ## Drawing
 
-Drawing is a **plugin from the creator** (“Plugins” → “Drawing”); turn it on there. Then press its hotkey or run “Drawing: start / stop” from the tray, the radial menu or the plugin page. While the mode is on, the mouse draws over the live desktop; after you exit, the desktop works as usual. Backpack draws the canvas, the toolbar and the radial menu; the plugin keeps the settings and receives neither the drawings nor the screen image.
+Drawing is a **plugin from the creator** (“Plugins” → “Drawing”); turn it on there. Then press its hotkey or run “Drawing: start / stop” from the tray, the radial menu or the plugin page. While the mode is on, the mouse draws over the live desktop; after you exit, the desktop works as usual. Space.tools draws the canvas, the toolbar and the radial menu; the plugin keeps the settings and receives neither the drawings nor the screen image.
 
 ![Example: the “Drawing” plugin page with the toolbar preview](../images/en/settings-drawing.png)
 

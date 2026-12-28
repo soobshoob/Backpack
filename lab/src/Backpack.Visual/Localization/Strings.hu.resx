@@ -7,14 +7,14 @@
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <data name="About.Author" xml:space="preserve"><value>Szerző</value></data>
   <data name="About.AutoCheck" xml:space="preserve"><value>Automatikus ellenőrzés</value></data>
-  <data name="About.AutoCheckHint" xml:space="preserve"><value>Naponta egyszer, amíg a Backpack fut. Csak egy kérés a GitHub felé; a beállítások és a begépelt szöveg soha nem kerülnek elküldésre.</value></data>
+  <data name="About.AutoCheckHint" xml:space="preserve"><value>Naponta egyszer, amíg a Space.tools fut. Csak egy kérés a GitHub felé; a beállítások és a begépelt szöveg soha nem kerülnek elküldésre.</value></data>
   <data name="About.Channel" xml:space="preserve"><value>Csatorna</value></data>
   <data name="About.ChannelHint" xml:space="preserve"><value>A Stabil soha nem kínál előzetes verziókat.</value></data>
   <data name="About.Check" xml:space="preserve"><value>Ellenőrzés</value></data>
   <data name="About.Checking" xml:space="preserve"><value>Ellenőrzés…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Ellenőrzés most</value></data>
   <data name="About.License" xml:space="preserve"><value>Licenc</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>A Backpack magja. Teljes szöveg: a LICENSE fájl a program mellett és a forráskód-tárolóban; a szerzői jogi közlemény a NOTICE fájlban van. A bővítmény-SDK-ra és a készítő bővítményeire külön feltételek vonatkoznak (LICENSE-STATUS.md). A gomb megnyitja a hivatalos oldalt.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>A Space.tools magja. Teljes szöveg: a LICENSE fájl a program mellett és a forráskód-tárolóban; a szerzői jogi közlemény a NOTICE fájlban van. A bővítmény-SDK-ra és a készítő bővítményeire külön feltételek vonatkoznak (LICENSE-STATUS.md). A gomb megnyitja a hivatalos oldalt.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>A szerző még nem választotta ki a projekt licencét.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>még nincs kiválasztva</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>nincs beállítva</value></data>
@@ -28,8 +28,8 @@
   <data name="About.ThirdParty" xml:space="preserve"><value>Külső összetevők</value></data>
   <data name="About.ThirdPartyLine" xml:space="preserve"><value>{0} · {1}</value></data>
   <data name="About.ThirdPartyNote" xml:space="preserve"><value>A licencszövegek a program melletti Licenses mappában találhatók.</value></data>
-  <data name="About.Title" xml:space="preserve"><value>Backpack</value></data>
-  <data name="About.UpdateNote" xml:space="preserve"><value>A Backpack soha nem tölt le és nem futtat frissítést magától: a letöltési oldal a böngészőben nyílik meg.</value></data>
+  <data name="About.Title" xml:space="preserve"><value>Space.tools (Backpack)</value></data>
+  <data name="About.UpdateNote" xml:space="preserve"><value>A Space.tools soha nem tölt le és nem futtat frissítést magától: a letöltési oldal a böngészőben nyílik meg.</value></data>
   <data name="About.Updates" xml:space="preserve"><value>Frissítések</value></data>
   <data name="About.UpdateSource" xml:space="preserve"><value>Kiadások forrása</value></data>
   <data name="About.UpdateSourceNone" xml:space="preserve"><value>Ebben a buildben nincs megadva kiadásokat tartalmazó tároló, ezért a frissítések nem ellenőrizhetők.</value></data>
@@ -53,7 +53,7 @@
   <data name="App.Language.Title" xml:space="preserve"><value>Nyelv</value></data>
   <data name="App.Theme" xml:space="preserve"><value>Világos vagy sötét</value></data>
   <data name="App.Theme.Dark" xml:space="preserve"><value>Sötét</value></data>
-  <data name="App.Theme.Hint" xml:space="preserve"><value>A Backpack világos vagy sötét ablakai. A billentyűk, a jelző és az egér megtartják saját színüket.</value></data>
+  <data name="App.Theme.Hint" xml:space="preserve"><value>A Space.tools világos vagy sötét ablakai. A billentyűk, a jelző és az egér megtartják saját színüket.</value></data>
   <data name="App.Theme.Light" xml:space="preserve"><value>Világos</value></data>
   <data name="App.Theme.System" xml:space="preserve"><value>Rendszer</value></data>
   <data name="App.Tray.Close" xml:space="preserve"><value>A főablak bezárása</value></data>
@@ -64,7 +64,7 @@
   <data name="App.Tray.Note" xml:space="preserve"><value>A Windows dönti el, hogy az ikon a tálcán vagy a ^ nyíl alatt van.</value></data>
   <data name="App.Autostart.Title" xml:space="preserve"><value>Indítás</value></data>
   <data name="App.Autostart" xml:space="preserve"><value>Indítás a Windowszal</value></data>
-  <data name="App.Autostart.Hint" xml:space="preserve"><value>A Backpack a Windowsba való bejelentkezéskor az értesítési területen indul. Rendszergazdai jog nem kell.</value></data>
+  <data name="App.Autostart.Hint" xml:space="preserve"><value>A Space.tools a Windowsba való bejelentkezéskor az értesítési területen indul. Rendszergazdai jog nem kell.</value></data>
   <data name="App.Autostart.OtherCopy" xml:space="preserve"><value>Az automatikus indítás egy másik példányra van beállítva: {0}. Kapcsolja be, hogy helyette ez a példány induljon.</value></data>
   <data name="App.Autostart.Missing" xml:space="preserve"><value>Az automatikus indítás egy már nem létező fájlra mutat: {0}. Kapcsolja be, hogy ez a példány induljon.</value></data>
   <data name="App.Autostart.Disabled" xml:space="preserve"><value>Kikapcsolva a Windows indítási alkalmazásainak listájában. Kapcsolja be itt az újbóli engedélyezéshez.</value></data>
@@ -143,7 +143,7 @@
   <data name="Demo.TrailFade.Title" xml:space="preserve"><value>Elhalványuló nyom</value></data>
   <data name="Demo.TrailNone.Text" xml:space="preserve"><value>Minden új betű lecseréli az előzőt; csak az aktuális billentyű látszik.</value></data>
   <data name="Demo.TrailNone.Title" xml:space="preserve"><value>Nyugodt gépelés</value></data>
-  <data name="Demo.WindowTitle" xml:space="preserve"><value>Backpack — példa</value></data>
+  <data name="Demo.WindowTitle" xml:space="preserve"><value>Space.tools — példa</value></data>
   <data name="Diag.BuildError" xml:space="preserve"><value>A diagnosztika nem készíthető el: {0}</value></data>
   <data name="Diag.Checklist" xml:space="preserve"><value>1. A képernyő alján lévő átfedés nem veszi át a fókuszt: gépeljen a Jegyzettömbben — a kurzor a Jegyzettömbben marad.
 2. Kattintson egy billentyűre az átfedésen — a kattintás az alatta lévő ablakhoz jut.
@@ -183,7 +183,7 @@ A compare módhoz: ugyanezek a lépések; hasonlítsa össze osztályonként az 
   <data name="Diag.Layout.NotStarted" xml:space="preserve"><value>nincs elindítva</value></data>
   <data name="Diag.Layout.Off" xml:space="preserve"><value>ki</value></data>
   <data name="Diag.Layout.Polling" xml:space="preserve"><value>figyelve</value></data>
-  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   lekérdezések {0}: nincs ablak {1}, nincs HKL {2}, Backpack-ablakok {3}; alapértékek {4}; ablakban megjelenítve {5}, váltáskor {6}, beállítás miatt rejtve {7}</value></data>
+  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   lekérdezések {0}: nincs ablak {1}, nincs HKL {2}, Space.tools-ablakok {3}; alapértékek {4}; ablakban megjelenítve {5}, váltáskor {6}, beállítás miatt rejtve {7}</value></data>
   <data name="Diag.Layout.Source" xml:space="preserve"><value>   HKL forrása: a fókuszban lévő ablak szála {0}, aktív ablak {1}, ablak tulajdonosa {2}; fókusz szála ≠ ablak szála: {3}; fókusz HKL ≠ tulajdonos HKL: {4}</value></data>
   <data name="Diag.ModeFromSettings" xml:space="preserve"><value>Mód: {0}, fő forrás: {1}, kitartás: {2} ms (a beállításokból)</value></data>
   <data name="Diag.ModeOverride" xml:space="preserve"><value>Mód: {0}, fő forrás: {1}, kitartás: {2} ms (--linger-ms)</value></data>
@@ -212,7 +212,7 @@ A compare módhoz: ugyanezek a lépések; hasonlítsa össze osztályonként az 
   <data name="Diag.UpToUs" xml:space="preserve"><value>≤{0} µs</value></data>
   <data name="Diag.Us" xml:space="preserve"><value>{0} µs</value></data>
   <data name="Diag.Visible" xml:space="preserve"><value>látható</value></data>
-  <data name="Diag.WindowTitle" xml:space="preserve"><value>Backpack — diagnosztika</value></data>
+  <data name="Diag.WindowTitle" xml:space="preserve"><value>Space.tools — diagnosztika</value></data>
   <data name="Dialog.Cancel" xml:space="preserve"><value>Mégse</value></data>
   <data name="Dialog.Ok" xml:space="preserve"><value>OK</value></data>
   <data name="Draw.Clear" xml:space="preserve"><value>Összes törlése</value></data>
@@ -299,7 +299,7 @@ A compare módhoz: ugyanezek a lépések; hasonlítsa össze osztályonként az 
   <data name="Help.ImageZoomHint" xml:space="preserve"><value>Kattintson a nagyításhoz</value></data>
   <data name="Help.NothingFound" xml:space="preserve"><value>Nincs találat</value></data>
   <data name="Help.Search" xml:space="preserve"><value>Keresés a súgóban</value></data>
-  <data name="Help.WindowTitle" xml:space="preserve"><value>Backpack súgó — {0}</value></data>
+  <data name="Help.WindowTitle" xml:space="preserve"><value>Space.tools súgó — {0}</value></data>
   <data name="Help.ZoomIn" xml:space="preserve"><value>Nagyobb szöveg</value></data>
   <data name="Help.ZoomOut" xml:space="preserve"><value>Kisebb szöveg</value></data>
   <data name="HelpSection.Diag.Title" xml:space="preserve"><value>Ellenőrzések</value></data>
@@ -348,7 +348,7 @@ A compare módhoz: ugyanezek a lépések; hasonlítsa össze osztályonként az 
   <data name="Hotkeys.Hide.Title" xml:space="preserve"><value>Mit rejt el a „megjelenítés elrejtése”</value></data>
   <data name="Hotkeys.Hint" xml:space="preserve"><value>E számítógép beállításai: a profil importálása nem változtatja meg őket. Kattintson egy mezőbe, és nyomja le a kombinációt.</value></data>
   <data name="Hotkeys.Lens" xml:space="preserve"><value>Élő nagyító</value></data>
-  <data name="Hotkeys.Note" xml:space="preserve"><value>Az F1 a Backpack ablakain belül marad. A globális billentyűparancs csak a saját kombinációját fogja el; más bevitelt nem tilt le. A billentyűk nyomva tartása nem ismétli a műveletet.</value></data>
+  <data name="Hotkeys.Note" xml:space="preserve"><value>Az F1 a Space.tools ablakain belül marad. A globális billentyűparancs csak a saját kombinációját fogja el; más bevitelt nem tilt le. A billentyűk nyomva tartása nem ismétli a műveletet.</value></data>
   <data name="Hotkeys.NotSet" xml:space="preserve"><value>nincs megadva</value></data>
   <data name="Hotkeys.PressKeys" xml:space="preserve"><value>Nyomja le a kombinációt…</value></data>
   <data name="Hotkeys.Radial" xml:space="preserve"><value>Körmenü (rajzolási módban)</value></data>
@@ -356,7 +356,7 @@ A compare módhoz: ugyanezek a lépések; hasonlítsa össze osztályonként az 
   <data name="Hotkeys.Screenshot" xml:space="preserve"><value>Képernyőkép (rajzolási módban)</value></data>
   <data name="Hotkeys.ScreenshotNote" xml:space="preserve"><value>A képernyőkép billentyűje csak rajzolási módban működik, ezért egyetlen billentyű, például F2 is megengedett.</value></data>
   <data name="Hotkeys.Status.Busy" xml:space="preserve"><value>Egy másik program használja. Válasszon másik kombinációt.</value></data>
-  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Már egy másik Backpack-művelet használja.</value></data>
+  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Már egy másik Space.tools-művelet használja.</value></data>
   <data name="Hotkeys.Status.Failed" xml:space="preserve"><value>A Windows nem regisztrálta a kombinációt.</value></data>
   <data name="Hotkeys.Status.Invalid" xml:space="preserve"><value>Ctrl, Alt vagy Win kell egy másik billentyűvel.</value></data>
   <data name="Hotkeys.Status.NotSet" xml:space="preserve"><value>Nincs megadva.</value></data>
@@ -372,7 +372,7 @@ A compare módhoz: ugyanezek a lépések; hasonlítsa össze osztályonként az 
   <data name="Keys.Chords" xml:space="preserve"><value>Billentyűk összekapcsolása</value></data>
   <data name="Keys.Chords.AnyHeld" xml:space="preserve"><value>Bármely együtt tartott billentyűk</value></data>
   <data name="Keys.Chords.Hint" xml:space="preserve"><value>Független a „Minden billentyű / Csak kombinációk” beállítástól.</value></data>
-  <data name="Keys.Chords.Limits" xml:space="preserve"><value>A Backpack azt mutatja, amit a billentyűzet és a Windows jelent. Egyes kombinációkat előbb a Windows vagy más alkalmazások fognak el, és egyes billentyűzetek nem tudják jelenteni őket.</value></data>
+  <data name="Keys.Chords.Limits" xml:space="preserve"><value>A Space.tools azt mutatja, amit a billentyűzet és a Windows jelent. Egyes kombinációkat előbb a Windows vagy más alkalmazások fognak el, és egyes billentyűzetek nem tudják jelenteni őket.</value></data>
   <data name="Keys.Chords.Modifiers" xml:space="preserve"><value>Ctrl, Alt, Shift, Win billentyűvel</value></data>
   <data name="Keys.Chords.Note" xml:space="preserve"><value>A billentyűk csak akkor alkotnak csoportot, ha valóban a küszöbnél tovább tartják őket együtt; a gyors gépelés átfedő lenyomásai külön maradnak.</value></data>
   <data name="Keys.Chords.Title" xml:space="preserve"><value>Mi alkot kombinációt</value></data>
@@ -456,7 +456,7 @@ A compare módhoz: ugyanezek a lépések; hasonlítsa össze osztályonként az 
   <data name="Mouse.SideButtons" xml:space="preserve"><value>Oldalgombok</value></data>
   <data name="Mouse.SideButtons.Hidden" xml:space="preserve"><value>Rejtett</value></data>
   <data name="Mouse.SideButtons.Left" xml:space="preserve"><value>Bal</value></data>
-  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Megjelenítve: X1 (vissza) és X2 (előre). Az egérillesztő által átrendelt gombok nem külön gombként érkeznek a Backpackhez.</value></data>
+  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Megjelenítve: X1 (vissza) és X2 (előre). Az egérillesztő által átrendelt gombok nem külön gombként érkeznek a Space.tools-hez.</value></data>
   <data name="Mouse.SideButtons.One" xml:space="preserve"><value>Egy</value></data>
   <data name="Mouse.SideButtons.Right" xml:space="preserve"><value>Jobb</value></data>
   <data name="Mouse.SideButtons.Side" xml:space="preserve"><value>Oldal</value></data>
@@ -481,7 +481,7 @@ A compare módhoz: ugyanezek a lépések; hasonlítsa össze osztályonként az 
   <data name="Outcome.Baseline" xml:space="preserve"><value>kezdőérték megjegyezve</value></data>
   <data name="Outcome.NoForeground" xml:space="preserve"><value>nincs aktív ablak</value></data>
   <data name="Outcome.NotStarted" xml:space="preserve"><value>még nincs</value></data>
-  <data name="Outcome.OwnWindow" xml:space="preserve"><value>Backpack-ablak (nem számít)</value></data>
+  <data name="Outcome.OwnWindow" xml:space="preserve"><value>Space.tools-ablak (nem számít)</value></data>
   <data name="Outcome.ShownInWindow" xml:space="preserve"><value>megjelenítve: változás az ablakban</value></data>
   <data name="Outcome.ShownWindowSwitch" xml:space="preserve"><value>megjelenítve: váltás más nyelvű ablakra</value></data>
   <data name="Outcome.SuppressedWindowSwitch" xml:space="preserve"><value>nincs megjelenítve: ablakok közti váltás (a beállításokban kikapcsolva)</value></data>
@@ -504,7 +504,7 @@ A compare módhoz: ugyanezek a lépések; hasonlítsa össze osztályonként az 
   <data name="Profile.Error.Name" xml:space="preserve"><value>A profil neve hiányzik vagy hosszabb 64 karakternél.</value></data>
   <data name="Profile.Error.Newer" xml:space="preserve"><value>A profilt egy újabb verzió készítette ({0} formátum).</value></data>
   <data name="Profile.Error.NoSettings" xml:space="preserve"><value>A profilban nincs beállításszakasz.</value></data>
-  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Ez nem Backpack-profilfájl.</value></data>
+  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Ez nem Space.tools-profilfájl.</value></data>
   <data name="Profile.Error.NoVersion" xml:space="preserve"><value>Hiányzik a profil formátumverziója.</value></data>
   <data name="Profile.Error.ReadFailed" xml:space="preserve"><value>A profilfájl nem olvasható ({0}).</value></data>
   <data name="Profile.Error.Styles" xml:space="preserve"><value>A „styles” lista sérült vagy túl hosszú (legfeljebb 16 stílus).</value></data>
@@ -523,8 +523,8 @@ A compare módhoz: ugyanezek a lépések; hasonlítsa össze osztályonként az 
   <data name="Profiles.Duplicate" xml:space="preserve"><value>Kettőzés</value></data>
   <data name="Profiles.Error.Name" xml:space="preserve"><value>Adjon meg 1–64 karakteres nevet.</value></data>
   <data name="Profiles.Export" xml:space="preserve"><value>Exportálás…</value></data>
-  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>A Windows fájlpárbeszédei a Windows témáját és nyelvét követik, nem a Backpack beállításait.</value></data>
-  <data name="Profiles.FileFilter" xml:space="preserve"><value>Backpack-profil</value></data>
+  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>A Windows fájlpárbeszédei a Windows témáját és nyelvét követik, nem a Space.tools beállításait.</value></data>
+  <data name="Profiles.FileFilter" xml:space="preserve"><value>Space.tools-profil</value></data>
   <data name="Profiles.Import" xml:space="preserve"><value>Importálás…</value></data>
   <data name="Profiles.Imported.Later" xml:space="preserve"><value>Később</value></data>
   <data name="Profiles.Imported.Message" xml:space="preserve"><value>A(z) „{0}” profil bekerült a listába. Betölti most?</value></data>
@@ -569,7 +569,7 @@ A compare módhoz: ugyanezek a lépések; hasonlítsa össze osztályonként az 
   <data name="Settings.Problem.Enum" xml:space="preserve"><value>{0}: a(z) „{1}” nem tartozik ezek közé: {2}; az alapérték van használatban.</value></data>
   <data name="Settings.Problem.Integer" xml:space="preserve"><value>{0}: egész szám várható; {1} van használatban.</value></data>
   <data name="Settings.Problem.Newer" xml:space="preserve"><value>A beállításokat egy újabb verzió mentette ({0} formátum); az alapbeállítások vannak használatban, a fájl nem lesz felülírva.</value></data>
-  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>A fájl nem Backpack-beállításfájl; az alapbeállítások vannak használatban.</value></data>
+  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>A fájl nem Space.tools-beállításfájl; az alapbeállítások vannak használatban.</value></data>
   <data name="Settings.Problem.NotObject" xml:space="preserve"><value>A beállításfájl nem tartalmaz JSON-objektumot; az alapbeállítások vannak használatban.</value></data>
   <data name="Settings.Problem.NotSection" xml:space="preserve"><value>A(z) „{0}” objektum kell legyen; az alapértékek vannak használatban.</value></data>
   <data name="Settings.Problem.NoVersion" xml:space="preserve"><value>Hiányzik a beállítások formátumverziója; az alapbeállítások vannak használatban.</value></data>
@@ -582,13 +582,13 @@ A compare módhoz: ugyanezek a lépések; hasonlítsa össze osztályonként az 
   <data name="Settings.Problem.Unsupported" xml:space="preserve"><value>Nem támogatott beállításformátum-verzió: {0}; az alapbeállítások vannak használatban.</value></data>
   <data name="Settings.ResetSection" xml:space="preserve"><value>Szakasz visszaállítása</value></data>
   <data name="Settings.ToTray" xml:space="preserve"><value>Kicsinyítés az értesítési területre</value></data>
-  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Elrejti a Backpack összes ablakát; a megjelenítés tovább működik. Az értesítési terület ikonjával hozhatja vissza őket.</value></data>
-  <data name="Settings.WindowTitle" xml:space="preserve"><value>Backpack</value></data>
+  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Elrejti a Space.tools összes ablakát; a megjelenítés tovább működik. Az értesítési terület ikonjával hozhatja vissza őket.</value></data>
+  <data name="Settings.WindowTitle" xml:space="preserve"><value>Space.tools</value></data>
   <data name="Style.Error.Id" xml:space="preserve"><value>A stílusazonosító érvénytelen.</value></data>
   <data name="Style.Error.Kind" xml:space="preserve"><value>Ismeretlen stílustípus (keycap, indicator vagy mouse várható).</value></data>
-  <data name="Style.Error.Newer" xml:space="preserve"><value>A stílust egy újabb Backpack hozta létre ({0} formátum). Frissítse a Backpacket a használatához.</value></data>
+  <data name="Style.Error.Newer" xml:space="preserve"><value>A stílust egy újabb Space.tools hozta létre ({0} formátum). Frissítse a Space.tools-et a használatához.</value></data>
   <data name="Style.Error.NoLook" xml:space="preserve"><value>A stílusban nincs „look” szakasz.</value></data>
-  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Ez nem Backpack-stílusfájl.</value></data>
+  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Ez nem Space.tools-stílusfájl.</value></data>
   <data name="Style.Error.TooLarge" xml:space="preserve"><value>A stílusfájl túl nagy (több mint 64 KB).</value></data>
   <data name="Style.ImportedName" xml:space="preserve"><value>{0} (importált)</value></data>
   <data name="Style.IndicatorAccent" xml:space="preserve"><value>Kiemelés</value></data>
@@ -621,7 +621,7 @@ A compare módhoz: ugyanezek a lépések; hasonlítsa össze osztályonként az 
   <data name="Styles.Delete.Message" xml:space="preserve"><value>Törli a(z) „{0}” stílust? Az ezt használó profilok megőrzik a kinézetüket: a paraméterek a profilban tárolódnak.</value></data>
   <data name="Styles.Delete.Title" xml:space="preserve"><value>Stílus törlése</value></data>
   <data name="Styles.Duplicate" xml:space="preserve"><value>Kettőzés</value></data>
-  <data name="Styles.FileFilter" xml:space="preserve"><value>Backpack-stílus</value></data>
+  <data name="Styles.FileFilter" xml:space="preserve"><value>Space.tools-stílus</value></data>
   <data name="Styles.FolderFailed" xml:space="preserve"><value>A(z) {0} mappa nem nyitható meg.</value></data>
   <data name="Styles.Imported.Added" xml:space="preserve"><value>A(z) „{0}” stílus bekerült a katalógusba.</value></data>
   <data name="Styles.Imported.OtherKind" xml:space="preserve"><value>A(z) „{0}” stílus egy másik elem katalógusába került (billentyűk, jelző vagy egér).</value></data>
@@ -650,28 +650,28 @@ A compare módhoz: ugyanezek a lépések; hasonlítsa össze osztályonként az 
   <data name="Styles.Status.Modified" xml:space="preserve"><value>Alapja: {0} • módosítva. Mentse saját stílusként, vagy állítsa vissza az eredetit.</value></data>
   <data name="Styles.Status.Selected" xml:space="preserve"><value>Kiválasztva: {0}.</value></data>
   <data name="Tray.CombosOnly" xml:space="preserve"><value>Csak kombinációk</value></data>
-  <data name="Tray.Exit" xml:space="preserve"><value>Kilépés a Backpackből</value></data>
+  <data name="Tray.Exit" xml:space="preserve"><value>Kilépés a Space.tools-ből</value></data>
   <data name="Tray.FirstHide.Exit" xml:space="preserve"><value>Inkább kilépés</value></data>
   <data name="Tray.FirstHide.Message" xml:space="preserve"><value>Az ablak rejtve van; a megjelenítés tovább működik.
 
-A Backpack ikonja a tálca értesítési területén van. A Windows a rejtett ikonok közé teheti (^ nyíl).
+A Space.tools ikonja a tálca értesítési területén van. A Windows a rejtett ikonok közé teheti (^ nyíl).
 
-Kattintson az ikonra az ablakok visszahozásához. Jobb kattintással gyors kapcsolókat és a „Kilépés a Backpackből” parancsot éri el.
+Kattintson az ikonra az ablakok visszahozásához. Jobb kattintással gyors kapcsolókat és a „Kilépés a Space.tools-ből” parancsot éri el.
 
 A Beállítások → Alkalmazás alatt beállíthatja, hogy a × kilépjen.</value></data>
   <data name="Tray.FirstHide.Ok" xml:space="preserve"><value>Értem</value></data>
-  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>A Backpack tovább fut</value></data>
+  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>A Space.tools tovább fut</value></data>
   <data name="Tray.Help" xml:space="preserve"><value>Súgó</value></data>
   <data name="Tray.LayoutIndicator" xml:space="preserve"><value>Kiosztásjelző</value></data>
   <data name="Tray.MouseCircle" xml:space="preserve"><value>Kattintáskör a mutatónál</value></data>
   <data name="Tray.MouseIcon" xml:space="preserve"><value>Egérikon a mutatónál</value></data>
   <data name="Tray.MouseInRow" xml:space="preserve"><value>Egérgombok a sorban</value></data>
-  <data name="Tray.OpenSettings" xml:space="preserve"><value>A Backpack megnyitása</value></data>
+  <data name="Tray.OpenSettings" xml:space="preserve"><value>A Space.tools megnyitása</value></data>
   <data name="Tray.Profile" xml:space="preserve"><value>Profil: {0}</value></data>
   <data name="Tray.ShowOverlay" xml:space="preserve"><value>Megjelenítés bekapcsolása</value></data>
-  <data name="Tray.ShowWindows" xml:space="preserve"><value>A Backpack ablakainak megjelenítése</value></data>
-  <data name="Tray.Tooltip" xml:space="preserve"><value>Backpack</value></data>
-  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Backpack — megjelenítés rejtve</value></data>
+  <data name="Tray.ShowWindows" xml:space="preserve"><value>A Space.tools ablakainak megjelenítése</value></data>
+  <data name="Tray.Tooltip" xml:space="preserve"><value>Space.tools</value></data>
+  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Space.tools — megjelenítés rejtve</value></data>
   <data name="Unit.Ms" xml:space="preserve"><value>ms</value></data>
   <data name="Unit.Sec" xml:space="preserve"><value>mp</value></data>
   <data name="Update.Available" xml:space="preserve"><value>Elérhető a(z) {0} verzió.</value></data>
@@ -683,7 +683,7 @@ A Beállítások → Alkalmazás alatt beállíthatja, hogy a × kilépjen.</val
   <data name="Update.RateLimited" xml:space="preserve"><value>A GitHub korlátozta a kérések számát. Próbálja újra később.</value></data>
   <data name="Update.Timeout" xml:space="preserve"><value>A GitHub nem válaszolt időben.</value></data>
   <data name="Update.UpToDate" xml:space="preserve"><value>Ön a csatorna legújabb verzióját használja.</value></data>
-  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Az ablakok témája mostantól Backpack Emerald. Az előző kinézethez: Alkalmazásbeállítások → Színtéma → Klasszikus.</value></data>
+  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Az ablakok témája mostantól Zafír. Az előző kinézethez: Alkalmazásbeállítások → Színtéma → Klasszikus.</value></data>
   <data name="Note.PrivacyFailed" xml:space="preserve"><value>A dinamikus adatvédelem nem tudta figyelni a beviteli fókuszt ({0}, hiba: {1}); a billentyűk megjelenítése rejtve marad, amíg az adatvédelem be van kapcsolva.</value></data>
   <data name="Privacy.Status.Password" xml:space="preserve"><value>Védett mező</value></data>
   <data name="Privacy.Status.BlockedApp" xml:space="preserve"><value>Rejtve ennél az alkalmazásnál</value></data>
@@ -727,7 +727,7 @@ A Beállítások → Alkalmazás alatt beállíthatja, hogy a × kilépjen.</val
   <data name="Draw.Markers.Size" xml:space="preserve"><value>Jelölőméret</value></data>
   <data name="Draw.Markers.Note" xml:space="preserve"><value>Kattintással elhelyezi a következő számot, húzással áthelyezi. A visszavonás egységesen tartja a számozást.</value></data>
   <data name="App.Palette.Title" xml:space="preserve"><value>Színtéma</value></data>
-  <data name="App.Palette.Hint" xml:space="preserve"><value>A Backpack ablakainak színei. Független a világos vagy sötét módtól és az eszközök stílusaitól (billentyűk, Fókusz-keret).</value></data>
+  <data name="App.Palette.Hint" xml:space="preserve"><value>A Space.tools ablakainak színei. Független a világos vagy sötét módtól és az eszközök stílusaitól (billentyűk, Fókusz-keret).</value></data>
   <data name="App.Palette" xml:space="preserve"><value>Színek</value></data>
   <data name="App.ReducedMotion" xml:space="preserve"><value>Mozgás csökkentése</value></data>
   <data name="App.ReducedMotionHint" xml:space="preserve"><value>A kezdőlap bemutatója nem indul el magától.</value></data>
@@ -754,23 +754,23 @@ A Beállítások → Alkalmazás alatt beállíthatja, hogy a × kilépjen.</val
   <data name="Commands.Category.Drawing" xml:space="preserve"><value>Rajzolás</value></data>
   <data name="Commands.Category.Settings" xml:space="preserve"><value>Beállítások megnyitása</value></data>
   <data name="Commands.Category.Plugins" xml:space="preserve"><value>Bővítmények</value></data>
-  <data name="Commands.AppOpen" xml:space="preserve"><value>A Backpack megnyitása</value></data>
+  <data name="Commands.AppOpen" xml:space="preserve"><value>A Space.tools megnyitása</value></data>
   <data name="Commands.ProfileNext" xml:space="preserve"><value>A következő profil betöltése</value></data>
   <data name="Commands.Drawing" xml:space="preserve"><value>Rajzolás</value></data>
   <data name="Commands.MarkersReset" xml:space="preserve"><value>Számozás visszaállítása</value></data>
   <data name="Commands.Scope.Global" xml:space="preserve"><value>globális</value></data>
-  <data name="Commands.Scope.Local" xml:space="preserve"><value>a Backpack ablakaiban</value></data>
+  <data name="Commands.Scope.Local" xml:space="preserve"><value>a Space.tools ablakaiban</value></data>
   <data name="Commands.Scope.Tool" xml:space="preserve"><value>csak az eszközön belül</value></data>
   <data name="Commands.LocalOnly" xml:space="preserve"><value>rögzített</value></data>
   <data name="Commands.Rules.Title" xml:space="preserve"><value>Szabályok</value></data>
   <data name="Commands.Rules" xml:space="preserve"><value>A globális billentyűparancsokhoz Ctrl, Alt vagy Win kell. Az eszközök billentyűparancsai csak akkor működnek, ha az eszköz aktív (ott az F2–F24 önmagában is megengedett). Egy billentyű nyomva tartása nem ismétli a parancsot; billentyűparancs soha nem hagy ki megerősítést.</value></data>
   <data name="Plugins.BuiltIn.Title" xml:space="preserve"><value>Beépített eszközök</value></data>
-  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>A billentyűk és a mutató melletti egér a Backpack részei; minden más bővítmény.</value></data>
+  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>A billentyűk és a mutató melletti egér a Space.tools részei; minden más bővítmény.</value></data>
   <data name="Plugins.On" xml:space="preserve"><value>be</value></data>
   <data name="Plugins.Off" xml:space="preserve"><value>ki</value></data>
   <data name="Plugins.External.Title" xml:space="preserve"><value>Külső bővítmények</value></data>
   <data name="Plugins.External.Hint" xml:space="preserve"><value>A csillag megjeleníti a bővítményt az oldalsó menüben. Nem kapcsolja be és nem távolítja el.</value></data>
-  <data name="Plugins.TrustNote" xml:space="preserve"><value>A bővítmény egy program, amely az Ön felhasználói jogaival, saját folyamatban fut. A Backpack korlátozza, mit ad át neki (nincs rejtett bevitel, mezőtartalom vagy képernyő), de nem tudja megvédeni a kártékony kódtól. Csak megbízható forrásból származó bővítményeket kapcsoljon be.</value></data>
+  <data name="Plugins.TrustNote" xml:space="preserve"><value>A bővítmény egy program, amely az Ön felhasználói jogaival, saját folyamatban fut. A Space.tools korlátozza, mit ad át neki (nincs rejtett bevitel, mezőtartalom vagy képernyő), de nem tudja megvédeni a kártékony kódtól. Csak megbízható forrásból származó bővítményeket kapcsoljon be.</value></data>
   <data name="Plugins.SafeMode" xml:space="preserve"><value>Biztonságos indítás: a bővítmények ebben a munkamenetben nem indulnak el (--no-plugins).</value></data>
   <data name="Plugins.Favorite" xml:space="preserve"><value>A menüben</value></data>
   <data name="Plugins.Details" xml:space="preserve"><value>Részletek</value></data>
@@ -779,12 +779,12 @@ A Beállítások → Alkalmazás alatt beállíthatja, hogy a × kilépjen.</val
   <data name="Plugins.Remove" xml:space="preserve"><value>Eltávolítás</value></data>
   <data name="Plugins.Update" xml:space="preserve"><value>Frissítés fájlból</value></data>
   <data name="Plugins.Import" xml:space="preserve"><value>Bővítmény importálása</value></data>
-  <data name="Plugins.FileFilter" xml:space="preserve"><value>Backpack-bővítmény</value></data>
+  <data name="Plugins.FileFilter" xml:space="preserve"><value>Space.tools-bővítmény</value></data>
   <data name="Plugins.Imported" xml:space="preserve"><value>A(z) „{0}” telepítve van és ki van kapcsolva. Nyissa meg, nézze át a részleteket, és kapcsolja be.</value></data>
   <data name="Plugins.Updated" xml:space="preserve"><value>A(z) „{0}” frissült erről: {1}, erre: {2}, és kikapcsolva marad, amíg újra be nem kapcsolja.</value></data>
   <data name="Plugins.ImportFailed" xml:space="preserve"><value>A csomag nem lett telepítve:</value></data>
   <data name="Plugins.Trust.Title" xml:space="preserve"><value>Bővítmény bekapcsolása</value></data>
-  <data name="Plugins.Trust.Message" xml:space="preserve"><value>A(z) „{0}” ({1}) egy program. Saját folyamatban fut az Ön felhasználói jogaival. A Backpack nem tudja megvédeni a bővítményben lévő kártékony kódtól. Csak akkor kapcsolja be, ha megbízik a forrásában.</value></data>
+  <data name="Plugins.Trust.Message" xml:space="preserve"><value>A(z) „{0}” ({1}) egy program. Saját folyamatban fut az Ön felhasználói jogaival. A Space.tools nem tudja megvédeni a bővítményben lévő kártékony kódtól. Csak akkor kapcsolja be, ha megbízik a forrásában.</value></data>
   <data name="Plugins.Trust.Yes" xml:space="preserve"><value>Megbízom benne, bekapcsolás</value></data>
   <data name="Plugins.Remove.Title" xml:space="preserve"><value>Bővítmény eltávolítása</value></data>
   <data name="Plugins.Remove.Message" xml:space="preserve"><value>Eltávolítja a(z) „{0}” bővítményt és a beállításait?</value></data>
@@ -826,7 +826,7 @@ A Beállítások → Alkalmazás alatt beállíthatja, hogy a × kilépjen.</val
   <data name="App.More.Title" xml:space="preserve"><value>Továbbiak ebben a szakaszban</value></data>
   <data name="App.More.Hint" xml:space="preserve"><value>Ezek az oldalak a bal oldali menüben is megtalálhatók, az Alkalmazásbeállítások alatt.</value></data>
   <data name="Material.Title" xml:space="preserve"><value>Ablakanyag</value></data>
-  <data name="Material.Hint" xml:space="preserve"><value>A Backpack minden ablakára vonatkozik: magára az ablakra, az oldalsávra, a kártyákra, a menükre és a párbeszédpanelekre. A szöveg és a vezérlők mindig átlátszatlanok maradnak.</value></data>
+  <data name="Material.Hint" xml:space="preserve"><value>A Space.tools minden ablakára vonatkozik: magára az ablakra, az oldalsávra, a kártyákra, a menükre és a párbeszédpanelekre. A szöveg és a vezérlők mindig átlátszatlanok maradnak.</value></data>
   <data name="Material.Kind" xml:space="preserve"><value>Anyag</value></data>
   <data name="Material.Opaque" xml:space="preserve"><value>Átlátszatlan</value></data>
   <data name="Material.Mica" xml:space="preserve"><value>Mica</value></data>
@@ -839,7 +839,7 @@ A Beállítások → Alkalmazás alatt beállíthatja, hogy a × kilépjen.</val
   <data name="Material.Active" xml:space="preserve"><value>Most használatban: {0}.</value></data>
   <data name="Material.Fallback.NotSupported" xml:space="preserve"><value>A Mica és az Akril Windows 11 22H2 vagy újabb verziót igényel. Ezen a számítógépen az átlátszatlan megjelenés van használatban.</value></data>
   <data name="Material.Fallback.TransparencyOff" xml:space="preserve"><value>Az átlátszósági effektusok ki vannak kapcsolva a Windowsban (Személyre szabás → Színek). Az átlátszatlan megjelenés van használatban, amíg be nem kapcsolja őket.</value></data>
-  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>A nagy kontraszt be van kapcsolva: a Backpack átlátszatlan felületeket használ ragyogás nélkül.</value></data>
+  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>A nagy kontraszt be van kapcsolva: a Space.tools átlátszatlan felületeket használ ragyogás nélkül.</value></data>
   <data name="Material.Note" xml:space="preserve"><value>A menük és az elemleírások külön előugró ablakok; a Windows nem adja meg nekik a rendszeranyagot, ezért sűrű kitöltést kapnak.</value></data>
   <data name="Glow.Title" xml:space="preserve"><value>Kiemelő ragyogás</value></data>
   <data name="Glow.Enable" xml:space="preserve"><value>A kiemelt elemek ragyogása</value></data>
@@ -848,7 +848,7 @@ A Beállítások → Alkalmazás alatt beállíthatja, hogy a × kilépjen.</val
   <data name="Glow.Intensity" xml:space="preserve"><value>A ragyogás erőssége</value></data>
   <data name="Fonts.Ui.Title" xml:space="preserve"><value>Címsorbetűtípus</value></data>
   <data name="Fonts.Ui" xml:space="preserve"><value>Címsorok és a program neve</value></data>
-  <data name="Fonts.UiHint" xml:space="preserve"><value>Az oldalak és kártyák címsorai és a „Backpack” név. Minden más szöveg az olvashatóság miatt a szokásos betűtípusban marad. A profilba mentődik.</value></data>
+  <data name="Fonts.UiHint" xml:space="preserve"><value>Az oldalak és kártyák címsorai és a „Space.tools” név. Minden más szöveg az olvashatóság miatt a szokásos betűtípusban marad. A profilba mentődik.</value></data>
   <data name="Fonts.UiNote" xml:space="preserve"><value>Mindkét betűtípus beépített, és nincs telepítve a Windowsba.</value></data>
   <data name="Fonts.Keycap.Title" xml:space="preserve"><value>Billentyűk betűtípusa</value></data>
   <data name="Fonts.Keycap" xml:space="preserve"><value>A billentyűfeliratok betűtípusa</value></data>
@@ -936,7 +936,7 @@ A Beállítások → Alkalmazás alatt beállíthatja, hogy a × kilépjen.</val
   <data name="Plugins.Command.Hold" xml:space="preserve"><value>Nyomva tartás közben működik</value></data>
   <data name="Plugins.Command.Off" xml:space="preserve"><value>A bővítmény bekapcsolása után érhető el.</value></data>
   <data name="Plugins.Bundled.Title" xml:space="preserve"><value>A készítő nem telepített bővítményei</value></data>
-  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>A Backpackkel együtt érkeznek. Egy eltávolított bővítmény nem kerül vissza magától; itt adhatja hozzá. A korábbi beépített eszközök beállításai és billentyűparancsai átkerülnek. Utána kapcsolja be mindegyiket — a Backpack előbb a bizalom megerősítését kéri.</value></data>
+  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>A Space.tools-kel együtt érkeznek. Egy eltávolított bővítmény nem kerül vissza magától; itt adhatja hozzá. A korábbi beépített eszközök beállításai és billentyűparancsai átkerülnek. Utána kapcsolja be mindegyiket — a Space.tools előbb a bizalom megerősítését kéri.</value></data>
   <data name="Plugins.Bundled.Import" xml:space="preserve"><value>Visszaadás</value></data>
   <data name="Plugins.Bundled.Done" xml:space="preserve"><value>Hozzáadva: {0}. Kapcsolja be a bővítményeket a kártyáikon.</value></data>
   <data name="Draw.OpacityValue" xml:space="preserve"><value>Átlátszatlanság: {0} %</value></data>
@@ -953,8 +953,8 @@ A Beállítások → Alkalmazás alatt beállíthatja, hogy a × kilépjen.</val
   <data name="Labels.SizeHint" xml:space="preserve"><value>A szokásos feliratméret aránya.</value></data>
   <data name="Labels.OffsetX" xml:space="preserve"><value>Vízszintes eltolás</value></data>
   <data name="Labels.OffsetY" xml:space="preserve"><value>Függőleges eltolás</value></data>
-  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>a Backpack által rajzolt nagyító (a bővítmény nem kap képernyőképet)</value></data>
-  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>egy terület körüli elsötétítés, a Backpack rajzolja</value></data>
+  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>a Space.tools által rajzolt nagyító (a bővítmény nem kap képernyőképet)</value></data>
+  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>egy terület körüli elsötétítés, a Space.tools rajzolja</value></data>
   <data name="Labels.MainSize" xml:space="preserve"><value>A fő felirat mérete</value></data>
   <data name="Labels.MainSizeHint" xml:space="preserve"><value>A szokásos feliratméret aránya; két felirat esetén a fő betű kicsit kisebb.</value></data>
   <data name="Labels.OffsetHint" xml:space="preserve"><value>A kiválasztott sarok biztonságos pontjától; a pozitív értékek a billentyűfelület közepe felé tolnak.</value></data>
@@ -968,7 +968,7 @@ A Beállítások → Alkalmazás alatt beállíthatja, hogy a × kilépjen.</val
   <data name="Surface.LiquidGlass" xml:space="preserve"><value>Liquid Glass</value></data>
   <data name="Surface.Neon" xml:space="preserve"><value>Backpack Neon</value></data>
   <data name="Surface.Standard.Hint" xml:space="preserve"><value>Nyugodt kártyák lágy, semleges szegéllyel.</value></data>
-  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Üvegkártyák csillanással és világos színátmenetes szegéllyel. Ez a Backpack megjelenése, nem Windows rendszereffektus; Micával vagy Akrillal az anyag átsejlik.</value></data>
+  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Üvegkártyák csillanással és világos színátmenetes szegéllyel. Ez a Space.tools megjelenése, nem Windows rendszereffektus; Micával vagy Akrillal az anyag átsejlik.</value></data>
   <data name="Surface.Neon.Hint" xml:space="preserve"><value>A legsötétebb alap, vékony szegélyek a téma ragyogásszínében és lágy ragyogás az aktív elemeken. A kártyák nyugodtak maradnak, a mezők jobban látszanak, a kijelölés a legfényesebb. A szöveg nem ragyog.</value></data>
   <data name="Surface.HighContrast" xml:space="preserve"><value>A nagy kontraszt be van kapcsolva: a szokásos stílus van használatban, amíg ki nem kapcsolják.</value></data>
   <data name="Backdrop.Kind" xml:space="preserve"><value>Anyag</value></data>
@@ -990,10 +990,10 @@ A Beállítások → Alkalmazás alatt beállíthatja, hogy a × kilépjen.</val
   <data name="IndicatorStyle.Hint" xml:space="preserve"><value>A kinézet, amelyet a Kiosztásjelző bővítmény használ, ha a Kinézete „Jelzőstílus” értékre van állítva. Azt, hogy mikor és hol jelenik meg, a bővítmény oldalán lehet beállítani.</value></data>
   <data name="App.Shot.Hint" xml:space="preserve"><value>A rajzvásznon készült képernyőképek ide mentődnek.</value></data>
   <data name="Plugins.Creator" xml:space="preserve"><value>A készítőtől</value></data>
-  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Ezzel a Backpack-verzióval érkezett: a telepített csomag SHA-256 ellenőrzőösszege egyezik a szállítási indexszel. Ez nem a kiadó kriptográfiai aláírása.</value></data>
+  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Ezzel a Space.tools-verzióval érkezett: a telepített csomag SHA-256 ellenőrzőösszege egyezik a szállítási indexszel. Ez nem a kiadó kriptográfiai aláírása.</value></data>
   <data name="Note.ToolsArePlugins" xml:space="preserve"><value>A rajzolás és a kiosztásjelző mostantól bővítmények: {0}. A beállításai és billentyűparancsai átkerültek. Kikapcsolva maradnak, amíg be nem kapcsolja őket a Bővítmények oldalon.</value></data>
-  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>a Backpack által rajzolt rajzvászon (a bővítmény nem kap sem rajzokat, sem képernyőképeket)</value></data>
-  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>a Backpack által rajzolt jelző a képernyő fölött</value></data>
+  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>a Space.tools által rajzolt rajzvászon (a bővítmény nem kap sem rajzokat, sem képernyőképeket)</value></data>
+  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>a Space.tools által rajzolt jelző a képernyő fölött</value></data>
   <data name="Plugins.Cap.input.layout" xml:space="preserve"><value>billentyűzetkiosztás változásai (billentyűleütések nélkül)</value></data>
   <data name="Plugins.Display.Title" xml:space="preserve"><value>Megjelenítés</value></data>
   <data name="Plugins.Symbol" xml:space="preserve"><value>Ikon</value></data>
@@ -1025,5 +1025,9 @@ A Beállítások → Alkalmazás alatt beállíthatja, hogy a × kilépjen.</val
   <data name="Snapshot.Button.Replace" xml:space="preserve"><value>Csere: új terület rögzítése</value></data>
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Elrejtés (a pillanatkép a memóriában marad)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Pillanatkép törlése</value></data>
-  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>a Backpack által rajzolt képernyőterület-pillanatkép (a bővítmény nem kapja meg a képet)</value></data>
+  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>a Space.tools által rajzolt képernyőterület-pillanatkép (a bővítmény nem kapja meg a képet)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>Programikon</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>Az ablakokban, a menüben és a program parancsikonjain.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>Színes</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Fekete-fehér</value></data>
 </root>

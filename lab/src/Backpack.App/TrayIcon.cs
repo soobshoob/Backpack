@@ -94,7 +94,7 @@ internal sealed partial class TrayIcon : IDisposable
     {
         if (!_disposed)
         {
-            _icon.ShowBalloonTip(5000, "Backpack", text, Forms.ToolTipIcon.None);
+            _icon.ShowBalloonTip(5000, Backpack.Visual.Brand.AppInfo.ProductName, text, Forms.ToolTipIcon.None);
         }
     }
 

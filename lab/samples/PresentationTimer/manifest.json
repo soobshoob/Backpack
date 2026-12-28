@@ -46,7 +46,7 @@
   },
   "author": "Backpack",
   "symbol": "timer",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "sdk": "1.1",
   "entry": "lib/PresentationTimer.dll",
   "type": "PresentationTimer.TimerPlugin",
@@ -494,7 +494,10 @@
         "lt": "Akcentas",
         "el": "Έμφαση"
       },
-      "default": "#31C99A"
+      "default": "#568CFF",
+      "previousDefaults": [
+        "#31C99A"
+      ]
     },
     {
       "key": "progress",

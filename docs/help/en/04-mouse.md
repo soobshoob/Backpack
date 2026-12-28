@@ -40,7 +40,7 @@ Pressing changes only its own part of the icon: the left or right button, the wh
 
 ## Side buttons
 
-“Side buttons”: **Hidden**, **One** or **Two**, on the **left** or **right** side. Set it to match your mouse: the number of buttons is not detected automatically. Backpack distinguishes the left, right and middle buttons and X1 (back) and X2 (forward). Extra buttons are often remapped by the mouse driver and do not arrive as separate buttons.
+“Side buttons”: **Hidden**, **One** or **Two**, on the **left** or **right** side. Set it to match your mouse: the number of buttons is not detected automatically. Space.tools distinguishes the left, right and middle buttons and X1 (back) and X2 (forward). Extra buttons are often remapped by the mouse driver and do not arrive as separate buttons.
 
 ## Scrolling
 

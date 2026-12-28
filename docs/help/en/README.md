@@ -1,6 +1,6 @@
-# Backpack Help
+# Space.tools Help
 
-Backpack is a toolkit for clear presentations, tutorial videos and screen demos: it shows the keys and mouse buttons you press, highlights an area with Focus, magnifies around the pointer, lets you draw over the screen with a smart pen, shapes and numbered steps, and extends with plugins. This help describes only what already works.
+Space.tools is a toolkit for clear presentations, tutorial videos and screen demos: it shows the keys and mouse buttons you press, highlights an area with Focus, magnifies around the pointer, lets you draw over the screen with a smart pen, shapes and numbered steps, and extends with plugins. This help describes only what already works.
 
 ## Contents
 
@@ -15,7 +15,7 @@ Backpack is a toolkit for clear presentations, tutorial videos and screen demos:
 9. [Diagnostics and privacy](09-diagnostics-and-privacy.md)
 10. [Styles: keycaps, indicator, mouse](11-styles.md)
 11. [Commands, hotkeys and drawing](12-hotkeys-lens-drawing.md)
-12. [About Backpack and updates](13-about-and-updates.md)
+12. [About Space.tools and updates](13-about-and-updates.md)
 13. [Focus and the magnifier at the pointer](14-focus.md)
 14. [Privacy, monitors and commands](16-privacy-monitors-commands.md)
 15. [Appearance, navigation and fonts](17-appearance-navigation-fonts.md)
@@ -24,7 +24,7 @@ Backpack is a toolkit for clear presentations, tutorial videos and screen demos:
 
 ## Using the help
 
-- Press F1 in a Backpack window (main window, diagnostics, the help itself), click “Help” at the bottom of the menu or choose “Help” in the tray icon menu. In the main window, F1 opens the topic for the current page.
+- Press F1 in a Space.tools window (main window, diagnostics, the help itself), click “Help” at the bottom of the menu or choose “Help” in the tray icon menu. In the main window, F1 opens the topic for the current page.
 - Pressing F1 again does not open a second window: the open help comes to the front and goes to the right topic.
 - Search and contents are on the left, the text is on the right. Search (Ctrl+F) looks through all topics and picture captions and ignores case.
 - “Back” and “Forward” (Alt+← and Alt+→) follow your history. “A−” and “A+” change the text size.
@@ -33,6 +33,6 @@ Backpack is a toolkit for clear presentations, tutorial videos and screen demos:
 - External links open in your browser only after you confirm. The help works offline.
 - F1 is not captured globally: when another program is active, F1 stays with it.
 
-The help language follows the interface language (the “App settings” page). Pictures are drawings of Backpack’s own windows and elements with example data; they contain none of your windows or desktop. Pictures follow the light or dark theme of the windows.
+The help language follows the interface language (the “App settings” page). Pictures are drawings of Space.tools’s own windows and elements with example data; they contain none of your windows or desktop. Pictures follow the light or dark theme of the windows.
 
 The same texts are in the repository under `docs/help/` and can be read on GitHub.

@@ -176,11 +176,11 @@ public class Phase4HTests
         Sta.Run(() =>
         {
             var w = Wordmark.Create(30, FontWeights.SemiBold);
-            Assert.Equal("Backpack", System.Windows.Automation.AutomationProperties.GetName(w));
+            Assert.Equal("Space.tools", System.Windows.Automation.AutomationProperties.GetName(w));
             var dot = Wordmark.Dot(w);
             Assert.NotNull(dot);
             Assert.Equal(30 * Wordmark.DotSize, dot!.Width, 1);
-            Assert.Equal(BaselineAlignment.Baseline, ((System.Windows.Documents.InlineUIContainer)w.Inlines.LastInline).BaselineAlignment);
+            Assert.Equal(BaselineAlignment.Baseline, w.Inlines.OfType<System.Windows.Documents.InlineUIContainer>().Single().BaselineAlignment);
         });
     }
 
