@@ -114,8 +114,8 @@ jobs:
       - shell: pwsh
         run: |
           Set-DisplayResolution -Width 1920 -Height 1200 -Force
-          dotnet build lab/src/Backpack.App -c Release
-          $e = (Get-ChildItem lab/src/Backpack.App/bin/Release -Recurse -Filter Backpack.exe | Select-Object -First 1).FullName
+          ./tools/package-release.ps1 -ReleaseDate 2026-12-28 -SkipTests -Output "$PWD/pkg"
+          $e = (Get-ChildItem pkg -Recurse -Filter Backpack.exe | Select-Object -First 1).FullName
           foreach ($a in 'render-brand=out\brand','render-readme-images=out\images','render-help-images=out\help') { $p = Start-Process $e -ArgumentList '--lab',"--$a" -PassThru -Wait; "$a -> $($p.ExitCode)" }
           Get-ChildItem out -Recurse -File | Select-Object FullName, Length | Out-String -Width 200
       - shell: pwsh

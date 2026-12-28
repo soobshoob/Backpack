@@ -108,12 +108,12 @@ public sealed partial class SettingsWindow
     private Border Feature(string glyph, string title, string hint, (Button? Primary, Button? Secondary) actions)
     {
         var p = new StackPanel();
-        var head = new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(0, 0, 0, 4) };
+        var head = new DockPanel { Margin = new Thickness(0, 0, 0, 4) }; // заголовок переносится, а не обрезается в узкой карточке
         var icon = Icons.Lucide.Icon(glyph, 22, "Ko.GlowBrush");
         icon.Margin = new Thickness(0, 0, 10, 0);
         icon.VerticalAlignment = VerticalAlignment.Center;
         head.Children.Add(icon);
-        head.Children.Add(new TextBlock { Text = title, Style = UiTheme.Resources.StyleOf("Ko.H2"), Margin = new Thickness(0), VerticalAlignment = VerticalAlignment.Center });
+        head.Children.Add(new TextBlock { Text = title, Style = UiTheme.Resources.StyleOf("Ko.H2"), Margin = new Thickness(0), TextWrapping = TextWrapping.Wrap, VerticalAlignment = VerticalAlignment.Center });
         p.Children.Add(head);
         p.Children.Add(new TextBlock { Text = hint, Style = UiTheme.Resources.StyleOf("Ko.Hint"), TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 0, 0, 10) });
         var bar = new ButtonBar();
