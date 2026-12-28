@@ -30,8 +30,10 @@ keys and mouse buttons you press, and its plugins add drawing, a lens, focus, a 
 ## Default look
 
 A new installation uses **Backpack Neon Emerald**: Backpack Emerald colours with the Backpack Neon surface style,
-light or dark as in Windows, the Mica material with 44 % transparency, the built-in Spectral font for headings and
-keycap labels, and the Neon Emerald keycaps and mouse icon. “Reset section” returns these values; an update never
+light or dark as in Windows, the Acrylic material with 25 % transparency, the built-in Spectral font for headings and
+keycap labels, the Neon Emerald keycaps and mouse icon, and the active keyboard layout as the second keycap label. Lens and
+Focus use emerald frames; the plugins from the creator come with hotkeys (Lens Ctrl+Alt+Shift+X, Focus Ctrl+Alt+Shift+F,
+timer Ctrl+Alt+Shift+T, cursor magnifier Ctrl+Alt+Shift+Z). “Reset section” returns these values; an update never
 overwrites the theme, fonts, styles or profiles you saved.
 
 ![Appearance page with the default settings](docs/images/interface-theme.png)
@@ -53,7 +55,7 @@ They ship with Backpack turned off (Plugins → turn on) and are also the SDK sa
 ![Plugins page with the six plugins from the creator](docs/images/plugins.png)
 
 The illustrations are rendered from Backpack's own windows and overlay elements with demonstration data — no capture of
-a desktop and no personal data. Window surfaces use Mica in the application; Windows does not hand the system material
+a desktop and no personal data. Window surfaces use Acrylic in the application; Windows does not hand the system material
 to a rendered image, so a dark backdrop stands in for it.
 
 ## Languages

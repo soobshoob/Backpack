@@ -58,6 +58,7 @@
   "commands": [
     {
       "id": "start",
+      "hotkey": "Ctrl+Alt+Shift+F",
       "title": {
         "en": "Focus: dim around an area / off",
         "uk": "Фокус: затемнити навколо ділянки / вимк.",

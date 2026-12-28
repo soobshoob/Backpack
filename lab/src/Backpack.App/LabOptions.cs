@@ -27,7 +27,8 @@ public sealed record LabOptions(
     int SoakMinutes = 0,
     bool SelfTestAllLanguages = false,
     bool Autostart = false,
-    string? RenderReadmeImages = null)
+    string? RenderReadmeImages = null,
+    string? LensShots = null)
 {
     public const string Usage =
         "Backpack [--settings=путь.json] [--minimized] [--autostart] [--no-plugins]\n" +
@@ -51,6 +52,7 @@ public sealed record LabOptions(
         "  --selftest-ui=languages  то же, но раскладка всех страниц на всех 19 языках и четырёх ширинах (долго)\n" +
         "  --render-help-images=папка  снимки окон на примерных данных для docs/help/images; захват не запускается\n" +
         "  --render-readme-images=папка  снимки для README: тёмное оформление по умолчанию, английский; захват не запускается\n" +
+        "  --lens-shots=папка          рамка линзы на каждом мониторе над своей подложкой: снимки в покое, при перемещении и размере\n" +
         "  --render-brand=папка        логотип: SVG, ICO (приложение и трей), PNG на светлом и тёмном фоне; захват не запускается\n" +
         "  --render-sheet=папка        сравнительный лист рендеров (кейкапы, мышь, логотип) настоящим рендером; захват не запускается";
 
@@ -68,7 +70,7 @@ public sealed record LabOptions(
         string? settings = null;
         bool demo = false;
         bool selfTestUi = false, selfTestAllLanguages = false;
-        string? renderHelpImages = null, renderReadmeImages = null;
+        string? renderHelpImages = null, renderReadmeImages = null, lensShots = null;
         bool lab = args.Contains("--lab");
         bool minimized = false, autostart = false;
         bool noPlugins = false;
@@ -142,6 +144,9 @@ public sealed record LabOptions(
                 case "--demo":
                     demo = true;
                     break;
+                case "--lens-shots":
+                    lensShots = string.IsNullOrWhiteSpace(value) ? throw new ArgumentException("--lens-shots: пустой путь") : value;
+                    break;
                 case "--render-readme-images":
                     renderReadmeImages = string.IsNullOrWhiteSpace(value) ? throw new ArgumentException("--render-readme-images: пустой путь") : value;
                     break;
@@ -185,7 +190,7 @@ public sealed record LabOptions(
             primary = mode == CaptureMode.LowLevel ? SourceKind.LowLevelHook : SourceKind.RawInput;
         }
 
-        return new LabOptions(mode, primary, linger, ring, autoExit, summary, settings, demo, selfTestUi, renderHelpImages, lab, minimized, renderBrand, renderSheet, noPlugins, privacyTrace, inputTrace, fnTrace, displayTrace, soak, selfTestAllLanguages, autostart, renderReadmeImages);
+        return new LabOptions(mode, primary, linger, ring, autoExit, summary, settings, demo, selfTestUi, renderHelpImages, lab, minimized, renderBrand, renderSheet, noPlugins, privacyTrace, inputTrace, fnTrace, displayTrace, soak, selfTestAllLanguages, autostart, renderReadmeImages, lensShots);
     }
 
     private static (string Key, string Value) Split(string arg)

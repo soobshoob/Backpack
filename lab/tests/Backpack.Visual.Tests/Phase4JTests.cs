@@ -147,7 +147,8 @@ public class Phase4JTests : IDisposable
         Assert.Equal(UiThemeMode.System, prefs.Theme);                    // «как у системы»
         Assert.Equal("emerald", prefs.ColorTheme);
         Assert.Equal(SurfaceStyle.Neon, prefs.MaterialOrDefault.Surface);
-        Assert.Equal(0.35 * 1.25, prefs.MaterialOrDefault.Intensity, 6);   // +25 % к прежним 0,35
+        Assert.Equal(WindowMaterial.Acrylic, prefs.MaterialOrDefault.Material); // 0.4.0-preview.8: Acrylic, 25 %
+        Assert.Equal(0.25, prefs.MaterialOrDefault.Intensity, 6);
 
         var s = SettingsStore.Load(Path.Combine(_root, "settings.json")).Current;
         Assert.Equal(FontSettings.Spectral, s.FontsOrDefault.Ui);
@@ -157,6 +158,7 @@ public class Phase4JTests : IDisposable
         Assert.Equal(MouseRenderer.Neon, s.Appearance.MouseLook.Renderer);
         Assert.Equal(BrandStyles.MouseId, s.Appearance.MouseLook.StyleId);
         Assert.Equal(BrandStyles.Mouse.ClickColor, s.Appearance.MouseLook.ClickColor); // круг щелчка — изумрудный, как мышь
+        Assert.Equal(SecondaryLabelMode.ActiveLayout, s.LabelsOrDefault.Mode);
     }
 
     [Fact]
@@ -170,7 +172,7 @@ public class Phase4JTests : IDisposable
             Material = new AppearanceMaterial(WindowMaterial.Opaque, 0.1, false, 0.2, SurfaceStyle.Standard),
         };
         File.WriteAllText(appPath, AppPreferencesStore.Write(chosen));
-        var mine = BrandStyles.Starter with { Fonts = FontSettings.Default };
+        var mine = BrandStyles.Starter with { Fonts = FontSettings.Default, Labels = SecondaryLabelSettings.Default };
         mine = StyleOps.Apply(mine, BuiltInStyles.Find("backpack.pbt.ocean")!);
         File.WriteAllText(settingsPath, SettingsSerializer.Write(mine));
 
@@ -183,6 +185,29 @@ public class Phase4JTests : IDisposable
         Assert.Null(s.FontsOrDefault.Ui);
         Assert.Null(s.FontsOrDefault.Keycap);
         Assert.Equal("backpack.pbt.ocean", s.Appearance.KeycapStyleId);
+        Assert.Equal(SecondaryLabelMode.Off, s.LabelsOrDefault.Mode); // выключенная вторая подпись остаётся выключенной
+    }
+
+    /// <summary>
+    /// 0.4.0-preview.8: плагины от создателя — изумрудные рамки «Линзы» и «Фокуса» и сочетания по умолчанию (таймер —
+    /// Ctrl+Alt+Shift+T); версии подняты, иначе обновлённые манифесты не доставляются уже установленным.
+    /// </summary>
+    [Theory]
+    [InlineData("Lens", "1.0.2", "start", "Ctrl+Alt+Shift+X", "#31C99A")]
+    [InlineData("Focus", "1.0.2", "start", "Ctrl+Alt+Shift+F", "#31C99A")]
+    [InlineData("PresentationTimer", "2.0.2", "toggle", "Ctrl+Alt+Shift+T", null)]
+    [InlineData("CursorZoom", "1.0.2", "hold", "Ctrl+Alt+Shift+Z", "#31C99A")]
+    public void Creator_plugins_have_emerald_frames_and_default_hotkeys(string folder, string version, string command, string hotkey, string? color)
+    {
+        var m = System.Text.Json.Nodes.JsonNode.Parse(File.ReadAllText(Repo.PathOf("lab", "samples", folder, "manifest.json")))!;
+        Assert.Equal(version, (string?)m["version"]);
+        var cmd = m["commands"]!.AsArray().Single(c => (string?)c!["id"] == command)!;
+        Assert.Equal(hotkey, (string?)cmd["hotkey"]);
+        if (color is not null)
+        {
+            var setting = m["settings"]!.AsArray().Single(x => (string?)x!["key"] == "borderColor")!;
+            Assert.Equal(color, (string?)setting["default"]);
+        }
     }
 
     [Fact]

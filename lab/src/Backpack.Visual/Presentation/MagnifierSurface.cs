@@ -2,6 +2,7 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Media;
 using System.Windows.Media.Effects;
+using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
 using System.Windows.Threading;
 using Backpack.Visual.Windows;
@@ -51,6 +52,8 @@ public sealed class MagnifierSurface : IDisposable
     private int _hostH;
     private bool _interactive;
     private long _lastRefresh;
+    private bool _captureMode;
+    private ScreenGrab? _grab;
 
     public MagnifierSurface(MagnifierShape shape, MagnifierFrameStyle style, Func<IEnumerable<nint>> exclude)
     {
@@ -107,7 +110,7 @@ public sealed class MagnifierSurface : IDisposable
             }
 
             _interactive = value;
-            if (!value && _host != 0)
+            if (!value && _host != 0 && !_captureMode)
             {
                 PlaceHost(OutputRect);
                 Refresh();
@@ -117,6 +120,34 @@ public sealed class MagnifierSurface : IDisposable
 
     /// <summary>Размер окна-хозяина и лупы (физические пиксели; в перетаскивании — с запасом).</summary>
     public (int Width, int Height) HostSize => (_hostW, _hostH);
+
+    /// <summary>
+    /// Изображение выводит сама рамка (кадр источника, <see cref="ScreenGrab"/>), а окно лупы скрыто. Включается, когда окно
+    /// вывода на мониторе с DPI, отличным от системного: там элемент Magnification API не выводит изображение (без увеличения,
+    /// после перемещения окна — чёрный кадр; проверено на мониторе 125 % при системных 150 %).
+    /// </summary>
+    public bool CaptureMode => _captureMode;
+
+    /// <summary>Последний кадр собственного вывода (проверки); null — выводит окно лупы.</summary>
+    public BitmapSource? CapturedFrame => _captureMode ? _grab?.Frame : null;
+
+    /// <summary>Окно рамки исключено из захвата экрана (собственный вывод, источник под линзой).</summary>
+    public bool FrameExcludedFromCapture => _frame?.ExcludedFromCapture == true;
+
+    /// <summary>Подмена выбора режима (тесты): true — собственный вывод.</summary>
+    public static Func<PixelRect, bool>? CaptureModeOverride { get; set; }
+
+    /// <summary>Нужен ли собственный вывод для окна вывода <paramref name="output"/> (DPI его монитора ≠ системного).</summary>
+    public static bool NeedsCapture(PixelRect output)
+    {
+        if (CaptureModeOverride is { } f)
+        {
+            return f(output);
+        }
+
+        var (_, _, scale) = Screens.MonitorAt(output.Left + (output.Width / 2), output.Top + (output.Height / 2));
+        return Math.Abs(scale - (Screens.SystemDpi / 96.0)) > 0.01;
+    }
 
     /// <summary>Открытые поверхности в процессе (проверка освобождения).</summary>
     public static int OpenCount => Volatile.Read(ref s_open);
@@ -191,6 +222,7 @@ public sealed class MagnifierSurface : IDisposable
 
         _frame = new MagnifierFrame(_shape, _style, scale);
         _frame.Show();
+        OutputRect = default; // первая геометрия — полная: рамка, режим вывода, окно лупы под рамкой
         SetGeometry(source, output, scale);
         UpdateExclusions();
         Refresh();
@@ -217,9 +249,13 @@ public sealed class MagnifierSurface : IDisposable
 
         if (outputChanged)
         {
-            PlaceHost(output);
-            ApplyRegion();
             _frame?.Place(output, scale);
+            SetCaptureMode(NeedsCapture(output));
+            if (!_captureMode)
+            {
+                PlaceHost(output);
+                ApplyRegion();
+            }
         }
 
         double zoom = Zoom;
@@ -237,7 +273,10 @@ public sealed class MagnifierSurface : IDisposable
         }
     }
 
-    /// <summary>Окно-хозяин в левом верхнем углу вывода; размер лупы меняется только при новом размере хозяина.</summary>
+    /// <summary>
+    /// Окно-хозяин в левом верхнем углу вывода; размер лупы меняется только при новом размере хозяина. Хозяин ставится сразу
+    /// под окно рамки: рамка всегда поверх изображения, при любом порядке перекладки окон (перетаскивание, отпускание).
+    /// </summary>
     private void PlaceHost(PixelRect output)
     {
         int w = _interactive ? LayeredWindowSize.Fit(_hostW, output.Width, int.MaxValue) : output.Width;
@@ -247,6 +286,41 @@ public sealed class MagnifierSurface : IDisposable
         {
             (_hostW, _hostH) = (w, h);
             MagnifierApi.MoveWindow(_magnifier, 0, 0, w, h, false);
+        }
+
+        KeepFrameAbove();
+    }
+
+    /// <summary>Окно лупы — непосредственно под окном рамки (оба поверх остальных окон).</summary>
+    private void KeepFrameAbove()
+    {
+        if (_frame?.Hwnd is > 0 and var frame && _host != 0)
+        {
+            Screens.PlaceBelow(_host, frame);
+        }
+    }
+
+    /// <summary>Переключить вывод: окно лупы (Magnification API) или кадр в рамке (собственный вывод).</summary>
+    private void SetCaptureMode(bool on)
+    {
+        if (on == _captureMode && (on || _grab is null))
+        {
+            return;
+        }
+
+        _captureMode = on;
+        if (on)
+        {
+            MagnifierApi.ShowWindow(_host, 0);
+            _grab ??= new ScreenGrab();
+        }
+        else
+        {
+            _frame?.SetImage(null);
+            _frame?.SetExcludedFromCapture(false);
+            _grab?.Dispose();
+            _grab = null;
+            Status = LensStatus.Closed; // окно лупы показывается заново при следующем кадре
         }
     }
 
@@ -307,18 +381,47 @@ public sealed class MagnifierSurface : IDisposable
 
         _lastRefresh = System.Diagnostics.Stopwatch.GetTimestamp();
         var src = SourceRect;
-        bool ok = !src.IsEmpty && MagnifierApi.MagSetWindowSource(_magnifier, new Screens.R { Left = src.Left, Top = src.Top, Right = src.Right, Bottom = src.Bottom });
+        bool ok;
+        if (_captureMode)
+        {
+            // Источник под окном линзы (следование, линза над источником): окно рамки исключается из захвата экрана, иначе кадр
+            // содержал бы саму линзу (рекурсия). Исключение действует и для записи экрана, поэтому — только пока есть перекрытие.
+            int pad = (int)Math.Round(48 * _scale);
+            var o = OutputRect;
+            bool overlap = src.Left < o.Right + pad && o.Left - pad < src.Right && src.Top < o.Bottom + pad && o.Top - pad < src.Bottom;
+            _frame?.SetExcludedFromCapture(overlap);
+            var frame = src.IsEmpty ? null : _grab?.Grab(src);
+            ok = frame is not null;
+            if (ok)
+            {
+                _frame?.SetImage(frame);
+            }
+        }
+        else
+        {
+            ok = !src.IsEmpty && MagnifierApi.MagSetWindowSource(_magnifier, new Screens.R { Left = src.Left, Top = src.Top, Right = src.Right, Bottom = src.Bottom });
+        }
+
         if (ok)
         {
             if (Status != LensStatus.Live)
             {
-                MagnifierApi.ShowWindow(_magnifier, 5);
+                if (!_captureMode)
+                {
+                    MagnifierApi.ShowWindow(_host, 8); // SW_SHOWNA
+                    MagnifierApi.ShowWindow(_magnifier, 5);
+                    KeepFrameAbove();
+                }
+
                 _frame?.SetUnavailable(false);
             }
 
             Status = LensStatus.Live;
             Frames++;
-            MagnifierApi.InvalidateRect(_magnifier, 0, false); // без стирания фона: лупа перекрывает окно целиком
+            if (!_captureMode)
+            {
+                MagnifierApi.InvalidateRect(_magnifier, 0, false); // без стирания фона: лупа перекрывает окно целиком
+            }
         }
         else
         {
@@ -326,6 +429,7 @@ public sealed class MagnifierSurface : IDisposable
             if (Status != LensStatus.SourceUnavailable)
             {
                 MagnifierApi.ShowWindow(_magnifier, 0);
+                _frame?.SetImage(null);
                 _frame?.SetUnavailable(true);
             }
 
@@ -350,6 +454,9 @@ public sealed class MagnifierSurface : IDisposable
 
         _frame?.Close();
         _frame = null;
+        _grab?.Dispose();
+        _grab = null;
+        _captureMode = false;
         _appliedZoom = 0;
         (_hostW, _hostH) = (0, 0);
         if (_magInit)
@@ -379,19 +486,30 @@ public sealed class MagnifierSurface : IDisposable
 }
 
 /// <summary>
-/// Рамка, тень, свечение и (по желанию) отметка реальной точки указателя поверх окна вывода. Click-through, без активации;
-/// середина прозрачна (видно увеличение). Отметка в центре показывает, какая точка увеличенного изображения находится под
-/// настоящим указателем, — увеличение не вводит в заблуждение о месте реального клика.
+/// Рамка, тень, свечение и (по желанию) отметка реальной точки указателя поверх окна вывода. Click-through, без активации.
+/// Окно рамки всегда над окном лупы (<see cref="MagnifierSurface"/> держит этот порядок), поэтому рамка — настоящая граница
+/// изображения со всех сторон: кольцо лежит по краю вывода и повторяет его скругление.
+/// <para>
+/// Холст без ограничения раскладкой: кольцо и свечение — абсолютная геометрия в поле окна, WPF их не обрезает по слоту
+/// элемента (раньше обводка и свечение срезались прямоугольником изображения — квадратные углы). Свечение (или тень) рисуется
+/// только снаружи изображения: оно обрезано маской «окно минус скруглённая область изображения» и не затуманивает увеличение.
+/// </para>
+/// <para>
+/// Режим собственного вывода (<see cref="SetImage"/>): кадр источника рисуется здесь же, под кольцом, со скруглённой маской —
+/// для мониторов, где элемент Magnification API не выводит изображение.
+/// </para>
 /// </summary>
 public sealed class MagnifierFrame : NoActivateWindow
 {
     private const double FrameMargin = 24;
-    private readonly Grid _root = new();
-    private readonly Border _shadow = new() { Background = Brushes.Transparent };
-    private readonly Path _ring;
+    private readonly Canvas _root = new() { ClipToBounds = false, HorizontalAlignment = HorizontalAlignment.Left, VerticalAlignment = VerticalAlignment.Top };
+    private readonly Grid _content = new() { IsHitTestVisible = false };
+    private readonly Image _image = new() { Stretch = Stretch.Fill, Visibility = Visibility.Collapsed };
+    private readonly Path _halo = new() { IsHitTestVisible = false };
+    private readonly Path _ring = new() { IsHitTestVisible = false };
     private readonly Path _cross = new() { StrokeThickness = 1.5, Stroke = Brushes.White, IsHitTestVisible = false };
     private readonly TextBlock _unavailable = new() { Foreground = Brushes.White, FontSize = 13, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center, Visibility = Visibility.Collapsed, Text = "—" };
-    private readonly Border _label = new() { CornerRadius = new CornerRadius(6), Padding = new Thickness(8, 2, 8, 3), HorizontalAlignment = HorizontalAlignment.Left, VerticalAlignment = VerticalAlignment.Top, IsHitTestVisible = false };
+    private readonly Border _label = new() { CornerRadius = new CornerRadius(6), Padding = new Thickness(8, 2, 8, 3), IsHitTestVisible = false };
     private readonly TextBlock _labelText = new() { Foreground = Brushes.White, FontSize = 11.5, FontWeight = FontWeights.SemiBold };
     private MagnifierShape _shape;
     private MagnifierFrameStyle _style;
@@ -400,15 +518,14 @@ public sealed class MagnifierFrame : NoActivateWindow
     {
         _shape = shape;
         _style = style;
-        _ring = new Path { IsHitTestVisible = false };
-        _root.Margin = new Thickness(FrameMargin);
-        _root.HorizontalAlignment = HorizontalAlignment.Left; // окно может быть больше рамки (запас размера)
-        _root.VerticalAlignment = VerticalAlignment.Top;
-        _root.Children.Add(_ring);
-        _root.Children.Add(_cross);
-        _root.Children.Add(_unavailable);
+        RenderOptions.SetBitmapScalingMode(_image, BitmapScalingMode.Linear);
+        _content.Children.Add(_image);
+        _content.Children.Add(_unavailable);
+        _content.Children.Add(_cross);
+        _root.Children.Add(_content);
+        _root.Children.Add(_halo);
+        _root.Children.Add(_ring); // кольцо — поверх изображения и свечения
         _label.Child = _labelText;
-        _label.Margin = new Thickness(10, -20, 0, 0); // ярлык окна лупы над рамкой (как на сайте), не поверх изображения
         _root.Children.Add(_label);
         Content = _root;
         SetStyle(shape, style);
@@ -416,18 +533,50 @@ public sealed class MagnifierFrame : NoActivateWindow
 
     public void SetUnavailable(bool on) => _unavailable.Visibility = on ? Visibility.Visible : Visibility.Collapsed;
 
+    /// <summary>Кадр источника (режим собственного вывода); null — изображение даёт окно лупы под рамкой.</summary>
+    public void SetImage(ImageSource? frame)
+    {
+        _image.Source = frame;
+        _image.Visibility = frame is null ? Visibility.Collapsed : Visibility.Visible;
+    }
+
+    private bool _excluded;
+
+    /// <summary>Окно исключено из захвата экрана (WDA_EXCLUDEFROMCAPTURE, Windows 10 2004+; на более старых — без эффекта).</summary>
+    public bool ExcludedFromCapture => _excluded;
+
+    public void SetExcludedFromCapture(bool on)
+    {
+        if (on == _excluded || Hwnd == 0)
+        {
+            return;
+        }
+
+        _excluded = on;
+        GrabNative.SetWindowDisplayAffinity(Hwnd, on ? 0x11u : 0u);
+    }
+
+    /// <summary>Показан кадр собственного вывода (тесты).</summary>
+    public bool ShowsImage => _image.Visibility == Visibility.Visible && _image.Source is not null;
+
     public void SetStyle(MagnifierShape shape, MagnifierFrameStyle style)
     {
         _placed = default; // новая форма или скругление — геометрию рамки построить заново
         _shape = shape;
         _style = style;
         var color = (Color)ColorConverter.ConvertFromString(style.BorderColor);
-        _ring.Stroke = new SolidColorBrush(color);
-        _ring.StrokeThickness = Math.Max(0.01, style.BorderWidth);
+        var stroke = new SolidColorBrush(color);
+        stroke.Freeze();
+        double width = Math.Max(0.01, style.BorderWidth);
+        _ring.Stroke = stroke;
+        _ring.StrokeThickness = width;
         _ring.Visibility = style.BorderWidth > 0 ? Visibility.Visible : Visibility.Collapsed;
-        _ring.Effect = style.Glow
+        _halo.Stroke = stroke;
+        _halo.StrokeThickness = Math.Max(width, 2);
+        _halo.Effect = style.Glow
             ? new DropShadowEffect { Color = color, BlurRadius = 18, ShadowDepth = 0, Opacity = 0.85 }
             : style.Shadow ? new DropShadowEffect { Color = Colors.Black, BlurRadius = 16, ShadowDepth = 2, Opacity = 0.55 } : null;
+        _halo.Visibility = _halo.Effect is null ? Visibility.Collapsed : Visibility.Visible;
         _cross.Visibility = style.Crosshair ? Visibility.Visible : Visibility.Collapsed;
         _labelText.Text = style.Label ?? "";
         _label.Background = new SolidColorBrush(Color.FromArgb(0xE6, color.R, color.G, color.B));
@@ -439,28 +588,46 @@ public sealed class MagnifierFrame : NoActivateWindow
     private (int W, int H, double Scale) _placed;
     private LayeredWindowSize _window;
 
+    /// <summary>Геометрия области изображения в координатах холста (поле окна + размер вывода), со скруглением рамки.</summary>
+    private Geometry Area(double m, double w, double h) => _shape == MagnifierShape.Ellipse
+        ? new EllipseGeometry(new Rect(m, m, w, h))
+        : new RectangleGeometry(new Rect(m, m, w, h), _style.Radius, _style.Radius);
+
     /// <summary>
-    /// Разместить рамку вокруг окна вывода (физические пиксели) с полем под тень. Окно прозрачное (layered): изменение размера
-    /// такого окна WPF выполняет синхронно с полной перерисовкой, поэтому окно выделяется с запасом (<see cref="LayeredWindowSize"/>),
-    /// а размер линзы меняет только содержимое (рамка привязана к левому верхнему углу, лишняя часть окна прозрачна и пропускает
-    /// мышь). Геометрия строится только при новом размере; простое перемещение содержимое не трогает.
+    /// Разместить рамку вокруг окна вывода (физические пиксели) с полем под свечение. Окно прозрачное (layered): изменение
+    /// размера такого окна WPF выполняет синхронно с полной перерисовкой, поэтому окно выделяется с запасом
+    /// (<see cref="LayeredWindowSize"/>), а размер линзы меняет только геометрию на холсте (привязка к левому верхнему углу,
+    /// лишняя часть окна прозрачна и пропускает мышь). Простое перемещение содержимое не трогает.
     /// </summary>
     public void Place(PixelRect output, double scale)
     {
-        int m = (int)Math.Round(FrameMargin * scale);
-        var outer = new PixelRect(output.Left - m, output.Top - m, output.Width + (2 * m), output.Height + (2 * m));
+        int mp = (int)Math.Round(FrameMargin * scale);
+        var outer = new PixelRect(output.Left - mp, output.Top - mp, output.Width + (2 * mp), output.Height + (2 * mp));
         if (_placed != (output.Width, output.Height, scale))
         {
             _placed = (output.Width, output.Height, scale);
-            double w = output.Width / scale, h = output.Height / scale;
-            _ring.Data = _shape == MagnifierShape.Ellipse
-                ? new EllipseGeometry(new Rect(0, 0, w, h))
-                : new RectangleGeometry(new Rect(0, 0, w, h), _style.Radius, _style.Radius);
+            double m = mp / scale, w = output.Width / scale, h = output.Height / scale;
+            var area = Area(m, w, h);
+            area.Freeze();
+            _ring.Data = area;
+            _halo.Data = area;
+            // Свечение/тень — только снаружи изображения.
+            var outside = new CombinedGeometry(GeometryCombineMode.Exclude, new RectangleGeometry(new Rect(0, 0, w + (2 * m), h + (2 * m))), area);
+            outside.Freeze();
+            _halo.Clip = outside;
+            Canvas.SetLeft(_content, m);
+            Canvas.SetTop(_content, m);
+            _content.Width = w;
+            _content.Height = h;
+            var local = _shape == MagnifierShape.Ellipse ? (Geometry)new EllipseGeometry(new Rect(0, 0, w, h)) : new RectangleGeometry(new Rect(0, 0, w, h), _style.Radius, _style.Radius);
+            local.Freeze();
+            _image.Clip = local;
             double c = 7;
             _cross.Data = Geometry.Parse(FormattableString.Invariant($"M{(w / 2) - c},{h / 2} H{(w / 2) + c} M{w / 2},{(h / 2) - c} V{(h / 2) + c}"));
-            _root.Margin = new Thickness(m / scale);
-            _root.Width = w;
-            _root.Height = h;
+            Canvas.SetLeft(_label, m + 10); // ярлык окна лупы над рамкой (как на сайте), не поверх изображения
+            Canvas.SetTop(_label, m - 20 - (_style.BorderWidth / 2));
+            _root.Width = w + (2 * m);
+            _root.Height = h + (2 * m);
         }
 
         PhysicalPlacement.Place(this, _window.Fit(this, outer, scale));
@@ -509,4 +676,139 @@ internal struct LayeredWindowSize
 
         return Math.Clamp((need + Step - 1) / Step * Step, need, limit);
     }
+}
+
+/// <summary>
+/// Кадр области экрана для собственного вывода линзы: BitBlt из экрана в DIB-секцию без CAPTUREBLT — прозрачные (layered)
+/// окна в кадр не попадают, в том числе окна самой линзы, рамки, ручек и оверлеев Backpack (нет рекурсии). Буферы
+/// пересоздаются только при новом размере источника; кадр копируется в один и тот же WriteableBitmap.
+/// </summary>
+internal sealed class ScreenGrab : IDisposable
+{
+    private nint _dc;
+    private nint _bitmap;
+    private nint _old;
+    private nint _bits;
+    private int _w;
+    private int _h;
+    private WriteableBitmap? _frame;
+
+    public WriteableBitmap? Frame => _frame;
+
+    public unsafe WriteableBitmap? Grab(PixelRect source)
+    {
+        if (source.Width <= 0 || source.Height <= 0)
+        {
+            return null;
+        }
+
+        if (source.Width != _w || source.Height != _h || _dc == 0)
+        {
+            Release();
+            nint screen = GrabNative.GetDC(0);
+            _dc = GrabNative.CreateCompatibleDC(screen);
+            var info = new GrabNative.BitmapInfo { Size = 40, Width = source.Width, Height = -source.Height, Planes = 1, BitCount = 32 };
+            _bitmap = GrabNative.CreateDIBSection(screen, ref info, 0, out _bits, 0, 0);
+            GrabNative.ReleaseDC(0, screen);
+            if (_dc == 0 || _bitmap == 0)
+            {
+                Release();
+                return null;
+            }
+
+            _old = GrabNative.SelectObject(_dc, _bitmap);
+            (_w, _h) = (source.Width, source.Height);
+            _frame = new WriteableBitmap(_w, _h, 96, 96, PixelFormats.Bgr32, null);
+        }
+
+        nint src = GrabNative.GetDC(0);
+        bool ok = GrabNative.BitBlt(_dc, 0, 0, _w, _h, src, source.Left, source.Top, 0x00CC0020); // SRCCOPY, без CAPTUREBLT
+        GrabNative.ReleaseDC(0, src);
+        if (!ok)
+        {
+            return null;
+        }
+
+        GrabNative.GdiFlush();
+        _frame!.WritePixels(new Int32Rect(0, 0, _w, _h), _bits, _w * _h * 4, _w * 4);
+        return _frame;
+    }
+
+    private void Release()
+    {
+        if (_dc != 0)
+        {
+            if (_old != 0)
+            {
+                GrabNative.SelectObject(_dc, _old);
+            }
+
+            GrabNative.DeleteDC(_dc);
+        }
+
+        if (_bitmap != 0)
+        {
+            GrabNative.DeleteObject(_bitmap);
+        }
+
+        (_dc, _bitmap, _old, _bits, _w, _h) = (0, 0, 0, 0, 0, 0);
+        _frame = null;
+    }
+
+    public void Dispose() => Release();
+}
+
+internal static partial class GrabNative
+{
+    [System.Runtime.InteropServices.StructLayout(System.Runtime.InteropServices.LayoutKind.Sequential)]
+    public struct BitmapInfo
+    {
+        public int Size;
+        public int Width;
+        public int Height;
+        public short Planes;
+        public short BitCount;
+        public int Compression;
+        public int SizeImage;
+        public int XPelsPerMeter;
+        public int YPelsPerMeter;
+        public int ClrUsed;
+        public int ClrImportant;
+        public int Colors;
+    }
+
+    [System.Runtime.InteropServices.LibraryImport("user32.dll")]
+    public static partial nint GetDC(nint hwnd);
+
+    [System.Runtime.InteropServices.LibraryImport("user32.dll")]
+    public static partial int ReleaseDC(nint hwnd, nint dc);
+
+    [System.Runtime.InteropServices.LibraryImport("gdi32.dll")]
+    public static partial nint CreateCompatibleDC(nint dc);
+
+    [System.Runtime.InteropServices.LibraryImport("gdi32.dll")]
+    public static partial nint CreateDIBSection(nint dc, ref BitmapInfo info, uint usage, out nint bits, nint section, uint offset);
+
+    [System.Runtime.InteropServices.LibraryImport("gdi32.dll")]
+    public static partial nint SelectObject(nint dc, nint obj);
+
+    [System.Runtime.InteropServices.LibraryImport("gdi32.dll")]
+    [return: System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.Bool)]
+    public static partial bool BitBlt(nint dst, int x, int y, int w, int h, nint src, int sx, int sy, uint rop);
+
+    [System.Runtime.InteropServices.LibraryImport("gdi32.dll")]
+    [return: System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.Bool)]
+    public static partial bool DeleteObject(nint obj);
+
+    [System.Runtime.InteropServices.LibraryImport("gdi32.dll")]
+    [return: System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.Bool)]
+    public static partial bool DeleteDC(nint dc);
+
+    [System.Runtime.InteropServices.LibraryImport("gdi32.dll")]
+    [return: System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.Bool)]
+    public static partial bool GdiFlush();
+
+    [System.Runtime.InteropServices.LibraryImport("user32.dll")]
+    [return: System.Runtime.InteropServices.MarshalAs(System.Runtime.InteropServices.UnmanagedType.Bool)]
+    public static partial bool SetWindowDisplayAffinity(nint hwnd, uint affinity);
 }

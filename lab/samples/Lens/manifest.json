@@ -58,6 +58,7 @@
   "commands": [
     {
       "id": "start",
+      "hotkey": "Ctrl+Alt+Shift+X",
       "title": {
         "en": "Lens: open / close",
         "uk": "Лінза: відкрити / закрити",
@@ -401,7 +402,7 @@
         "lt": "Rėmelis",
         "el": "Περίγραμμα"
       },
-      "default": 2,
+      "default": 5,
       "min": 0,
       "max": 12,
       "step": 0.5,
@@ -549,7 +550,7 @@
         "lt": "Švytėjimas",
         "el": "Λάμψη"
       },
-      "default": false
+      "default": true
     }
   ],
   "preview": {

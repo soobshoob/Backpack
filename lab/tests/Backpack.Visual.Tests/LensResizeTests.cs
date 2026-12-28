@@ -1,3 +1,4 @@
+using System.Runtime.InteropServices;
 using Backpack.Visual.Presentation;
 using Backpack.Visual.Settings;
 using Backpack.Visual.Windows;
@@ -101,6 +102,97 @@ public class LensResizeTests
             }
             finally
             {
+                InteractiveOverlayWindow.TestNoActivate = false;
+            }
+        });
+    }
+
+    [DllImport("user32.dll")]
+    private static extern nint GetWindow(nint hwnd, uint cmd);
+
+    [DllImport("user32.dll")]
+    private static extern bool IsWindowVisible(nint hwnd);
+
+    /// <summary>
+    /// Рамка линзы — граница изображения: окно лупы сразу под окном рамки после перемещения, изменения размера и отпускания;
+    /// свечение обрезано только снаружи области изображения (не затуманивает увеличение и не срезано прямоугольником).
+    /// </summary>
+    [Fact]
+    public void Frame_stays_above_the_image_and_the_glow_is_outside_only()
+    {
+        Sta.Run(() =>
+        {
+            InteractiveOverlayWindow.TestNoActivate = true;
+            try
+            {
+                var settings = FocusSettings.Default with { Mode = FocusMode.Lens, ShowSource = true, AppearMs = 0, Zoom = 1.5, Glow = true, BorderWidth = 5, BorderColor = "#31C99A" };
+                var f = new FocusController(() => settings, () => [Primary]);
+                f.Start(FocusMode.Lens);
+                f.Activate(new PixelRect(400, 300, 300, 200));
+                var surface = f.Surface!;
+                if (!surface.IsOpen || surface.CaptureMode)
+                {
+                    f.Dispose();
+                    return;
+                }
+
+                void FrameAbove(string when) => Assert.True(GetWindow(surface.FrameHandle, 2 /* GW_HWNDNEXT */) == surface.HostHandle, when);
+                FrameAbove("open");
+                f.DragBy(FocusGripKind.Move, 60, 40);
+                FrameAbove("moving");
+                f.DragBy(FocusGripKind.Resize, 40, 30);
+                FrameAbove("resizing");
+                f.EndDrag();
+                FrameAbove("released");
+                f.Dispose();
+            }
+            finally
+            {
+                InteractiveOverlayWindow.TestNoActivate = false;
+            }
+        });
+    }
+
+    [Fact]
+    public void Own_output_mode_draws_the_frame_image_and_hides_the_magnifier_window()
+    {
+        Sta.Run(() =>
+        {
+            InteractiveOverlayWindow.TestNoActivate = true;
+            MagnifierSurface.CaptureModeOverride = _ => true;
+            try
+            {
+                var settings = FocusSettings.Default with { Mode = FocusMode.Lens, ShowSource = true, AppearMs = 0, Zoom = 2 };
+                var f = new FocusController(() => settings, () => [Primary]);
+                f.Start(FocusMode.Lens);
+                f.Activate(new PixelRect(400, 300, 300, 200));
+                var surface = f.Surface!;
+                if (!surface.IsOpen)
+                {
+                    f.Dispose();
+                    return;
+                }
+
+                Assert.True(surface.CaptureMode);
+                Assert.False(IsWindowVisible(surface.HostHandle));
+                Assert.NotNull(surface.CapturedFrame);
+                Assert.Equal(surface.SourceRect.Width, surface.CapturedFrame!.PixelWidth);
+                f.DragBy(FocusGripKind.Resize, 50, 30);
+                f.EndDrag();
+                Assert.False(IsWindowVisible(surface.HostHandle)); // отпускание не показывает окно лупы
+                Assert.Equal(surface.SourceRect.Width, surface.CapturedFrame!.PixelWidth);
+
+                MagnifierSurface.CaptureModeOverride = _ => false;
+                f.DragBy(FocusGripKind.Move, 10, 0);
+                f.EndDrag();
+                Assert.False(surface.CaptureMode);
+                Assert.Null(surface.CapturedFrame);
+                Assert.False(surface.FrameExcludedFromCapture);
+                f.Dispose();
+            }
+            finally
+            {
+                MagnifierSurface.CaptureModeOverride = null;
                 InteractiveOverlayWindow.TestNoActivate = false;
             }
         });

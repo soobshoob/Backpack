@@ -19,7 +19,7 @@ public sealed record UpdatePreferences(UpdateChannel Channel, bool AutoCheck)
 /// </summary>
 public sealed record LensSettings(double Zoom, double DefaultWidth, double DefaultHeight, double Radius, ThemeColor BorderColor, double BorderWidth, bool Shadow, int DurationSec)
 {
-    public static LensSettings Default { get; } = new(1.6, 420, 240, 16, new ThemeColor(0xFF, 0xFF, 0xFF), 3, true, 15);
+    public static LensSettings Default { get; } = new(1.6, 420, 240, 16, new ThemeColor(0x31, 0xC9, 0x9A), 3, true, 15); // изумрудная рамка
 
     public static readonly (double Min, double Max) ZoomRange = (1.1, 4);
     public static readonly (double Min, double Max) SizeRange = (80, 1600);
@@ -145,15 +145,16 @@ public enum SurfaceStyle
 /// <see cref="Glow"/> — свечение акцентных элементов в темах, названных драгоценными камнями, и в стиле Neon при любой палитре
 /// (по умолчанию включено, умеренно); <see cref="GlowIntensity"/> — его сила.
 /// <para>
-/// Оформление чистой установки и сброса (0.4.0-preview.7) — Backpack Neon Emerald: стиль Neon поверх палитры Emerald, прозрачность
-/// на 25 % больше прежней (0,35 → 0,4375). Сохранённый в app.json выбор пользователя не меняется: все поля записываются в файл.
+/// Оформление чистой установки и сброса — Backpack Neon Emerald: стиль Neon поверх палитры Emerald, материал Acrylic с
+/// прозрачностью 25 % (0.4.0-preview.8; в preview.7 — Mica 0,4375). Сохранённый в app.json выбор пользователя не меняется: все
+/// поля записываются в файл.
 /// </para>
 /// </summary>
-public sealed record AppearanceMaterial(WindowMaterial Material = WindowMaterial.Mica, double Intensity = AppearanceMaterial.DefaultIntensity, bool Glow = true,
+public sealed record AppearanceMaterial(WindowMaterial Material = WindowMaterial.Acrylic, double Intensity = AppearanceMaterial.DefaultIntensity, bool Glow = true,
     double GlowIntensity = 0.45, SurfaceStyle Surface = SurfaceStyle.Neon)
 {
-    /// <summary>Прозрачность по умолчанию: 0,35 × 1,25.</summary>
-    public const double DefaultIntensity = 0.4375;
+    /// <summary>Прозрачность по умолчанию: 25 %.</summary>
+    public const double DefaultIntensity = 0.25;
 
     public static AppearanceMaterial Default { get; } = new();
 

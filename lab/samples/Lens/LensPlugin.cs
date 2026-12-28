@@ -61,7 +61,7 @@ public sealed class LensPlugin : BackpackPlugin
     {
         var s = Context.Settings;
         return new MagnifierRequest(MagnifierMode.Region, s.Number("zoom", 1.5), s.Number("width", 360), s.Number("height", 220), Round: false,
-            s.Number("radius", 16), s.Number("borderWidth", 2), s.Text("borderColor", ToolDefaults.BorderColor), s.Flag("shadow", true), s.Flag("glow", false),
+            s.Number("radius", 16), s.Number("borderWidth", 5), s.Text("borderColor", ToolDefaults.BorderColor), s.Flag("shadow", true), s.Flag("glow", true),
             s.Flag("showSource", true));
     }
 }

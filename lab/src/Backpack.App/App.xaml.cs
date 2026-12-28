@@ -98,6 +98,12 @@ public partial class App : Application
             return;
         }
 
+        if (_options.LensShots is { } lensDir)
+        {
+            Shutdown(LensShots.Run(lensDir));
+            return;
+        }
+
         if (_options.RenderReadmeImages is { } readmeDir)
         {
             Shutdown(HelpImages.RunReadme(readmeDir));
