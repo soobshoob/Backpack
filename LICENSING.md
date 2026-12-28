@@ -3,8 +3,8 @@
 Space.tools (Backpack) is under the author's own license: **[LICENSE.md](LICENSE.md)** (English, prevails) and
 **[LICENSE.uk.md](LICENSE.uk.md)** (Ukrainian). This file only says what it covers; it does not add to or change the terms.
 
-In short: free to use, copy, change and share, also at work; not for sale. The source is available, but this is not an
-open-source license.
+In short: free to use, copy, change and share, also at work; not for sale; only the author may offer paid
+installation, setup or support. The program is source available.
 
 | Part | Path | Terms |
 |---|---|---|

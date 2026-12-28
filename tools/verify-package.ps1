@@ -50,8 +50,8 @@ foreach ($f in 'Backpack.exe', 'Backpack.Sdk.dll', 'PLUGINS-TRUST.md', 'Plugins\
 
 # Лицензия автора: оба текста без изменений; условия меняет только владелец.
 $licenseHashes = @{
-    'LICENSE.md'    = '520d12f7e00671954883f9b83db89f52d4bd4d5c2a3b8699ad653fbf7df3d06f'
-    'LICENSE.uk.md' = '64b4a837fd9143ddddbe705d50a82e55c157d71105499cac53ccd9229212563d'
+    'LICENSE.md'    = 'f8825b806bc35fbc1e2b1c2197c9c78497caa660553ed00a4d334162d7455e93'
+    'LICENSE.uk.md' = '2b7bd69722d53e03327de6a79bba2bc9428b63d7af212466cac09874e0c30b89'
 }
 function HashOf($p) { if (Test-Path $p) { (Get-FileHash $p -Algorithm SHA256).Hash.ToLowerInvariant() } else { '' } }
 foreach ($f in $licenseHashes.Keys) {

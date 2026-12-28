@@ -2,10 +2,10 @@
 
 The program, the plugin SDK (`Backpack.Sdk.dll`) and the seven plugins from the creator are under the author's own license:
 `LICENSE.md` (English, prevails) and `LICENSE.uk.md` (Ukrainian), both next to the program and in the root of the
-[repository](https://github.com/soobshoob/Backpack). The source is available; this is not an open-source license.
+[repository](https://github.com/soobshoob/Backpack). The program is source available.
 
 Orientation only, the text of the license applies: free to use, copy, change and share for any purpose, including work inside
-a company; not for sale; no paid installation or setup; the name and the author stay; modified versions are marked and shared
+a company; not for sale; only the author may offer paid installation, setup or support; the name and the author stay; modified versions are marked and shared
 under the same terms. A plugin you write yourself without code of this program can be under any license.
 
 `tools/verify-package.ps1` checks that the package carries both texts unchanged.

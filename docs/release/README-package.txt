@@ -58,8 +58,8 @@ PRIVACY
 
 LICENSES
   Space.tools, its plugin SDK and the plugins from the creator: LICENSE.md (English) and LICENSE.uk.md
-  (Ukrainian). In short: free to use, copy, change and share, also at work; not for sale, and no paid
-  installation or setup. The license text is what applies. Earlier versions keep the terms they were
+  (Ukrainian). In short: free to use, copy, change and share, also at work; not for sale. Only
+  the author may offer paid installation, setup or support. The license text is what applies. Earlier versions keep the terms they were
   published with; details in LICENSE-STATUS.md.
   Third-party components: THIRD-PARTY-NOTICES.md and the Licenses folder.
   Author: soobshoob — https://github.com/soobshoob

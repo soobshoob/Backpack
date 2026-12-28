@@ -11,7 +11,8 @@ their names, so an update keeps your settings, profiles and plugins. The install
 ## New license
 
 From this version the program, the plugin SDK and the plugins from the creator are under the author's own license, `LICENSE.md` and
-`LICENSE.uk.md`: free to use, copy, change and share, also at work; not for sale. It replaces the Mozilla Public License 2.0 of the core and
+`LICENSE.uk.md`: free to use, copy, change and share, also at work; not for sale; only the author may offer paid
+installation, setup or support. It replaces the Mozilla Public License 2.0 of the core and
 PolyForm Strict of the SDK and plugins. Versions published before keep their terms.
 
 ## The look of the family by default

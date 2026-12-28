@@ -129,7 +129,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Report vulnerabilities privately as desc
 ## License
 
 Space.tools (Backpack) is **source available**: free to use, copy, change and share, also at work; it must not be sold, and
-nobody may charge for installing or setting it up. The terms: **[LICENSE.md](LICENSE.md)** (English, prevails) ·
+only the author may offer paid installation, setup or support. The terms: **[LICENSE.md](LICENSE.md)** (English, prevails) ·
 **[LICENSE.uk.md](LICENSE.uk.md)** (Ukrainian).
 
 They cover the program, the plugin SDK and the plugins from the creator from version 0.5.0-preview.1; earlier versions keep the
@@ -158,6 +158,6 @@ Space.tools (Backpack) показує на екрані натиснуті кл�
 Докладніше — у [довідці](docs/help/uk/README.md).
 
 **Ліцензія:** код відкритий для перегляду й змін (source available). Користуватися, змінювати й ділитися можна безкоштовно, також
-на роботі; продавати не можна. Умови: [LICENSE.uk.md](LICENSE.uk.md), головний текст — [LICENSE.md](LICENSE.md).
+на роботі; продавати не можна. Платне встановлення, налаштування чи підтримку може пропонувати лише автор. Умови: [LICENSE.uk.md](LICENSE.uk.md), головний текст — [LICENSE.md](LICENSE.md).
 
 Author: [soobshoob](https://github.com/soobshoob)
