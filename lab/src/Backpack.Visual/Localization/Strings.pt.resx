@@ -1026,4 +1026,8 @@ Pode fazer com que × saia da aplicação em Definições → Aplicação.</valu
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Ocultar (a captura fica na memória)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Apagar a captura</value></data>
   <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>captura de uma área do ecrã desenhada pelo Space.tools (o plugin não recebe a imagem)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>Ícone do programa</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>Nas janelas, no menu e nos atalhos do programa.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>A cores</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Preto e branco</value></data>
 </root>

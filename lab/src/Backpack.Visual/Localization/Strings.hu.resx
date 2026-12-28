@@ -1026,4 +1026,8 @@ A Beállítások → Alkalmazás alatt beállíthatja, hogy a × kilépjen.</val
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Elrejtés (a pillanatkép a memóriában marad)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Pillanatkép törlése</value></data>
   <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>a Space.tools által rajzolt képernyőterület-pillanatkép (a bővítmény nem kapja meg a képet)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>Programikon</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>Az ablakokban, a menüben és a program parancsikonjain.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>Színes</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Fekete-fehér</value></data>
 </root>

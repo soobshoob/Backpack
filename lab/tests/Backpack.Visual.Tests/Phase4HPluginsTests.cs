@@ -139,11 +139,11 @@ public class Phase4HPluginsTests : IDisposable
         store.Trust("com.example.drawing");
         store.SetEnabled("com.example.drawing", true);
 
-        string v2 = Package("Drawing", version: "1.0.1", dir: Path.Combine(_dir, "b2"));
+        string v2 = Package("Drawing", version: "1.0.3", dir: Path.Combine(_dir, "b2"));
         store.Import(v2, BundledIndex.Sha256Of(v2));
         Assert.True(store.Get("com.example.drawing")!.Enabled); // осознанный выбор сохранён
 
-        string v3 = Package("Drawing", version: "1.0.2", dir: Path.Combine(_dir, "b3"));
+        string v3 = Package("Drawing", version: "1.0.4", dir: Path.Combine(_dir, "b3"));
         store.Import(v3);
         Assert.False(store.Get("com.example.drawing")!.Enabled); // пакет пользователя — до явного включения
     }

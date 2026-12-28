@@ -379,6 +379,7 @@ public partial class Phase2DTests
     {
         Sta.Run(() =>
         {
+            UiTheme.SetMaterial(new AppearanceMaterial(WindowMaterial.Opaque, Surface: SurfaceStyle.Standard)); // цвета палитры: стекло рисует карточки градиентом
             UiTheme.Set(mode);
             Color C(string k) => ((SolidColorBrush)UiTheme.Brush(k)).Color;
             foreach (var (fg, bg, min) in new[]
@@ -542,7 +543,7 @@ public partial class Phase2DTests
         Assert.Equal(p, AppPreferencesStore.Parse(AppPreferencesStore.Write(p)));
         Assert.Null(AppPreferencesStore.Parse("{"));
         Assert.Null(AppPreferencesStore.Parse("""{"format":"other","formatVersion":1}"""));
-        Assert.Null(AppPreferencesStore.Parse("""{"format":"backpack-app","formatVersion":6}"""));
+        Assert.Null(AppPreferencesStore.Parse("""{"format":"backpack-app","formatVersion":7}"""));
         var odd = AppPreferencesStore.Parse("""{"format":"backpack-app","formatVersion":1,"language":"klingon","theme":"purple","activeProfile":"../x"}""")!;
         Assert.Equal(UiLanguage.System, odd.Language);
         Assert.Equal(UiThemeMode.System, odd.Theme);

@@ -1026,4 +1026,8 @@ Unter Einstellungen → Anwendung können Sie festlegen, dass × stattdessen bee
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Ausblenden (die Aufnahme bleibt im Speicher)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Aufnahme löschen</value></data>
   <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>von Space.tools gezeichnete Aufnahme eines Bildschirmbereichs (das Plugin erhält kein Bild)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>Programmsymbol</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>In den Fenstern, im Menü und auf den Verknüpfungen des Programms.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>Farbig</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Schwarz-weiß</value></data>
 </root>

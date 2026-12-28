@@ -1026,4 +1026,8 @@
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Сховати (знімок лишається в пам'яті)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Видалити знімок</value></data>
   <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>Знімок ділянки екрана, який малює Space.tools (плагін не отримує зображення)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>Значок програми</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>У вікнах, меню та на ярликах програми.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>Кольоровий</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Чорно-білий</value></data>
 </root>

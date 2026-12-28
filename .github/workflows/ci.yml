@@ -113,6 +113,7 @@ jobs:
         with: { dotnet-version: '10.0.x' }
       - shell: pwsh
         run: |
+          Set-DisplayResolution -Width 1920 -Height 1200 -Force
           dotnet build lab/src/Backpack.App -c Release
           $e = (Get-ChildItem lab/src/Backpack.App/bin/Release -Recurse -Filter Backpack.exe | Select-Object -First 1).FullName
           foreach ($a in 'render-brand=out\brand','render-readme-images=out\images','render-help-images=out\help') { $p = Start-Process $e -ArgumentList '--lab',"--$a" -PassThru -Wait; "$a -> $($p.ExitCode)" }

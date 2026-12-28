@@ -159,6 +159,7 @@ public partial class App : Application
         }
 
         Loc.Set(_prefs.Current.Language);
+        UiTheme.SetMonoIcon(_prefs.Current.MonoIcon);
         UiTheme.SetPalette(_prefs.Current.ColorTheme);
         UiTheme.SetMaterial(_prefs.Current.MaterialOrDefault);
         UiTheme.Set(_prefs.Current.Theme);
@@ -220,6 +221,11 @@ public partial class App : Application
         _controller.DisplaysChanged += OnDisplaysChanged;
         ApplyPrivacy(_prefs.Current);
         _prefs.Changed += OnPrefsChanged;
+        if (_prefs.Current.MonoIcon && !_options.Lab)
+        {
+            ShortcutIcons.Apply(true, Path.GetDirectoryName(_prefs.FilePath)!); // установщик новой версии создаёт ярлыки заново
+        }
+
 
         _indicator = new LayoutIndicatorController(new Win32LayoutProbe(),
             m => _overlays.FirstOrDefault(o => o.Monitor.Id == m.Id) is { } o && _controller.OverlayIntendedVisible ? o.GroupLocalRect : null,
@@ -920,6 +926,12 @@ public partial class App : Application
         ApplyPrivacy(p);
         ApplyTools(p);
         ApplyCommandHotkeys();
+        if (UiTheme.MonoIcon != p.MonoIcon)
+        {
+            UiTheme.SetMonoIcon(p.MonoIcon);
+            ShortcutIcons.Apply(p.MonoIcon, Path.GetDirectoryName(_prefs!.FilePath)!);
+        }
+
         if (UiTheme.PaletteId != p.ColorTheme)
         {
             UiTheme.SetPalette(p.ColorTheme);

@@ -1026,4 +1026,8 @@ V Nastavení → Aplikace můžete nastavit, aby × aplikaci ukončilo.</value><
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Skrýt (snímek zůstane v paměti)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Smazat snímek</value></data>
   <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>snímek oblasti obrazovky vykreslený Space.tools (plugin obrázek nedostane)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>Ikona programu</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>V oknech, v nabídce a na zástupcích programu.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>Barevná</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Černobílá</value></data>
 </root>

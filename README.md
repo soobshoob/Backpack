@@ -7,8 +7,7 @@ keys and mouse buttons you press, and its plugins add drawing, a lens, focus, a 
 
 It belongs to the Space family: [Space.explore](https://github.com/soobshoob/Space.explore) (file manager),
 [Space.desk](https://github.com/soobshoob/Space.desk) (desktop shell) and [Space.pdf](https://github.com/soobshoob/Space.pdf)
-(PDF editor). These are personal programs: one person says what is needed, an AI writes it. Why, and where this is going, is in the
-[manifesto](https://github.com/soobshoob/Space.explore/blob/main/MANIFESTO.md). The licenses of this repository are its own, see [License](#license).
+(PDF editor). These are personal programs: one person says what is needed, AI does the development.
 
 ![Space.tools main window, Home page, in the default look](docs/images/main-window.png)
 
@@ -59,9 +58,9 @@ They ship with Space.tools turned off (Plugins → turn on) and are also the SDK
 | **Presentation timer** | a countdown panel for talks |
 | **Snapshot overlay** | a still snapshot of a screen area in a floating window on top: move, resize, double-click or Space to expand it almost to full screen and back — e.g. a drawing next to your CAD model on one monitor ([details](docs/plugins/snapshot-overlay.md)) |
 
-![Plugins page with the six plugins from the creator](docs/images/plugins.png)
+![Plugins page with the seven plugins from the creator](docs/images/plugins.png)
 
-The illustrations are rendered from Space.tools's own windows and overlay elements with demonstration data — no capture of
+The illustrations are rendered from the program's own windows and overlay elements with demonstration data — no capture of
 a desktop and no personal data. Window surfaces use Acrylic in the application; Windows does not hand the system material
 to a rendered image, so a dark backdrop stands in for it.
 

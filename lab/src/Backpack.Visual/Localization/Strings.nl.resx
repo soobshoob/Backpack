@@ -1026,4 +1026,8 @@ U kunt × laten afsluiten via Instellingen → Toepassing.</value></data>
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Verbergen (de afbeelding blijft in het geheugen)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Afbeelding wissen</value></data>
   <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>door Space.tools getekende afbeelding van een schermgebied (de plug-in krijgt geen beeld)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>Programmapictogram</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>In de vensters, het menu en op de snelkoppelingen van het programma.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>Kleur</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Zwart-wit</value></data>
 </root>

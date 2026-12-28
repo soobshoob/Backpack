@@ -1026,4 +1026,8 @@ Voit asettaa × lopettamaan sovelluksen kohdassa Asetukset → Sovellus.</value>
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Piilota (kaappaus jää muistiin)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Poista kaappaus</value></data>
   <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>Space.tools:in piirtämä kaappaus näytön alueesta (laajennus ei saa kuvaa)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>Ohjelman kuvake</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>Ikkunoissa, valikossa ja ohjelman pikakuvakkeissa.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>Värillinen</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Mustavalkoinen</value></data>
 </root>

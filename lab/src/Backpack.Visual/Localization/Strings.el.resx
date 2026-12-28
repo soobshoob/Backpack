@@ -1026,4 +1026,8 @@
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Απόκρυψη (το στιγμιότυπο μένει στη μνήμη)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Διαγραφή στιγμιότυπου</value></data>
   <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>στιγμιότυπο περιοχής οθόνης που σχεδιάζει το Space.tools (το πρόσθετο δεν λαμβάνει την εικόνα)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>Εικονίδιο προγράμματος</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>Στα παράθυρα, στο μενού και στις συντομεύσεις του προγράμματος.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>Έγχρωμο</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Ασπρόμαυρο</value></data>
 </root>

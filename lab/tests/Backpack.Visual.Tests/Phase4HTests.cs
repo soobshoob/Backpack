@@ -180,7 +180,7 @@ public class Phase4HTests
             var dot = Wordmark.Dot(w);
             Assert.NotNull(dot);
             Assert.Equal(30 * Wordmark.DotSize, dot!.Width, 1);
-            Assert.Equal(BaselineAlignment.Baseline, ((System.Windows.Documents.InlineUIContainer)w.Inlines.LastInline).BaselineAlignment);
+            Assert.Equal(BaselineAlignment.Baseline, w.Inlines.OfType<System.Windows.Documents.InlineUIContainer>().Single().BaselineAlignment);
         });
     }
 

@@ -1026,4 +1026,8 @@ W Ustawienia → Aplikacja możesz sprawić, że × zakończy program.</value></
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Ukryj (zrzut pozostaje w pamięci)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Usuń zrzut</value></data>
   <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>zrzut obszaru ekranu rysowany przez Space.tools (wtyczka nie dostaje obrazu)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>Ikona programu</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>W oknach, menu i na skrótach programu.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>Kolorowa</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Czarno-biała</value></data>
 </root>

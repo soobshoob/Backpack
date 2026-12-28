@@ -1026,4 +1026,8 @@ Vous pouvez faire en sorte que × quitte l’application dans Paramètres → Ap
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Masquer (la capture reste en mémoire)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Effacer la capture</value></data>
   <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>capture d’une zone de l’écran dessinée par Space.tools (le plugin ne reçoit aucune image)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>Icône du programme</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>Dans les fenêtres, le menu et sur les raccourcis du programme.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>En couleur</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Noir et blanc</value></data>
 </root>

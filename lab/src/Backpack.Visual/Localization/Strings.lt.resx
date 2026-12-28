@@ -1026,4 +1026,8 @@ Nustatymuose → Programa galite nustatyti, kad × užvertų programą.</value><
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Slėpti (nuotrauka lieka atmintyje)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Ištrinti nuotrauką</value></data>
   <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>Space.tools piešiama ekrano srities nuotrauka (papildinys negauna vaizdo)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>Programos piktograma</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>Languose, meniu ir programos nuorodose.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>Spalvota</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Juodai balta</value></data>
 </root>

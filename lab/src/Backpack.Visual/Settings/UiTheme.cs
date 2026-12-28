@@ -227,8 +227,25 @@ public static partial class UiTheme
         return Color.FromRgb((byte)(c >> 16), (byte)(c >> 8), (byte)c);
     }
 
-    /// <summary>Цвет значка окна: у темы по умолчанию — null (градиент значка программы), у остальных — цвет логотипа темы.</summary>
-    public static Color? IconColor() => PaletteId == UiPalettes.DefaultId ? null : LogoColor();
+    [ThreadStatic] private static bool t_monoIcon;
+
+    /// <summary>Чёрно-белый значок программы вместо цветного (0.5.0): окно, ярлыки и знак в меню.</summary>
+    public static bool MonoIcon => t_monoIcon;
+
+    public static void SetMonoIcon(bool on)
+    {
+        t_monoIcon = on;
+        if (t_resources is not null)
+        {
+            Apply(t_dark);
+        }
+    }
+
+    /// <summary>Чёрно-белый значок читается на панели задач: белый на тёмной, чёрный на светлой.</summary>
+    public static Color MonoIconColor(bool lightBackground) => lightBackground ? Color.FromRgb(0x17, 0x18, 0x1A) : Color.FromRgb(0xF2, 0xF4, 0xF7);
+
+    /// <summary>Цвет значка окна: чёрно-белый по выбору; у темы по умолчанию — null (градиент), у остальных — цвет логотипа темы.</summary>
+    public static Color? IconColor() => t_monoIcon ? MonoIconColor(TaskbarIsLight()) : PaletteId == UiPalettes.DefaultId ? null : LogoColor();
 
     private static Color Rgb(uint c, byte a = 0xFF) => Color.FromArgb(a, (byte)(c >> 16), (byte)(c >> 8), (byte)c);
 
@@ -261,7 +278,7 @@ public static partial class UiTheme
         uint hover = values["Ko.HoverBrush"], text = values["Ko.TextBrush"], accent = values["Ko.AccentBrush"];
         r["Ko.PressedBrush"] = Solid(Rgb(UiPalettes.Mix(hover, text, dark ? 0.08 : 0.06)));
         r["Ko.LogoBrush"] = Solid(LogoColor());
-        r["Ko.LogoMarkBrush"] = PaletteId == UiPalettes.DefaultId ? Brand.LogoArt.IconBrush() : r["Ko.LogoBrush"];
+        r["Ko.LogoMarkBrush"] = t_monoIcon ? Solid(MonoIconColor(!dark)) : PaletteId == UiPalettes.DefaultId ? Brand.LogoArt.IconBrush() : r["Ko.LogoBrush"];
         r["Ko.CaptionCloseBrush"] = Solid(Rgb(0xC42B1C));
         r["Ko.StageBrush"] = Solid(Rgb(dark ? UiPalettes.Mix(window, 0x000000, 0.25) : UiPalettes.Mix(window, accent, 0.05)));
         r["Ko.StagePanelBrush"] = Solid(Rgb(dark ? UiPalettes.Mix(card, 0xFFFFFF, 0.04) : 0xFFFFFF));

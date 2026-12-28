@@ -13,6 +13,7 @@ their names, so an update keeps your settings, profiles and plugins. The install
 - Sapphire colours on a neutral dark or light base, Liquid Glass surfaces, Acrylic with 45 % transparency, no glow, the standard font.
 - New keycap and mouse style **Space Sapphire**; blue frames for Lens, Focus, cursor magnifier and Snapshot Overlay; blue as the
   first drawing colour.
+- App settings → Appearance → **App icon** → Black and white turns the colour of the icon off, on the program's shortcuts too.
 - **When you update:** a default look you never changed is replaced once. Anything you changed yourself stays. The old look is still
   there: colours “Backpack Emerald”, surface style “Backpack Neon”, style “Backpack Neon Emerald”, font Spectral.
 

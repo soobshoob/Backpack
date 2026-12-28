@@ -33,7 +33,8 @@ public sealed record AppPreferences(
     CommandBindings? Bindings = null,
     bool ReducedMotion = false,
     AppearanceMaterial? Material = null,
-    bool PluginsAsList = false)
+    bool PluginsAsList = false,
+    bool MonoIcon = false)
 {
     /// <summary>Материал окон, интенсивность и свечение акцентов (app.json v4).</summary>
     public AppearanceMaterial MaterialOrDefault => Material ?? AppearanceMaterial.Default;
@@ -190,7 +191,8 @@ public sealed class AppPreferencesStore
                 bindings,
                 o["reducedMotion"] is JsonValue rm && rm.TryGetValue(out bool reduced) && reduced,
                 PreferenceSections.ReadOptional(o["material"], AppearanceMaterial.Default, m => m.Sanitized()),
-                o["pluginsView"] is JsonValue pv && pv.TryGetValue(out string? view) && view == "list"); // вид страницы «Плагины» (Phase 4F)
+                o["pluginsView"] is JsonValue pv && pv.TryGetValue(out string? view) && view == "list", // вид страницы «Плагины» (Phase 4F)
+                o["appIcon"] is JsonValue ai && ai.TryGetValue(out string? icon) && icon == "mono"); // чёрно-белый значок (0.5.0)
             return version < 6 ? Modernize(read) : read;
         }
         catch (Exception ex) when (ex is JsonException or InvalidOperationException or FormatException)
@@ -314,6 +316,7 @@ public sealed class AppPreferencesStore
             ["markers"] = p.Markers is null ? null : PreferenceSections.ToNode(p.Markers),
             ["bindings"] = p.Bindings is { } b ? new JsonObject(b.Map.Select(x => KeyValuePair.Create(x.Key, (JsonNode?)x.Value))) : null,
             ["reducedMotion"] = p.ReducedMotion,
+            ["appIcon"] = p.MonoIcon ? "mono" : "color",
             ["pluginsView"] = p.PluginsAsList ? "list" : "cards",
             ["material"] = p.Material is null ? null : PreferenceSections.ToNode(p.Material),
         }.ToJsonString(new JsonSerializerOptions { WriteIndented = true });

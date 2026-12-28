@@ -1026,4 +1026,8 @@ Puteți face ca × să închidă aplicația în Setări → Aplicație.</value><
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Ascundere (captura rămâne în memorie)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Ștergere captură</value></data>
   <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>captură a unei zone de ecran desenată de Space.tools (pluginul nu primește imaginea)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>Pictograma programului</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>În ferestre, în meniu și pe comenzile rapide ale programului.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>Color</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Alb-negru</value></data>
 </root>

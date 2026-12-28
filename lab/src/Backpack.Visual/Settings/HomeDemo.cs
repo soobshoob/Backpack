@@ -193,7 +193,7 @@ public sealed class HomeDemo : ClipBorder, IDisposable
             _ => (MouseButtons.None, 0),
         };
         _mouse.Apply(MouseCursorSettings.Default with { Enabled = true, ShowCircle = pressed != MouseButtons.None, OffsetX = 18, OffsetY = 18 },
-            MouseVisual.Default with { IconSize = 52 }, new MouseButtonState(pressed, MouseButtons.None, wheel, 0));
+            Styles.BrandStyles.SpaceMouse with { IconSize = 52 }, new MouseButtonState(pressed, MouseButtons.None, wheel, 0));
 
         // 1: стрелка и нумерованная отметка.
         double t = phase == 0 ? Math.Clamp((local - 2) / 14.0, 0, 1) : 0;

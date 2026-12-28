@@ -1026,4 +1026,8 @@ Puede hacer que × cierre la aplicación en Configuración → Aplicación.</val
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Ocultar (la captura permanece en memoria)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Borrar la captura</value></data>
   <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>captura de una zona de la pantalla dibujada por Space.tools (el complemento no recibe la imagen)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>Icono del programa</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>En las ventanas, el menú y los accesos directos del programa.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>En color</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Blanco y negro</value></data>
 </root>

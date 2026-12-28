@@ -255,6 +255,23 @@ public class Phase4JTests : IDisposable
     }
 
     [Fact]
+    public void Black_and_white_icon_is_saved_and_replaces_the_gradient_in_windows_and_menu()
+    {
+        Assert.False(AppPreferences.Default.MonoIcon);
+        Assert.True(AppPreferencesStore.Parse(AppPreferencesStore.Write(AppPreferences.Default with { MonoIcon = true }))!.MonoIcon);
+        Sta.Run(() =>
+        {
+            UiTheme.SetPalette(UiPalettes.DefaultId);
+            Assert.Null(UiTheme.IconColor());
+            Assert.IsType<System.Windows.Media.LinearGradientBrush>(UiTheme.Resources["Ko.LogoMarkBrush"]);
+            UiTheme.SetMonoIcon(true);
+            Assert.NotNull(UiTheme.IconColor());
+            Assert.IsType<System.Windows.Media.SolidColorBrush>(UiTheme.Resources["Ko.LogoMarkBrush"]);
+            UiTheme.SetMonoIcon(false);
+        });
+    }
+
+    [Fact]
     public void Foreign_format_files_get_new_defaults_and_are_kept_as_backups()
     {
         string appPath = Path.Combine(_root, "app.json"), settingsPath = Path.Combine(_root, "settings.json");

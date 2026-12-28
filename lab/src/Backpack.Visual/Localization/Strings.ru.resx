@@ -1026,4 +1026,8 @@
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Скрыть (снимок остаётся в памяти)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Удалить снимок</value></data>
   <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>Снимок области экрана, который рисует Space.tools (плагин не получает изображения)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>Значок программы</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>В окнах, меню и на ярлыках программы.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>Цветной</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Чёрно-белый</value></data>
 </root>

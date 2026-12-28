@@ -1026,4 +1026,8 @@ Puoi fare in modo che × esca in Impostazioni → Applicazione.</value></data>
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Nascondi (l’istantanea resta in memoria)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Elimina l’istantanea</value></data>
   <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>istantanea di un’area dello schermo disegnata da Space.tools (il plugin non riceve l’immagine)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>Icona del programma</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>Nelle finestre, nel menu e sui collegamenti del programma.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>A colori</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Bianco e nero</value></data>
 </root>

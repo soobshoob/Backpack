@@ -12,7 +12,7 @@ The page has two layouts. In a wide window the live preview is a column of fixed
 
 The main window has no separate title strip: the large “Space.tools.” wordmark above the menu, the page title and the minimize, maximize and close buttons form one top row; the buttons stay on the right and the page title leaves room for them. The window name for Alt+Tab, the taskbar and accessibility stays “Space.tools”. Windows behaviour stays: drag the free part of the top row to move, double-click to maximize, right-click or Alt+Space for the window menu, Alt+F4 to close, edges to resize. In Windows 11, hovering over the maximize button shows the snap layouts. Dialogs and the help window keep a compact title strip.
 
-The blue dot after “Space.tools” belongs to the wordmark (menu, Home, About).
+The blue dot inside “Space.tools” belongs to the wordmark (menu, Home, About).
 
 ## Default look: the Space family
 
@@ -26,7 +26,7 @@ The former default look, Backpack Neon Emerald, is still there: colours “Backp
 
 ![Example: the “Appearance” page](../images/en/settings-interface.png)
 
-The logo is only the outline of the backpack: green in Emerald, the accent colour in Sapphire and Amber, black on light and white on dark in Classic. The tray icon is dark on a light taskbar and white on a dark taskbar.
+The logo is only the outline of the backpack: blue to green in Sapphire, green in Emerald, the accent colour in Amber, black on light and white on dark in Classic. The tray icon is dark on a light taskbar and white on a dark taskbar. **App icon** → **Black and white** turns the colour off: in the windows, in the menu and on the program’s own shortcuts.
 
 ## Surface style
 

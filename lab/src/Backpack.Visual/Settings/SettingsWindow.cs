@@ -1951,7 +1951,7 @@ public sealed partial class SettingsWindow : Window
 
     private void ResetSection()
     {
-        var d = Styles.BrandStyles.Starter; // Phase 4I: сброс возвращает фирменные пресеты Backpack Neon Emerald
+        var d = Styles.BrandStyles.Starter; // Phase 4I: сброс возвращает пресеты семьи Space
         U(x => Section switch
         {
             SettingsSection.Appearance => x with
@@ -1980,7 +1980,7 @@ public sealed partial class SettingsWindow : Window
 
         if (Section == SettingsSection.Interface && _prefs is not null)
         {
-            _prefs.Update(p => p with { Material = null, ColorTheme = UiPalettes.DefaultId, HomeAnimation = dp.HomeAnimation, ReducedMotion = dp.ReducedMotion });
+            _prefs.Update(p => p with { Material = null, ColorTheme = UiPalettes.DefaultId, MonoIcon = false, HomeAnimation = dp.HomeAnimation, ReducedMotion = dp.ReducedMotion });
             SetPrefs(p => p with { Theme = AppPreferences.Default.Theme });
             U(x => x with { Fonts = x.FontsOrDefault with { Ui = d.FontsOrDefault.Ui } });
         }
@@ -2002,8 +2002,8 @@ public sealed partial class SettingsWindow : Window
             U(_ => Styles.BrandStyles.Starter);
             if (_prefs is not null)
             {
-                // «Все разделы» — и оформление окон: Backpack Neon Emerald, светлая/тёмная как у системы.
-                _prefs.Update(p => p with { Material = null, ColorTheme = UiPalettes.DefaultId });
+                // «Все разделы» — и оформление окон: вид семьи Space, светлая/тёмная как у системы.
+                _prefs.Update(p => p with { Material = null, ColorTheme = UiPalettes.DefaultId, MonoIcon = false });
                 SetPrefs(p => p with { Theme = AppPreferences.Default.Theme });
             }
 

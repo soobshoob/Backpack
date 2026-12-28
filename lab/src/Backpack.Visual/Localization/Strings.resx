@@ -1026,4 +1026,8 @@ You can make × exit instead in Settings → Application.</value></data>
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Hide (the snapshot stays in memory)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Clear the snapshot</value></data>
   <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>Snapshot of a screen area drawn by Space.tools (the plugin gets no image)</value></data>
+  <data name="App.Icon" xml:space="preserve"><value>App icon</value></data>
+  <data name="App.Icon.Hint" xml:space="preserve"><value>In the windows, the menu and the program’s shortcuts.</value></data>
+  <data name="App.Icon.Color" xml:space="preserve"><value>Colour</value></data>
+  <data name="App.Icon.Mono" xml:space="preserve"><value>Black and white</value></data>
 </root>
