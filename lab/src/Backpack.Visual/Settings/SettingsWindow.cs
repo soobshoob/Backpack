@@ -1958,7 +1958,7 @@ public sealed partial class SettingsWindow : Window
             {
                 Appearance = d.Appearance with { Mouse = x.Appearance.Mouse, Indicator = x.Appearance.Indicator },
                 Fonts = x.FontsOrDefault with { Keycap = d.FontsOrDefault.Keycap },
-                Labels = SecondaryLabelSettings.Default,
+                Labels = d.LabelsOrDefault,
             },
             SettingsSection.Mouse => x with { MouseCursor = d.MouseCursor, Appearance = x.Appearance with { Mouse = d.Appearance.MouseLook } },
             SettingsSection.Keys => x with { Keys = d.Keys },

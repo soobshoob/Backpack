@@ -46,7 +46,7 @@
   },
   "author": "Backpack",
   "symbol": "timer",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "sdk": "1.1",
   "entry": "lib/PresentationTimer.dll",
   "type": "PresentationTimer.TimerPlugin",
@@ -58,6 +58,7 @@
   "commands": [
     {
       "id": "toggle",
+      "hotkey": "Ctrl+Alt+Shift+T",
       "title": {
         "en": "Timer: start / pause",
         "uk": "Таймер: старт / пауза",

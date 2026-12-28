@@ -16,7 +16,7 @@ The emerald dot after “Backpack” belongs to the wordmark (menu, Home, About)
 
 ## Default look: Backpack Neon Emerald
 
-A new installation and “Reset section” use **Backpack Neon Emerald**: Backpack Emerald colours with the Backpack Neon surface style, **Light or dark** set to System (dark when Windows is dark), the Mica material with 44 % transparency, the built-in **Spectral** font for headings and keycap labels, and the Backpack Neon Emerald keycaps and mouse icon with an emerald click circle. The Windows mouse pointer itself is never changed. When you update Backpack, the theme, fonts, styles and profiles you have saved stay as they are.
+A new installation and “Reset section” use **Backpack Neon Emerald**: Backpack Emerald colours with the Backpack Neon surface style, **Light or dark** set to System (dark when Windows is dark), the Acrylic material with 25 % transparency, the built-in **Spectral** font for headings and keycap labels, the Backpack Neon Emerald keycaps and mouse icon with an emerald click circle, and the active keyboard layout as the second keycap label. The Lens, Focus and cursor magnifier plugins use emerald frames, and the plugins from the creator have hotkeys: Lens Ctrl+Alt+Shift+X, Focus Ctrl+Alt+Shift+F, timer start / pause Ctrl+Alt+Shift+T, magnifier while held Ctrl+Alt+Shift+Z (a hotkey works once its plugin is turned on). The Windows mouse pointer itself is never changed. When you update Backpack, the theme, fonts, styles and profiles you have saved stay as they are.
 
 ## Colours, light or dark
 

@@ -42,8 +42,8 @@ Expand-Archive $Zip -DestinationPath $app
 Pass "распаковано в путь с пробелами: $app"
 
 $exe = Join-Path $app 'Backpack.exe'
-foreach ($f in 'Backpack.exe', 'Backpack.Sdk.dll', 'PLUGINS-TRUST.md', 'Plugins\bundled.json', 'Plugins\com.example.drawing-1.0.1.bppkg', 'Plugins\com.example.layout-indicator-1.0.1.bppkg', 'Samples\Drawing\DrawingPlugin.cs', 'Samples\LayoutIndicator\LayoutIndicatorPlugin.cs', 'Plugins\com.example.cursor-zoom-1.0.1.bppkg', 'Plugins\com.example.lens-1.0.1.bppkg',
-        'Plugins\com.example.focus-1.0.1.bppkg', 'Plugins\com.example.presentation-timer-2.0.1.bppkg', 'Samples\README.md', 'Samples\Focus\Focus.csproj',
+foreach ($f in 'Backpack.exe', 'Backpack.Sdk.dll', 'PLUGINS-TRUST.md', 'Plugins\bundled.json', 'Plugins\com.example.drawing-*.bppkg', 'Plugins\com.example.layout-indicator-*.bppkg', 'Samples\Drawing\DrawingPlugin.cs', 'Samples\LayoutIndicator\LayoutIndicatorPlugin.cs', 'Plugins\com.example.cursor-zoom-*.bppkg', 'Plugins\com.example.lens-*.bppkg',
+        'Plugins\com.example.focus-*.bppkg', 'Plugins\com.example.presentation-timer-*.bppkg', 'Samples\README.md', 'Samples\Focus\Focus.csproj',
         'Samples\Focus\manifest.json', 'Samples\CursorZoom\CursorZoomPlugin.cs', 'Samples\Lens\LensPlugin.cs', 'Samples\PresentationTimer\TimerPlugin.cs', 'hostfxr.dll', 'coreclr.dll', 'PresentationFramework.dll', 'README.txt', 'RELEASE-NOTES.md', 'Licenses\Inter-LICENSE.txt', 'Licenses\Spectral-LICENSE.txt', 'Licenses\Lucide-LICENSE.txt', 'Licenses\dotnet-LICENSE.txt', 'LICENSE.txt', 'NOTICE.txt') {
     if (Test-Path (Join-Path $app $f)) { Pass "есть $f" } else { Fail "нет $f" }
 }
@@ -120,7 +120,8 @@ if (-not $p2.HasExited -and $title -eq 'Backpack') { Pass 'обычный зап
 if (-not $p2.HasExited) { Stop-Process -Id $p2.Id -Force; $p2.WaitForExit(5000) | Out-Null }
 if ($SelfTestUi) {
     $uiSummary = Join-Path $data 'selftest-ui.json'
-    $env:BACKPACK_SELFTEST_PLUGIN = Join-Path $app 'Plugins\com.example.presentation-timer-2.0.1.bppkg'
+    # Версия плагина — по поставляемому файлу (версии поднимаются при изменении манифеста).
+    $env:BACKPACK_SELFTEST_PLUGIN = (Get-ChildItem (Join-Path $app 'Plugins') -Filter 'com.example.presentation-timer-*.bppkg' | Select-Object -First 1).FullName
     Remove-Item Env:BACKPACK_BUNDLED_PLUGINS -ErrorAction SilentlyContinue
     $ui = Start-Process $exe -ArgumentList '--lab', '--selftest-ui', "--settings=`"$(Join-Path $data 'ui\settings.json')`"", "--summary-out=`"$uiSummary`"" -PassThru
     if (-not $ui.WaitForExit(600000)) { Stop-Process -Id $ui.Id -Force; Fail 'selftest-ui: не завершилась за 10 минут' }

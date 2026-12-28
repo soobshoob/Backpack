@@ -47,6 +47,16 @@ public static partial class Screens
         static PixelRect Rect(R r) => new(r.Left, r.Top, r.Right - r.Left, r.Bottom - r.Top);
     }
 
+    /// <summary>DPI системы (основного монитора при запуске) — масштаб, в котором работает элемент Magnification API.</summary>
+    public static uint SystemDpi => GetDpiForSystem();
+
+    /// <summary>Поставить окно <paramref name="hwnd"/> сразу под окном <paramref name="above"/> (без перемещения и активации).</summary>
+    public static void PlaceBelow(nint hwnd, nint above) =>
+        SetWindowPos(hwnd, above, 0, 0, 0, 0, 0x0001 /* NOSIZE */ | 0x0002 /* NOMOVE */ | 0x0010 /* NOACTIVATE */ | 0x0200 /* NOOWNERZORDER */);
+
+    [LibraryImport("user32.dll")]
+    private static partial uint GetDpiForSystem();
+
     /// <summary>Переместить окно в физических пикселях поверх остальных, без активации.</summary>
     public static void Place(nint hwnd, PixelRect r, bool activate = false) =>
         SetWindowPos(hwnd, -1 /* HWND_TOPMOST */, r.Left, r.Top, r.Width, r.Height, 0x0040 /* SHOWWINDOW */ | (activate ? 0u : 0x0010u /* NOACTIVATE */));

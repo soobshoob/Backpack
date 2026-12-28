@@ -73,7 +73,13 @@ public static class BrandStyles
     {
         var s = WithBrand(LabSettings.Default);
         // Круг щелчка у указателя стиль не хранит (это настройка пользователя) — у чистой установки он изумрудный, как мышь.
-        return s with { Fonts = Fonts, Appearance = s.Appearance with { Mouse = s.Appearance.MouseLook with { ClickColor = Mouse.ClickColor } } };
+        // Вторая подпись — активная раскладка (0.4.0-preview.8): в новом файле настроек поле записывается, прежний выбор не меняется.
+        return s with
+        {
+            Fonts = Fonts,
+            Labels = SecondaryLabelSettings.Default with { Mode = SecondaryLabelMode.ActiveLayout },
+            Appearance = s.Appearance with { Mouse = s.Appearance.MouseLook with { ClickColor = Mouse.ClickColor } },
+        };
     }
 
     private static LabSettings? s_starter;

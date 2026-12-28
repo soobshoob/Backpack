@@ -46,7 +46,7 @@
   },
   "author": "Backpack",
   "symbol": "scan-search",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "sdk": "1.1",
   "entry": "lib/Lens.dll",
   "type": "Lens.LensPlugin",
@@ -58,6 +58,7 @@
   "commands": [
     {
       "id": "start",
+      "hotkey": "Ctrl+Alt+Shift+X",
       "title": {
         "en": "Lens: open / close",
         "uk": "Лінза: відкрити / закрити",
@@ -401,7 +402,7 @@
         "lt": "Rėmelis",
         "el": "Περίγραμμα"
       },
-      "default": 2,
+      "default": 5,
       "min": 0,
       "max": 12,
       "step": 0.5,
@@ -452,7 +453,7 @@
         "lt": "Rėmelio spalva",
         "el": "Χρώμα περιγράμματος"
       },
-      "default": "#D4D4D4"
+      "default": "#31C99A"
     },
     {
       "key": "shadow",
@@ -546,7 +547,7 @@
         "lt": "Švytėjimas",
         "el": "Λάμψη"
       },
-      "default": false
+      "default": true
     }
   ],
   "preview": {

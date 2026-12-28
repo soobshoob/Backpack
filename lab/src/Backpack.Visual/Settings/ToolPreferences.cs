@@ -59,7 +59,7 @@ public sealed record FocusSettings(
     double DimOpacity = 0.7,
     double Radius = 16,
     double BorderWidth = 2,
-    string BorderColor = "#D4D4D4",
+    string BorderColor = "#31C99A", // изумрудная рамка Backpack Neon Emerald
     double EdgeSoftness = 0,
     int AppearMs = 150,
     bool Shadow = true,

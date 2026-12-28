@@ -228,7 +228,7 @@ internal static class HelpImages
             w.Show();
             try
             {
-                // Mica в тёмной Windows: почти чёрная подложка с лёгким зелёным оттенком под полупрозрачными поверхностями.
+                // Системный материал (Acrylic/Mica) в тёмной Windows: почти чёрная подложка с лёгким зелёным оттенком под полупрозрачными поверхностями.
                 var mica = new SolidColorBrush(Color.FromRgb(0x0C, 0x10, 0x0E));
                 mica.Freeze();
                 Pump(1200);
