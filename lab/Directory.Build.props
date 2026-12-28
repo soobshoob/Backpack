@@ -19,10 +19,9 @@
     <BackpackChannel>Preview</BackpackChannel>
     <BackpackReleaseDate></BackpackReleaseDate>
     <BackpackUpdateRepository></BackpackUpdateRepository>
-    <!-- Лицензия ядра (Phase 4I): Mozilla Public License 2.0 — официальный текст в LICENSE (корень), область — LICENSING.md.
-         SDK (lab/sdk) и плагины от создателя (lab/samples) переопределяют это в своих проектах: до решения владельца — PolyForm Strict. -->
-    <BackpackLicense>Mozilla Public License 2.0</BackpackLicense>
-    <BackpackLicenseUrl>https://www.mozilla.org/MPL/2.0/</BackpackLicenseUrl>
+    <!-- Лицензия автора: LICENSE.md и LICENSE.uk.md в корне, область — LICENSING.md. -->
+    <BackpackLicense>Space.tools (Backpack) License</BackpackLicense>
+    <BackpackLicenseUrl>https://github.com/soobshoob/Backpack/blob/main/LICENSE.md</BackpackLicenseUrl>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <Deterministic>true</Deterministic>
     <Authors>soobshoob</Authors>

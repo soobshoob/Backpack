@@ -38,7 +38,7 @@ PLUGINS
   Plugins\ contains the seven plugins from the creator: drawing, layout indicator, lens, focus, cursor
   magnifier and presentation timer. They are already in the catalog on the Plugins page and are off until
   you turn them on. Samples\ contains their sources and README.md (SDK 1.2, building, importing); their
-  terms are in Samples\LICENSE.txt (see LICENSES below).
+  license is LICENSE.md in the program folder (see LICENSES below).
 
 UPDATE
   Exit Space.tools, replace this folder with the new one and start Backpack.exe again.
@@ -57,12 +57,9 @@ PRIVACY
   drawing save nothing; a screenshot is saved only when you take one.
 
 LICENSES
-  Backpack core: Mozilla Public License 2.0 — full text in LICENSE.txt, copyright notice in NOTICE.txt
-  (https://www.mozilla.org/MPL/2.0/). In short: you may use, change and pass on Space.tools, also
-  commercially; changed MPL files stay under the MPL with their source available. The LICENSE.txt text is
-  what applies. Earlier versions (up to 0.4.0-preview.5) were released under the PolyForm Strict License.
-  The plugin SDK (Space.tools.Sdk.dll) and the plugins from the creator (Plugins, Samples) have separate terms:
-  PolyForm Strict License 1.0.0 until the author decides (Licenses\Backpack.Sdk-LICENSE.txt,
-  Samples\LICENSE.txt, LICENSE.txt inside each plugin package; details in LICENSE-STATUS.md).
+  Space.tools, its plugin SDK and the plugins from the creator: LICENSE.md (English) and LICENSE.uk.md
+  (Ukrainian). In short: free to use, copy, change and share, also at work; not for sale, and no paid
+  installation or setup. The license text is what applies. Earlier versions keep the terms they were
+  published with; details in LICENSE-STATUS.md.
   Third-party components: THIRD-PARTY-NOTICES.md and the Licenses folder.
   Author: soobshoob — https://github.com/soobshoob

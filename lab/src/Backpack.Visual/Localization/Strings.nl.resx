@@ -14,7 +14,7 @@
   <data name="About.Checking" xml:space="preserve"><value>Controleren…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Nu controleren</value></data>
   <data name="About.License" xml:space="preserve"><value>Licentie</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Kern van Space.tools. Volledige tekst: het bestand LICENSE naast het programma en in de bronrepository; de copyrightvermelding staat in NOTICE. De plug-in-SDK en de plug-ins van de maker hebben eigen voorwaarden (LICENSE-STATUS.md). De knop opent de officiële pagina.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Gratis te gebruiken, aan te passen en te delen, ook op het werk; niet te verkopen. Volledige tekst: LICENSE.md en LICENSE.uk.md naast het programma. De knop opent de tekst op GitHub.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>De auteur heeft de projectlicentie nog niet gekozen.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>nog niet gekozen</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>niet ingesteld</value></data>

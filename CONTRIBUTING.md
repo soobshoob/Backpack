@@ -31,10 +31,8 @@ separate `--settings` file.
 
 ## License of contributions
 
-- Files of the Backpack core are under the Mozilla Public License 2.0 ([LICENSING.md](LICENSING.md)). By submitting a
-  change to such a file you agree that it is licensed under MPL 2.0.
-- `lab/sdk` and `lab/samples` have separate terms (currently PolyForm Strict 1.0.0, decision pending — see
-  [LICENSING-PROPOSAL](docs/release/LICENSING-PROPOSAL.md)). Changes there are accepted only after the owner confirms the
-  terms; please ask in an issue first.
+- The program, `lab/sdk` and `lab/samples` are under [LICENSE.md](LICENSE.md). By submitting a change you agree that it is
+  published under the same terms. A change offered before 0.5.0-preview.1 was offered under the terms of that time; please confirm
+  the new ones in the pull request before it is merged.
 - Do not add third-party code, fonts, icons or images without their license and an entry in
   `docs/release/THIRD-PARTY-NOTICES.md`.

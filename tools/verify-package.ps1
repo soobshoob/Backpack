@@ -44,22 +44,21 @@ Pass "распаковано в путь с пробелами: $app"
 $exe = Join-Path $app 'Backpack.exe'
 foreach ($f in 'Backpack.exe', 'Backpack.Sdk.dll', 'PLUGINS-TRUST.md', 'Plugins\bundled.json', 'Plugins\com.example.drawing-*.bppkg', 'Plugins\com.example.layout-indicator-*.bppkg', 'Samples\Drawing\DrawingPlugin.cs', 'Samples\LayoutIndicator\LayoutIndicatorPlugin.cs', 'Plugins\com.example.cursor-zoom-*.bppkg', 'Plugins\com.example.lens-*.bppkg',
         'Plugins\com.example.focus-*.bppkg', 'Plugins\com.example.presentation-timer-*.bppkg', 'Plugins\com.example.snapshot-overlay-*.bppkg', 'Samples\SnapshotOverlay\SnapshotPlugin.cs', 'Samples\README.md', 'Samples\Focus\Focus.csproj',
-        'Samples\Focus\manifest.json', 'Samples\CursorZoom\CursorZoomPlugin.cs', 'Samples\Lens\LensPlugin.cs', 'Samples\PresentationTimer\TimerPlugin.cs', 'hostfxr.dll', 'coreclr.dll', 'PresentationFramework.dll', 'README.txt', 'RELEASE-NOTES.md', 'Licenses\Inter-LICENSE.txt', 'Licenses\Spectral-LICENSE.txt', 'Licenses\Lucide-LICENSE.txt', 'Licenses\dotnet-LICENSE.txt', 'LICENSE.txt', 'NOTICE.txt') {
+        'Samples\Focus\manifest.json', 'Samples\CursorZoom\CursorZoomPlugin.cs', 'Samples\Lens\LensPlugin.cs', 'Samples\PresentationTimer\TimerPlugin.cs', 'hostfxr.dll', 'coreclr.dll', 'PresentationFramework.dll', 'README.txt', 'RELEASE-NOTES.md', 'Licenses\Inter-LICENSE.txt', 'Licenses\Spectral-LICENSE.txt', 'Licenses\Lucide-LICENSE.txt', 'Licenses\dotnet-LICENSE.txt', 'LICENSE.md', 'LICENSE.uk.md', 'NOTICE.txt') {
     if (Test-Path (Join-Path $app $f)) { Pass "есть $f" } else { Fail "нет $f" }
 }
 
-# Phase 4I: ядро — официальный текст MPL 2.0 (mozilla.org/media/MPL/2.0/index.txt) без изменений; SDK и плагины от создателя —
-# отдельный официальный текст PolyForm Strict 1.0.0 (polyformproject/polyform-licenses, тег 1.0.0) до решения владельца.
-$mplHash = '3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04'
-$strictHash = '9eb48619fbc193ab7bb327b090cfcc703000265b83e670f81f231d0b1c43c56e'
+# Лицензия автора: оба текста без изменений; условия меняет только владелец.
+$licenseHashes = @{
+    'LICENSE.md'    = '520d12f7e00671954883f9b83db89f52d4bd4d5c2a3b8699ad653fbf7df3d06f'
+    'LICENSE.uk.md' = '64b4a837fd9143ddddbe705d50a82e55c157d71105499cac53ccd9229212563d'
+}
 function HashOf($p) { if (Test-Path $p) { (Get-FileHash $p -Algorithm SHA256).Hash.ToLowerInvariant() } else { '' } }
-$licenseHash = HashOf (Join-Path $app 'LICENSE.txt')
-if ($licenseHash -eq $mplHash) { Pass 'LICENSE.txt — официальный текст MPL 2.0 (ядро)' } else { Fail "LICENSE.txt отличается от официального текста MPL 2.0 ($licenseHash)" }
-foreach ($f in 'Licenses\Backpack.Sdk-LICENSE.txt', 'Licenses\PolyForm-Strict-1.0.0.txt', 'Samples\LICENSE.txt') {
-    if ((HashOf (Join-Path $app $f)) -eq $strictHash) { Pass "$f — PolyForm Strict 1.0.0 (SDK и плагины от создателя отдельно от MPL)" } else { Fail "$f отсутствует или отличается от PolyForm Strict 1.0.0" }
+foreach ($f in $licenseHashes.Keys) {
+    if ((HashOf (Join-Path $app $f)) -eq $licenseHashes[$f]) { Pass "$f — текст владельца без изменений" } else { Fail "$f отсутствует или отличается от текста владельца" }
 }
 $notice = if (Test-Path (Join-Path $app 'NOTICE.txt')) { Get-Content (Join-Path $app 'NOTICE.txt') -Raw } else { '' }
-if ($notice -match 'Mozilla Public License 2\.0' -and $notice -match 'PolyForm Strict') { Pass 'NOTICE.txt называет MPL для ядра и отдельные условия SDK и плагинов' } else { Fail 'NOTICE.txt не описывает области лицензий' }
+if ($notice -match 'LICENSE\.md' -and $notice -match 'soobshoob') { Pass 'NOTICE.txt называет автора и лицензию' } else { Fail 'NOTICE.txt не называет автора или лицензию' }
 # Каждый пакет плагина от создателя содержит LICENSE.txt (в preview.4/5 пакеты ссылались на него, но не содержали).
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 $noLicense = @(Get-ChildItem (Join-Path $app 'Plugins') -Filter *.bppkg | Where-Object {

@@ -14,7 +14,7 @@
   <data name="About.Checking" xml:space="preserve"><value>Checking…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Check now</value></data>
   <data name="About.License" xml:space="preserve"><value>License</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Space.tools core. Full text: the LICENSE file next to the program and in the source repository; the copyright notice is in NOTICE. The plugin SDK and the plugins from the creator have separate terms (LICENSE-STATUS.md). The button opens the official page.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Free to use, change and share, also at work; not for sale. Full text: LICENSE.md and LICENSE.uk.md next to the program. The button opens it on GitHub.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>The project license has not been chosen by the author yet.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>not chosen yet</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>not configured</value></data>

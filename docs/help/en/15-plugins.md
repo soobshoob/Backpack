@@ -103,4 +103,4 @@ Capabilities are checked by Space.tools on every message: a panel from a plugin 
 
 The host accepts a plugin when the major SDK number matches and the minor number is not newer than Space.tools's (SDK 1.3 now): plugins built for 1.0, 1.1 and 1.2 keep working. Packages: up to 64 MB, 500 files, no paths with `..`, drive letters or links.
 
-**Limits on the samples.** Space.tools itself is under MPL 2.0, but the SDK and the samples are not: their own terms are proposed and await the owner's decision (see `docs/release/LICENSE-STATUS.md`). Until then PolyForm Strict 1.0.0 applies to them: you may study and use the samples for noncommercial purposes, but this license does not permit changing them or passing on changed copies. A plugin you write from scratch is your code under your license.
+**Using the samples.** Space.tools, the SDK and the samples are under one license (`LICENSE.md` next to the program): you may study, use, change and share them free of charge, but not sell them; a changed copy must be marked as changed and stay under the same terms. A plugin you write from scratch is your code under your license.

@@ -1,6 +1,6 @@
 # Third-party components in the Backpack package
 
-Backpack itself is licensed under the PolyForm Strict License 1.0.0 (`LICENSE`, `NOTICE`). The components below are not relicensed: each keeps its own license.
+Space.tools (Backpack) itself is under its own license (`LICENSE.md`, `LICENSE.uk.md`). The components below are not relicensed: each keeps its own license.
 
 | Component | Version | License | How it is used | License text |
 |---|---|---|---|---|

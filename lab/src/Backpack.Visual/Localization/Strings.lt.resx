@@ -14,7 +14,7 @@
   <data name="About.Checking" xml:space="preserve"><value>Tikrinama…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Tikrinti dabar</value></data>
   <data name="About.License" xml:space="preserve"><value>Licencija</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Space.tools branduolys. Visas tekstas: failas LICENSE šalia programos ir šaltinio saugykloje; autorių teisių pranešimas yra NOTICE. Papildinių SDK ir kūrėjo papildiniams taikomos atskiros sąlygos (LICENSE-STATUS.md). Mygtukas atveria oficialų puslapį.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Galima nemokamai naudoti, keisti ir dalytis, taip pat darbe; parduoti negalima. Visas tekstas: LICENSE.md ir LICENSE.uk.md šalia programos. Mygtukas atveria jį „GitHub“.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>Autorius dar nepasirinko projekto licencijos.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>dar nepasirinkta</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>nenustatyta</value></data>

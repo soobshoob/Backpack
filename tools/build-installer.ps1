@@ -61,12 +61,15 @@ $work = Join-Path ([IO.Path]::GetTempPath()) ('backpack-installer-' + [guid]::Ne
 $source = Join-Path $work 'package'
 try {
     Expand-Archive $Zip -DestinationPath $source
-    foreach ($required in 'Backpack.exe', 'LICENSE.txt', 'Plugins\bundled.json') {
+    foreach ($required in 'Backpack.exe', 'LICENSE.md', 'LICENSE.uk.md', 'Plugins\bundled.json') {
         if (-not (Test-Path (Join-Path $source $required))) { throw "The package has no $required" }
     }
     if (Test-Path (Join-Path $source 'Backpack.portable')) { throw 'The package must not contain Backpack.portable' }
 
-    & $iscc /Qp "/DAppVersion=$version" "/DAppVersionNumeric=$numeric" "/DSourceDir=$source" "/DOutputDir=$Output" "/DRepoRoot=$repo" (Join-Path $repo 'tools\installer\Backpack.iss')
+    # Мастер установки показывает текст лицензии; Inno Setup распознаёт UTF-8 только с BOM.
+    $licenseText = Join-Path $work 'license.txt'
+    [IO.File]::WriteAllText($licenseText, [IO.File]::ReadAllText((Join-Path $source 'LICENSE.md')), [Text.UTF8Encoding]::new($true))
+    & $iscc /Qp "/DLicenseText=$licenseText" "/DAppVersion=$version" "/DAppVersionNumeric=$numeric" "/DSourceDir=$source" "/DOutputDir=$Output" "/DRepoRoot=$repo" (Join-Path $repo 'tools\installer\Backpack.iss')
     if ($LASTEXITCODE -ne 0) { throw "ISCC failed with exit code $LASTEXITCODE" }
 
     $setup = Join-Path $Output "Backpack-$version-win-x64-setup.exe"
@@ -81,7 +84,7 @@ try {
         $target = Join-Path $work 'installed Backpack'
         $p = Start-Process $setup -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', '/CURRENTUSER', '/NOICONS', "/DIR=`"$target`"", "/LOG=`"$work\install.log`"" -Wait -PassThru
         if ($p.ExitCode -ne 0) { Get-Content "$work\install.log" -ErrorAction SilentlyContinue | Select-Object -Last 40 | Out-Host; throw "Silent install failed: exit code $($p.ExitCode)" }
-        $expected = @('Backpack.exe', 'Backpack.Sdk.dll', 'hostfxr.dll', 'coreclr.dll', 'LICENSE.txt', 'Plugins\bundled.json') +
+        $expected = @('Backpack.exe', 'Backpack.Sdk.dll', 'hostfxr.dll', 'coreclr.dll', 'LICENSE.md', 'LICENSE.uk.md', 'Plugins\bundled.json') +
             @(Get-ChildItem (Join-Path $source 'Plugins') -Filter *.bppkg | ForEach-Object { "Plugins\$($_.Name)" })
         foreach ($f in $expected) { if (-not (Test-Path (Join-Path $target $f))) { throw "Installed copy has no $f" } }
         foreach ($plugin in 'focus', 'lens', 'snapshot-overlay') {

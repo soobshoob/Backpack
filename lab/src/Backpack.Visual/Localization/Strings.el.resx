@@ -14,7 +14,7 @@
   <data name="About.Checking" xml:space="preserve"><value>Έλεγχος…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Έλεγχος τώρα</value></data>
   <data name="About.License" xml:space="preserve"><value>Άδεια</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Πυρήνας του Space.tools. Πλήρες κείμενο: το αρχείο LICENSE δίπλα στο πρόγραμμα και στο αποθετήριο κώδικα· η σημείωση πνευματικών δικαιωμάτων βρίσκεται στο NOTICE. Το SDK προσθέτων και τα πρόσθετα του δημιουργού έχουν ξεχωριστούς όρους (LICENSE-STATUS.md). Το κουμπί ανοίγει την επίσημη σελίδα.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Δωρεάν χρήση, τροποποίηση και διανομή, και στην εργασία· δεν επιτρέπεται η πώληση. Πλήρες κείμενο: LICENSE.md και LICENSE.uk.md δίπλα στο πρόγραμμα. Το κουμπί το ανοίγει στο GitHub.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>Ο δημιουργός δεν έχει επιλέξει ακόμη την άδεια του έργου.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>δεν έχει επιλεγεί ακόμη</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>δεν έχει ρυθμιστεί</value></data>

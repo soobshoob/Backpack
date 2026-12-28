@@ -6,8 +6,7 @@
   1. (необязательно) тесты решения;
   2. dotnet publish Release win-x64 --self-contained: программа работает без установленного .NET SDK и отдельного runtime;
   3. папка пакета: программа, Licenses\ (Inter, Spectral, .NET), README.txt (запуск, обновление, удаление), RELEASE-NOTES.md,
-     THIRD-PARTY-NOTICES.md, LICENSE-STATUS.md, LICENSE.txt (ядро — MPL 2.0), NOTICE.txt, Licenses\Backpack.Sdk-LICENSE.txt и
-     Samples\LICENSE.txt (PolyForm Strict 1.0.0); без .pdb, экспортов диагностики, references\, research\ и временных файлов;
+     THIRD-PARTY-NOTICES.md, LICENSE-STATUS.md, LICENSE.md, LICENSE.uk.md, NOTICE.txt; без .pdb, экспортов диагностики, references\, research\ и временных файлов;
   4. zip и SHA256SUMS.txt (контрольные суммы zip и всех файлов пакета).
 
   Дата выпуска задаётся явно (-ReleaseDate), не берётся из часов сборки. Репозиторий обновлений задаёт владелец
@@ -77,12 +76,9 @@ $release = Join-Path $repo 'docs\release'
 Copy-Item (Join-Path $release "RELEASE-NOTES-$version.md") (Join-Path $stage 'RELEASE-NOTES.md')
 Copy-Item (Join-Path $release 'THIRD-PARTY-NOTICES.md') (Join-Path $stage 'THIRD-PARTY-NOTICES.md')
 Copy-Item (Join-Path $release 'LICENSE-STATUS.md') (Join-Path $stage 'LICENSE-STATUS.md')
-# Лицензия ядра (Phase 4I: MPL 2.0, официальный текст без изменений) и уведомление об авторских правах.
-Copy-Item (Join-Path $repo 'LICENSE') (Join-Path $stage 'LICENSE.txt')
+# Лицензия автора (английский текст главный) и уведомление об авторских правах.
+Copy-Item (Join-Path $repo 'LICENSE.md'), (Join-Path $repo 'LICENSE.uk.md') $stage
 Copy-Item (Join-Path $repo 'NOTICE') (Join-Path $stage 'NOTICE.txt')
-# SDK и плагины от создателя — отдельные условия (до решения владельца PolyForm Strict 1.0.0): корневая MPL их не покрывает.
-Copy-Item (Join-Path $repo 'lab\sdk\LICENSE') (Join-Path $licenses 'Backpack.Sdk-LICENSE.txt')
-Copy-Item (Join-Path $repo 'lab\samples\LICENSE') (Join-Path $licenses 'PolyForm-Strict-1.0.0.txt')
 # Phase 4G/4H: плагины от создателя (семь, со «Снимком поверх окон»). Plugins\ — готовые пакеты .bppkg и индекс поставки bundled.json (SHA-256:
 # при запуске Backpack ставит их в каталог выключенными, код не запускается; по индексу — отметка «От создателя»),
 # Samples\ — исходники с инструкцией. В исходниках ссылка на проект SDK заменяется
@@ -90,7 +86,6 @@ Copy-Item (Join-Path $repo 'lab\samples\LICENSE') (Join-Path $licenses 'PolyForm
 $plugins = Join-Path $stage 'Plugins'
 $samples = Join-Path $stage 'Samples'
 New-Item -ItemType Directory -Force $plugins, $samples | Out-Null
-Copy-Item (Join-Path $repo 'lab\samples\LICENSE') (Join-Path $samples 'LICENSE.txt')
 foreach ($sample in 'Drawing', 'LayoutIndicator', 'CursorZoom', 'Lens', 'Focus', 'PresentationTimer', 'SnapshotOverlay') {
     $src = Join-Path $repo "lab\samples\$sample"
     & (Join-Path $repo 'tools\pack-plugin.ps1') -Project (Join-Path $src "$sample.csproj") -Out $plugins | Out-Host

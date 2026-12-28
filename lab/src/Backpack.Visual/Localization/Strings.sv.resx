@@ -14,7 +14,7 @@
   <data name="About.Checking" xml:space="preserve"><value>Kontrollerar…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Kontrollera nu</value></data>
   <data name="About.License" xml:space="preserve"><value>Licens</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Space.tools kärna. Fullständig text: filen LICENSE bredvid programmet och i källkodsförrådet; upphovsrättsmeddelandet finns i NOTICE. SDK:n för tillägg och skaparens tillägg har egna villkor (LICENSE-STATUS.md). Knappen öppnar den officiella sidan.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Får användas, ändras och delas gratis, även på jobbet; får inte säljas. Fullständig text: LICENSE.md och LICENSE.uk.md bredvid programmet. Knappen öffnar den på GitHub.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>Upphovspersonen har ännu inte valt projektets licens.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>ännu inte vald</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>inte inställt</value></data>

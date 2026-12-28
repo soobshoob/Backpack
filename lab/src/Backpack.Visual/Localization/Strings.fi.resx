@@ -14,7 +14,7 @@
   <data name="About.Checking" xml:space="preserve"><value>Tarkistetaan…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Tarkista nyt</value></data>
   <data name="About.License" xml:space="preserve"><value>Lisenssi</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Space.tools:in ydin. Koko teksti: tiedosto LICENSE ohjelman vieressä ja lähdekoodisäilössä; tekijänoikeusilmoitus on tiedostossa NOTICE. Laajennusten SDK:lla ja tekijän laajennuksilla on omat ehtonsa (LICENSE-STATUS.md). Painike avaa virallisen sivun.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Saa käyttää, muokata ja jakaa maksutta, myös työssä; ei saa myydä. Koko teksti: LICENSE.md ja LICENSE.uk.md ohjelman vieressä. Painike avaa sen GitHubissa.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>Tekijä ei ole vielä valinnut projektin lisenssiä.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>ei vielä valittu</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>ei määritetty</value></data>

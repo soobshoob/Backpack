@@ -14,7 +14,7 @@
   <data name="About.Checking" xml:space="preserve"><value>Wird geprüft…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Jetzt prüfen</value></data>
   <data name="About.License" xml:space="preserve"><value>Lizenz</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Space.tools-Kern. Volltext: die Datei LICENSE neben dem Programm und im Quell-Repository; der Urheberrechtshinweis steht in NOTICE. Das Plugin-SDK und die Plugins des Entwicklers haben eigene Bedingungen (LICENSE-STATUS.md). Die Schaltfläche öffnet die offizielle Seite.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Kostenlos nutzen, ändern und weitergeben, auch bei der Arbeit; Verkauf nicht erlaubt. Volltext: LICENSE.md und LICENSE.uk.md neben dem Programm. Die Schaltfläche öffnet ihn auf GitHub.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>Der Autor hat die Projektlizenz noch nicht gewählt.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>noch nicht gewählt</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>nicht eingerichtet</value></data>

@@ -7,8 +7,8 @@
 - Name, logo, version and channel (Stable or Preview).
 - Release date — taken from the release itself. A developer build has no release date and says so.
 - Author: soobshoob (link to the GitHub profile; it opens in the browser after you confirm).
-- The license of the Space.tools core — Mozilla Public License 2.0 (the button opens the official page). The full text is `LICENSE.txt` next to the program, the copyright notice is `NOTICE.txt`. In short: you may use, change and share the program; if you share changed files of the core, their source must stay available under the same license. The license text is what applies.
-- The plugin SDK and the plugins from the creator are not under MPL: they have their own terms, listed in `LICENSE-STATUS.md` and in each plugin package.
+- The license of Space.tools (the button opens it on GitHub). The full text is next to the program: `LICENSE.md` in English and `LICENSE.uk.md` in Ukrainian. In short: you may use, change and share the program free of charge, also at work; you may not sell it or charge for installing it. The license text is what applies.
+- The plugin SDK and the plugins from the creator are under the same license. Earlier versions keep the terms they were published with, see `LICENSE-STATUS.md`.
 - “Made in Ukraine”.
 - Third-party components with their licenses. Their texts are in the `Licenses` folder next to the program.
 

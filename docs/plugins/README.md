@@ -114,10 +114,7 @@ A plugin built for SDK 1.0, 1.1 or 1.2 keeps working; a plugin that needs 1.3 is
 
 ## Limits on using the SDK and the samples
 
-The Backpack core is under the Mozilla Public License 2.0 from 0.4.0-preview.6, but that does **not** cover the SDK or
-the plugins from the creator: they have their own `LICENSE` files (`lab/sdk/LICENSE`, `lab/samples/LICENSE`, `LICENSE.txt`
-in each package). Until the owner decides on their terms (proposal: MIT for the SDK, PolyForm Perimeter 1.0.0 for the
-plugins from the creator — `docs/release/LICENSING-PROPOSAL.md`), both are under the **PolyForm Strict License 1.0.0**:
-you may read, build and use them for noncommercial purposes, but the license does not permit changing them or
-distributing changed copies. A plugin you write yourself is your own code under your own license (put it in the
-manifest `license` field and ship `LICENSE.txt` in the package). This document does not change any license.
+The program, the SDK and the plugins from the creator are under one license, `LICENSE.md` in the repository root (the same text is
+`LICENSE.txt` in each package). You may read, build, use, change and share them free of charge; you may not sell them, and a
+changed copy must be marked as changed and stay under the same terms. A plugin you write yourself that contains no code of this
+program is yours: choose any license, put it in the manifest `license` field and ship `LICENSE.txt` in the package.

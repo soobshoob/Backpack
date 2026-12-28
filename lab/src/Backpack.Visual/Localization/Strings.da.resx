@@ -14,7 +14,7 @@
   <data name="About.Checking" xml:space="preserve"><value>Tjekker…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Tjek nu</value></data>
   <data name="About.License" xml:space="preserve"><value>Licens</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Space.tools kerne. Fuld tekst: filen LICENSE ved siden af programmet og i kildekodelageret; ophavsretsmeddelelsen står i NOTICE. Plugin-SDK’et og skaberens plugins har egne vilkår (LICENSE-STATUS.md). Knappen åbner den officielle side.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Må frit bruges, ændres og deles, også på arbejdet; må ikke sælges. Fuld tekst: LICENSE.md og LICENSE.uk.md ved siden af programmet. Knappen åbner den på GitHub.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>Forfatteren har endnu ikke valgt projektets licens.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>endnu ikke valgt</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>ikke konfigureret</value></data>

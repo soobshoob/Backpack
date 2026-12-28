@@ -1,40 +1,25 @@
-# Backpack license status
+# Space.tools (Backpack) license status
 
-**From 0.4.0-preview.6 the Backpack core is licensed under the [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/).**
-The plugin SDK and the plugins from the creator are licensed separately (see below).
+The program, the plugin SDK (`Backpack.Sdk.dll`) and the seven plugins from the creator are under the author's own license:
+`LICENSE.md` (English, prevails) and `LICENSE.uk.md` (Ukrainian), both next to the program and in the root of the
+[repository](https://github.com/soobshoob/Backpack). The source is available; this is not an open-source license.
 
-- `LICENSE` (repository root; `LICENSE.txt` in the program package) is the official MPL 2.0 text, unchanged, as published
-  at <https://www.mozilla.org/media/MPL/2.0/index.txt> (identical to the SPDX `MPL-2.0` text apart from trailing whitespace),
-  SHA-256 `3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04`. `tools/verify-package.ps1` checks this hash.
-- `NOTICE` (`NOTICE.txt` in the package): `Copyright soobshoob (https://github.com/soobshoob)`, the license of each part.
-- Which files the MPL covers: `LICENSING.md` in the repository. In short: the application, its libraries, scripts, tests,
-  schemas and the built-in help. No extra terms are added to the MPL, in the files or in the program.
+Orientation only, the text of the license applies: free to use, copy, change and share for any purpose, including work inside
+a company; not for sale; no paid installation or setup; the name and the author stay; modified versions are marked and shared
+under the same terms. A plugin you write yourself without code of this program can be under any license.
 
-## Earlier packages
+`tools/verify-package.ps1` checks that the package carries both texts unchanged.
 
-0.3.0-preview.1 … 0.4.0-preview.5 were released under the [PolyForm Strict License 1.0.0](https://polyformproject.org/licenses/strict/1.0.0)
-(SHA-256 of that text `9eb48619fbc193ab7bb327b090cfcc703000265b83e670f81f231d0b1c43c56e`). Those archives and their
-checksums are not changed, and the new license is not claimed for copies already received.
+## Since when
 
-## What MPL 2.0 allows, in short
+- **0.5.0-preview.1** is the first version under the author's own license.
+- 0.4.0-preview.6, preview.7 and preview.8 were published with the core under the
+  [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/) and the SDK and plugins from the creator under PolyForm
+  Strict 1.0.0. The same goes for the source code of this repository before the change.
+- 0.3.0-preview.1 … 0.4.0-preview.5 were published under the
+  [PolyForm Strict License 1.0.0](https://polyformproject.org/licenses/strict/1.0.0).
 
-Orientation only; the text in `LICENSE` applies.
-
-- Use, copy, change and distribute the core, for any purpose, including commercial use.
-- A distributed modified MPL file stays under MPL 2.0, with its source available to recipients (file-level copyleft).
-- Combining with separate files under other terms (a "Larger Work") is allowed.
-- No trademark rights; no warranty.
-
-## Plugin SDK and plugins from the creator
-
-| Part | Now | Proposed (owner decision pending) |
-|---|---|---|
-| `Backpack.Sdk` (`lab/sdk`, `Backpack.Sdk.dll` in the package) | PolyForm Strict 1.0.0 (`lab/sdk/LICENSE`) | MIT |
-| Six plugins from the creator (`lab/samples`, `Samples\`, `Plugins\*.bppkg`) | PolyForm Strict 1.0.0 (`LICENSE.txt` in each package) | PolyForm Perimeter 1.0.0 |
-
-Reasons, the rights each option gives and the boundary between an independent plugin and a derived copy are in
-[`LICENSING-PROPOSAL.md`](LICENSING-PROPOSAL.md). PolyForm Strict allows only noncommercial use and does not allow changes
-or distribution — until the decision, third parties cannot lawfully build on the SDK or adapt the sample plugins.
+Copies people already received keep the terms they came with: those packages, their checksums and tags are left as they were.
 
 ## Third-party components
 
@@ -50,14 +35,13 @@ The package ships their license texts in `Licenses\`.
 | xunit, Microsoft.NET.Test.Sdk, JsonSchema.Net | Apache-2.0 / MIT | no (tests only) | not shipped |
 | Keyviz | GPL-3.0 | no | no code, data or images are copied |
 
-MPL 2.0 is compatible with shipping these components: their licenses are permissive (OFL for the fonts) and their files
-are not MPL files. Keycap and mouse renderers, help images and review sheets are rendered by Backpack's own code.
+These licenses allow shipping the components with a program that must not be sold: they are permissive (OFL for the fonts),
+and LICENSE.md does not restrict the rights they give (term 8). There is no GPL or AGPL code. Keycap and mouse renderers, help images and review sheets are rendered by Backpack's own code.
 
 ## Still to be decided by the owner
 
-1. **Terms for the SDK and the plugins from the creator** — `LICENSING-PROPOSAL.md`.
-2. **Copyright holder name.** `soobshoob` is used in `NOTICE` and the assembly metadata. If the legal holder is a different
+1. **Copyright holder name.** `soobshoob` is used in `NOTICE` and the assembly metadata. If the legal holder is a different
    person or entity, replace it there; the license texts stay unchanged.
-3. **Repository for releases and updates** (`owner/repository`), **support addresses**, the published plugin registry URL —
+2. **Repository for releases and updates** (`owner/repository`), **support addresses**, the published plugin registry URL —
    see `docs/release/GITHUB-SETUP.md`.
-4. **Code signing**: packages are unsigned; Windows may warn about them.
+3. **Code signing**: packages are unsigned; Windows may warn about them.

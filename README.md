@@ -128,14 +128,36 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Report vulnerabilities privately as desc
 
 ## License
 
-The **Backpack core** is licensed under the [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/) from version
-0.4.0-preview.6: [LICENSE](LICENSE), copyright notice in [NOTICE](NOTICE). Which files that covers is in
-[LICENSING.md](LICENSING.md). Packages released earlier (up to 0.4.0-preview.5) were released under the PolyForm Strict
-License 1.0.0 and keep those terms.
+Space.tools (Backpack) is **source available**: free to use, copy, change and share, also at work; it must not be sold, and
+nobody may charge for installing or setting it up. The terms: **[LICENSE.md](LICENSE.md)** (English, prevails) ·
+**[LICENSE.uk.md](LICENSE.uk.md)** (Ukrainian).
 
-The **plugin SDK** (`lab/sdk`) and the **plugins from the creator** (`lab/samples`) are not covered by the MPL: they
-have their own `LICENSE` files and are under the PolyForm Strict License 1.0.0 until the owner decides on their terms
-([proposal](docs/release/LICENSING-PROPOSAL.md)). Plugins by other authors have their own licenses. Third-party components
-keep theirs: [THIRD-PARTY-NOTICES](docs/release/THIRD-PARTY-NOTICES.md).
+They cover the program, the plugin SDK and the plugins from the creator from version 0.5.0-preview.1; earlier versions keep the
+terms they were published with ([LICENSING.md](LICENSING.md)). A plugin you write yourself can have any license. Third-party
+components keep theirs: [THIRD-PARTY-NOTICES](docs/release/THIRD-PARTY-NOTICES.md).
+
+## Українською
+
+Space.tools (Backpack) показує на екрані натиснуті клавіші й кнопки миші, а плагіни додають малювання, лінзу, фокус, лупу біля
+курсора, таймер і знімок поверх вікон. Це персональна програма: людина каже, що їй потрібно, а розробляє ШІ.
+
+**Встановлення** (безкоштовно, без прав адміністратора; Windows 10 або 11, 64-біт):
+
+1. Завантажте `Backpack-<версія>-win-x64-setup.exe` зі сторінки [Releases](https://github.com/soobshoob/Backpack/releases) і запустіть.
+   Або візьміть `.zip`, розпакуйте в будь-яку папку й запустіть `Backpack.exe`. Окремо .NET ставити не треба.
+2. Файли не мають цифрового підпису, тож Windows може попередити: «Докладніше» → «Усе одно запустити».
+
+**Налаштування:**
+
+1. Відкрийте програму зі значка в треї. Мову вибирають у налаштуваннях програми.
+2. На сторінках клавіш і миші виберіть стиль, місце на екрані й монітор.
+3. На сторінці «Плагіни» увімкніть потрібні: спочатку всі вимкнені.
+4. Налаштування лежать у `%APPDATA%\Backpack`. Щоб вони були поруч із програмою, створіть біля `Backpack.exe` порожній файл
+   `Backpack.portable`.
+
+Докладніше — у [довідці](docs/help/uk/README.md).
+
+**Ліцензія:** код відкритий для перегляду й змін (source available). Користуватися, змінювати й ділитися можна безкоштовно, також
+на роботі; продавати не можна. Умови: [LICENSE.uk.md](LICENSE.uk.md), головний текст — [LICENSE.md](LICENSE.md).
 
 Author: [soobshoob](https://github.com/soobshoob)

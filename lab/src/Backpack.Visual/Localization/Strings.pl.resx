@@ -14,7 +14,7 @@
   <data name="About.Checking" xml:space="preserve"><value>Sprawdzanie…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Sprawdź teraz</value></data>
   <data name="About.License" xml:space="preserve"><value>Licencja</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Rdzeń Space.tools. Pełny tekst: plik LICENSE obok programu i w repozytorium źródeł; informacja o prawach autorskich jest w NOTICE. SDK wtyczek i wtyczki od twórcy mają osobne warunki (LICENSE-STATUS.md). Przycisk otwiera oficjalną stronę.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Można bezpłatnie używać, zmieniać i udostępniać, także w pracy; nie wolno sprzedawać. Pełny tekst: LICENSE.md i LICENSE.uk.md obok programu. Przycisk otwiera go na GitHubie.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>Autor nie wybrał jeszcze licencji projektu.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>jeszcze nie wybrana</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>nie skonfigurowano</value></data>

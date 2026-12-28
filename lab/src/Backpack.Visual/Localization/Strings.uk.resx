@@ -14,7 +14,7 @@
   <data name="About.Checking" xml:space="preserve"><value>Перевірка…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Перевірити зараз</value></data>
   <data name="About.License" xml:space="preserve"><value>Ліцензія</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Ядро Space.tools. Повний текст — файл LICENSE поруч із програмою та в репозиторії; повідомлення про авторські права — у NOTICE. SDK плагінів і плагіни від творця мають окремі умови (LICENSE-STATUS.md). Кнопка відкриває офіційну сторінку.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Можна безкоштовно використовувати, змінювати й передавати, зокрема на роботі; продавати не можна. Повний текст: LICENSE.md і LICENSE.uk.md поруч із програмою. Кнопка відкриває його на GitHub.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>Автор ще не вибрав ліцензію проєкту.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>ще не вибрано</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>не налаштовано</value></data>

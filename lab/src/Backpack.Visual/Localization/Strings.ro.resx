@@ -14,7 +14,7 @@
   <data name="About.Checking" xml:space="preserve"><value>Se verifică…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Verifică acum</value></data>
   <data name="About.License" xml:space="preserve"><value>Licență</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Nucleul Space.tools. Textul complet: fișierul LICENSE de lângă program și din depozitul de cod; nota privind drepturile de autor este în NOTICE. SDK-ul de pluginuri și pluginurile creatorului au condiții separate (LICENSE-STATUS.md). Butonul deschide pagina oficială.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Poate fi folosit, modificat și distribuit gratuit, inclusiv la serviciu; nu poate fi vândut. Textul complet: LICENSE.md și LICENSE.uk.md lângă program. Butonul îl deschide pe GitHub.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>Autorul nu a ales încă licența proiectului.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>încă nealeasă</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>neconfigurat</value></data>

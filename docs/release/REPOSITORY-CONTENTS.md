@@ -7,10 +7,10 @@ Check `git status --short --ignored` before the first commit.
 
 | Path | Contents |
 |---|---|
-| `README.md`, `LICENSE`, `LICENSING.md`, `NOTICE`, `CONTRIBUTING.md`, `SECURITY.md`, `.gitignore` | project documents |
+| `README.md`, `LICENSE.md`, `LICENSE.uk.md`, `LICENSING.md`, `NOTICE`, `CONTRIBUTING.md`, `SECURITY.md`, `.gitignore` | project documents |
 | `.github/` | workflows `ci.yml`, `release.yml`, `registry.yml`; pull request templates; `FUNDING.yml.example` (inactive) |
-| `lab/src/`, `lab/tests/`, `lab/Backpack.slnx`, `lab/Directory.Build.props`, `lab/README.md` | the core and its tests (MPL 2.0) |
-| `lab/sdk/`, `lab/samples/` | SDK and the six plugins from the creator, with their own `LICENSE` (PolyForm Strict until decided) |
+| `lab/src/`, `lab/tests/`, `lab/Backpack.slnx`, `lab/Directory.Build.props`, `lab/README.md` | the core and its tests |
+| `lab/sdk/`, `lab/samples/` | SDK and the seven plugins from the creator |
 | `lab/docs/Phase*-Implementation-Report.md` and other phase reports | development reports (Russian) |
 | `docs/help/` | built-in help and its images (rendered by Backpack from sample data) |
 | `docs/settings/`, `docs/themes/`, `docs/plugins/`, `docs/brand/`, `docs/release/` | schemas, SDK docs, release notes, notices, licensing |

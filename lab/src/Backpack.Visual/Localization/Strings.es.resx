@@ -14,7 +14,7 @@
   <data name="About.Checking" xml:space="preserve"><value>Comprobando…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Comprobar ahora</value></data>
   <data name="About.License" xml:space="preserve"><value>Licencia</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Núcleo de Space.tools. Texto completo: el archivo LICENSE junto al programa y en el repositorio de código; el aviso de derechos de autor está en NOTICE. El SDK de complementos y los complementos del creador tienen condiciones propias (LICENSE-STATUS.md). El botón abre la página oficial.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Se puede usar, modificar y compartir gratis, también en el trabajo; no se puede vender. Texto completo: LICENSE.md y LICENSE.uk.md junto al programa. El botón lo abre en GitHub.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>El autor aún no ha elegido la licencia del proyecto.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>aún no elegida</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>no configurado</value></data>

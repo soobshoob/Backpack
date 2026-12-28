@@ -8,6 +8,12 @@ The program joins the Space family (Space.explore, Space.desk, Space.pdf) and is
 stays, in the family's colours. `Backpack.exe`, `%APPDATA%\Backpack`, the file formats, the autostart entry and the plugin SDK keep
 their names, so an update keeps your settings, profiles and plugins. The installer replaces the old Start menu and desktop shortcuts.
 
+## New license
+
+From this version the program, the plugin SDK and the plugins from the creator are under the author's own license, `LICENSE.md` and
+`LICENSE.uk.md`: free to use, copy, change and share, also at work; not for sale. It replaces the Mozilla Public License 2.0 of the core and
+PolyForm Strict of the SDK and plugins. Versions published before keep their terms.
+
 ## The look of the family by default
 
 - Sapphire colours on a neutral dark or light base, Liquid Glass surfaces, Acrylic with 45 % transparency, no glow, the standard font.

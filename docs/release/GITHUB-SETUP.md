@@ -46,8 +46,8 @@ be inferred from a successful ordinary hosted-runner build.
 
 ## Non-blocking external setup
 
-The owner currently keeps SDK and creator plugins under **PolyForm Strict 1.0.0**. The licensing proposal is a proposal,
-not permission to change them. The core is MPL 2.0. Preserve third-party licenses and notices.
+The program, the SDK and the plugins from the creator are under the owner's license (`LICENSE.md`, `LICENSE.uk.md`); only the
+owner changes it. Preserve third-party licenses and notices.
 
 Domain/hosting, Microsoft Store, Monobank and Buy Me a Coffee URLs are not supplied and must not be invented.
 `FUNDING.yml.example` stays inactive. The empty `registry/index.json` is a schema-valid placeholder with no approved

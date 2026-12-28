@@ -14,7 +14,7 @@
   <data name="About.Checking" xml:space="preserve"><value>Kontroluje se…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Zkontrolovat nyní</value></data>
   <data name="About.License" xml:space="preserve"><value>Licence</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Jádro Space.tools. Úplný text: soubor LICENSE vedle programu a v repozitáři zdrojů; upozornění na autorská práva je v NOTICE. SDK zásuvných modulů a moduly od tvůrce mají samostatné podmínky (LICENSE-STATUS.md). Tlačítko otevře oficiální stránku.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Lze zdarma používat, upravovat a sdílet, i v práci; prodej není dovolen. Úplný text: LICENSE.md a LICENSE.uk.md vedle programu. Tlačítko jej otevře na GitHubu.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>Autor zatím nevybral licenci projektu.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>zatím nevybrána</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>nenastaveno</value></data>

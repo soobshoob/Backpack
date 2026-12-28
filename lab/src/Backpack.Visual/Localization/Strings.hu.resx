@@ -14,7 +14,7 @@
   <data name="About.Checking" xml:space="preserve"><value>Ellenőrzés…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Ellenőrzés most</value></data>
   <data name="About.License" xml:space="preserve"><value>Licenc</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>A Space.tools magja. Teljes szöveg: a LICENSE fájl a program mellett és a forráskód-tárolóban; a szerzői jogi közlemény a NOTICE fájlban van. A bővítmény-SDK-ra és a készítő bővítményeire külön feltételek vonatkoznak (LICENSE-STATUS.md). A gomb megnyitja a hivatalos oldalt.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Ingyen használható, módosítható és megosztható, munkahelyen is; nem adható el. Teljes szöveg: LICENSE.md és LICENSE.uk.md a program mellett. A gomb a GitHubon nyitja meg.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>A szerző még nem választotta ki a projekt licencét.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>még nincs kiválasztva</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>nincs beállítva</value></data>

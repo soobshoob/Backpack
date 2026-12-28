@@ -1,6 +1,6 @@
 ﻿; Установщик Backpack для Windows x64 (Inno Setup 6). Собирается из уже проверенного portable-пакета (tools/package-release.ps1,
 ; tools/verify-package.ps1) скриптом tools/build-installer.ps1 — состав файлов тот же, что в zip:
-;   ISCC /DAppVersion=0.4.0-preview.8 /DAppVersionNumeric=0.4.0.8 /DSourceDir=<распакованный zip> /DOutputDir=<папка> /DRepoRoot=<репозиторий> Backpack.iss
+;   ISCC /DAppVersion=0.4.0-preview.8 /DAppVersionNumeric=0.4.0.8 /DSourceDir=<распакованный zip> /DLicenseText=<LICENSE.md с BOM> /DOutputDir=<папка> /DRepoRoot=<репозиторий> Backpack.iss
 ;
 ; - Без прав администратора по умолчанию: установка для текущего пользователя в %LOCALAPPDATA%\Programs\Backpack (как и сама
 ;   программа, которой права администратора не нужны); в диалоге можно выбрать установку для всех пользователей.
@@ -15,6 +15,9 @@
 #endif
 #ifndef AppVersionNumeric
   #define AppVersionNumeric "0.0.0.0"
+#endif
+#ifndef LicenseText
+  #error LicenseText is required (/DLicenseText=...): LICENSE.md, UTF-8 with BOM
 #endif
 #ifndef SourceDir
   #error SourceDir is required (/DSourceDir=...)
@@ -54,7 +57,7 @@ OutputBaseFilename=Backpack-{#AppVersion}-win-x64-setup
 SetupIconFile={#RepoRoot}\lab\src\Backpack.App\Assets\Backpack.ico
 UninstallDisplayIcon={app}\Backpack.exe
 UninstallDisplayName=Space.tools (Backpack)
-LicenseFile={#SourceDir}\LICENSE.txt
+LicenseFile={#LicenseText}
 Compression=lzma2/max
 SolidCompression=yes
 WizardStyle=modern

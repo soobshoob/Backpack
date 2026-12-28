@@ -54,7 +54,7 @@
   "dependencies": [],
   "resources": [],
   "locales": [ "en", "uk", "ru", "de", "fr", "es", "it", "pt", "nl", "pl", "cs", "hu", "ro", "sv", "da", "nb", "fi", "lt", "el" ],
-  "license": "PolyForm-Strict-1.0.0 (LICENSE.txt in the package; new plugin terms proposed, owner decision pending)",
+  "license": "Space.tools (Backpack) License: free to use and change, not for sale (LICENSE.txt in the package)",
   "commands": [
     {
       "id": "hold",
