@@ -106,6 +106,7 @@ jobs:
 
   render:
     runs-on: windows-latest
+    permissions: { contents: write }
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68
@@ -116,6 +117,8 @@ jobs:
           $e = (Get-ChildItem lab/src/Backpack.App/bin/Release -Recurse -Filter Backpack.exe | Select-Object -First 1).FullName
           foreach ($a in 'render-brand=out\brand','render-readme-images=out\images','render-help-images=out\help') { $p = Start-Process $e -ArgumentList '--lab',"--$a" -PassThru -Wait; "$a -> $($p.ExitCode)" }
           Get-ChildItem out -Recurse -File | Select-Object FullName, Length | Out-String -Width 200
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
-        if: always()
-        with: { name: render, path: out }
+      - shell: pwsh
+        run: |
+          dotnet test lab/Backpack.slnx -c Release > out/test.txt 2>&1
+          git config user.name ci; git config user.email ci@localhost
+          git checkout --orphan space-tools-render; git rm -rq --cached .; git add -f out; git commit -qm "Rendered pictures (temporary)"; git push -f origin space-tools-render
