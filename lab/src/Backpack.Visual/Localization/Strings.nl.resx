@@ -7,14 +7,14 @@
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <data name="About.Author" xml:space="preserve"><value>Auteur</value></data>
   <data name="About.AutoCheck" xml:space="preserve"><value>Automatisch controleren</value></data>
-  <data name="About.AutoCheckHint" xml:space="preserve"><value>Eén keer per dag zolang Backpack draait. Alleen een verzoek aan GitHub; instellingen en invoer worden nooit verzonden.</value></data>
+  <data name="About.AutoCheckHint" xml:space="preserve"><value>Eén keer per dag zolang Space.tools draait. Alleen een verzoek aan GitHub; instellingen en invoer worden nooit verzonden.</value></data>
   <data name="About.Channel" xml:space="preserve"><value>Kanaal</value></data>
   <data name="About.ChannelHint" xml:space="preserve"><value>Stabiel biedt nooit voorbeeldversies aan.</value></data>
   <data name="About.Check" xml:space="preserve"><value>Controleren</value></data>
   <data name="About.Checking" xml:space="preserve"><value>Controleren…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Nu controleren</value></data>
   <data name="About.License" xml:space="preserve"><value>Licentie</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Kern van Backpack. Volledige tekst: het bestand LICENSE naast het programma en in de bronrepository; de copyrightvermelding staat in NOTICE. De plug-in-SDK en de plug-ins van de maker hebben eigen voorwaarden (LICENSE-STATUS.md). De knop opent de officiële pagina.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Kern van Space.tools. Volledige tekst: het bestand LICENSE naast het programma en in de bronrepository; de copyrightvermelding staat in NOTICE. De plug-in-SDK en de plug-ins van de maker hebben eigen voorwaarden (LICENSE-STATUS.md). De knop opent de officiële pagina.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>De auteur heeft de projectlicentie nog niet gekozen.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>nog niet gekozen</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>niet ingesteld</value></data>
@@ -28,8 +28,8 @@
   <data name="About.ThirdParty" xml:space="preserve"><value>Onderdelen van derden</value></data>
   <data name="About.ThirdPartyLine" xml:space="preserve"><value>{0} · {1}</value></data>
   <data name="About.ThirdPartyNote" xml:space="preserve"><value>De licentieteksten staan in de map Licenses naast het programma.</value></data>
-  <data name="About.Title" xml:space="preserve"><value>Backpack</value></data>
-  <data name="About.UpdateNote" xml:space="preserve"><value>Backpack downloadt of start nooit zelf updates: de downloadpagina opent in uw browser.</value></data>
+  <data name="About.Title" xml:space="preserve"><value>Space.tools (Backpack)</value></data>
+  <data name="About.UpdateNote" xml:space="preserve"><value>Space.tools downloadt of start nooit zelf updates: de downloadpagina opent in uw browser.</value></data>
   <data name="About.Updates" xml:space="preserve"><value>Updates</value></data>
   <data name="About.UpdateSource" xml:space="preserve"><value>Bron van releases</value></data>
   <data name="About.UpdateSourceNone" xml:space="preserve"><value>In deze build is geen repository met releases ingesteld, dus updates kunnen niet worden gecontroleerd.</value></data>
@@ -53,7 +53,7 @@
   <data name="App.Language.Title" xml:space="preserve"><value>Taal</value></data>
   <data name="App.Theme" xml:space="preserve"><value>Licht of donker</value></data>
   <data name="App.Theme.Dark" xml:space="preserve"><value>Donker</value></data>
-  <data name="App.Theme.Hint" xml:space="preserve"><value>Lichte of donkere vensters van Backpack. Toetsen, indicator en muis houden hun eigen kleuren.</value></data>
+  <data name="App.Theme.Hint" xml:space="preserve"><value>Lichte of donkere vensters van Space.tools. Toetsen, indicator en muis houden hun eigen kleuren.</value></data>
   <data name="App.Theme.Light" xml:space="preserve"><value>Licht</value></data>
   <data name="App.Theme.System" xml:space="preserve"><value>Systeem</value></data>
   <data name="App.Tray.Close" xml:space="preserve"><value>Sluiten van het hoofdvenster</value></data>
@@ -64,7 +64,7 @@
   <data name="App.Tray.Note" xml:space="preserve"><value>Windows bepaalt of het pictogram op de taakbalk staat of onder de pijl ^.</value></data>
   <data name="App.Autostart.Title" xml:space="preserve"><value>Opstarten</value></data>
   <data name="App.Autostart" xml:space="preserve"><value>Starten met Windows</value></data>
-  <data name="App.Autostart.Hint" xml:space="preserve"><value>Backpack start in het systeemvak wanneer u zich aanmeldt bij Windows. Beheerdersrechten zijn niet nodig.</value></data>
+  <data name="App.Autostart.Hint" xml:space="preserve"><value>Space.tools start in het systeemvak wanneer u zich aanmeldt bij Windows. Beheerdersrechten zijn niet nodig.</value></data>
   <data name="App.Autostart.OtherCopy" xml:space="preserve"><value>Automatisch starten is ingesteld voor een andere kopie: {0}. Zet het aan om in plaats daarvan deze kopie te starten.</value></data>
   <data name="App.Autostart.Missing" xml:space="preserve"><value>Automatisch starten verwijst naar een bestand dat niet meer bestaat: {0}. Zet het aan om deze kopie te starten.</value></data>
   <data name="App.Autostart.Disabled" xml:space="preserve"><value>Uitgeschakeld in de Windows-lijst met opstart-apps. Zet het hier aan om het weer toe te staan.</value></data>
@@ -143,7 +143,7 @@
   <data name="Demo.TrailFade.Title" xml:space="preserve"><value>Vervagend spoor</value></data>
   <data name="Demo.TrailNone.Text" xml:space="preserve"><value>Elke nieuwe letter vervangt de vorige; alleen de huidige toets staat op het scherm.</value></data>
   <data name="Demo.TrailNone.Title" xml:space="preserve"><value>Rustig typen</value></data>
-  <data name="Demo.WindowTitle" xml:space="preserve"><value>Backpack — voorbeeld</value></data>
+  <data name="Demo.WindowTitle" xml:space="preserve"><value>Space.tools — voorbeeld</value></data>
   <data name="Diag.BuildError" xml:space="preserve"><value>De diagnose kon niet worden opgebouwd: {0}</value></data>
   <data name="Diag.Checklist" xml:space="preserve"><value>1. De overlay onderaan het scherm neemt de focus niet over: typ in Kladblok — de cursor blijft in Kladblok.
 2. Klik op een toets van de overlay — de klik bereikt het venster eronder.
@@ -183,7 +183,7 @@ Voor compare: dezelfde stappen; vergelijk EventsTotal en Comparator per klasse. 
   <data name="Diag.Layout.NotStarted" xml:space="preserve"><value>niet gestart</value></data>
   <data name="Diag.Layout.Off" xml:space="preserve"><value>uit</value></data>
   <data name="Diag.Layout.Polling" xml:space="preserve"><value>in de gaten gehouden</value></data>
-  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   peilingen {0}: geen venster {1}, geen HKL {2}, Backpack-vensters {3}; uitgangswaarden {4}; getoond in een venster {5}, bij wisselen {6}, verborgen door de instelling {7}</value></data>
+  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   peilingen {0}: geen venster {1}, geen HKL {2}, Space.tools-vensters {3}; uitgangswaarden {4}; getoond in een venster {5}, bij wisselen {6}, verborgen door de instelling {7}</value></data>
   <data name="Diag.Layout.Source" xml:space="preserve"><value>   HKL-bron: thread van het venster met focus {0}, actief venster {1}, eigenaar van het venster {2}; focusthread ≠ vensterthread: {3}; focus-HKL ≠ eigenaar-HKL: {4}</value></data>
   <data name="Diag.ModeFromSettings" xml:space="preserve"><value>Modus: {0}, hoofdbron: {1}, nagloeitijd: {2} ms (uit de instellingen)</value></data>
   <data name="Diag.ModeOverride" xml:space="preserve"><value>Modus: {0}, hoofdbron: {1}, nagloeitijd: {2} ms (--linger-ms)</value></data>
@@ -212,7 +212,7 @@ Voor compare: dezelfde stappen; vergelijk EventsTotal en Comparator per klasse. 
   <data name="Diag.UpToUs" xml:space="preserve"><value>≤{0} µs</value></data>
   <data name="Diag.Us" xml:space="preserve"><value>{0} µs</value></data>
   <data name="Diag.Visible" xml:space="preserve"><value>zichtbaar</value></data>
-  <data name="Diag.WindowTitle" xml:space="preserve"><value>Backpack — diagnose</value></data>
+  <data name="Diag.WindowTitle" xml:space="preserve"><value>Space.tools — diagnose</value></data>
   <data name="Dialog.Cancel" xml:space="preserve"><value>Annuleren</value></data>
   <data name="Dialog.Ok" xml:space="preserve"><value>OK</value></data>
   <data name="Draw.Clear" xml:space="preserve"><value>Alles wissen</value></data>
@@ -299,7 +299,7 @@ Voor compare: dezelfde stappen; vergelijk EventsTotal en Comparator per klasse. 
   <data name="Help.ImageZoomHint" xml:space="preserve"><value>Klik om te vergroten</value></data>
   <data name="Help.NothingFound" xml:space="preserve"><value>Niets gevonden</value></data>
   <data name="Help.Search" xml:space="preserve"><value>Help doorzoeken</value></data>
-  <data name="Help.WindowTitle" xml:space="preserve"><value>Help van Backpack — {0}</value></data>
+  <data name="Help.WindowTitle" xml:space="preserve"><value>Help van Space.tools — {0}</value></data>
   <data name="Help.ZoomIn" xml:space="preserve"><value>Grotere tekst</value></data>
   <data name="Help.ZoomOut" xml:space="preserve"><value>Kleinere tekst</value></data>
   <data name="HelpSection.Diag.Title" xml:space="preserve"><value>Controles</value></data>
@@ -348,7 +348,7 @@ Voor compare: dezelfde stappen; vergelijk EventsTotal en Comparator per klasse. 
   <data name="Hotkeys.Hide.Title" xml:space="preserve"><value>Wat ‘weergave verbergen’ verbergt</value></data>
   <data name="Hotkeys.Hint" xml:space="preserve"><value>Instellingen van deze computer: een profiel importeren verandert ze niet. Klik in een veld en druk op de combinatie.</value></data>
   <data name="Hotkeys.Lens" xml:space="preserve"><value>Live-vergrootglas</value></data>
-  <data name="Hotkeys.Note" xml:space="preserve"><value>F1 blijft beperkt tot Backpack-vensters. Een algemene sneltoets onderschept alleen zijn eigen combinatie; andere invoer wordt niet tegengehouden. Ingedrukt houden herhaalt de actie niet.</value></data>
+  <data name="Hotkeys.Note" xml:space="preserve"><value>F1 blijft beperkt tot Space.tools-vensters. Een algemene sneltoets onderschept alleen zijn eigen combinatie; andere invoer wordt niet tegengehouden. Ingedrukt houden herhaalt de actie niet.</value></data>
   <data name="Hotkeys.NotSet" xml:space="preserve"><value>niet ingesteld</value></data>
   <data name="Hotkeys.PressKeys" xml:space="preserve"><value>Druk op een combinatie…</value></data>
   <data name="Hotkeys.Radial" xml:space="preserve"><value>Radiaal menu (in tekenmodus)</value></data>
@@ -356,7 +356,7 @@ Voor compare: dezelfde stappen; vergelijk EventsTotal en Comparator per klasse. 
   <data name="Hotkeys.Screenshot" xml:space="preserve"><value>Schermafbeelding (in tekenmodus)</value></data>
   <data name="Hotkeys.ScreenshotNote" xml:space="preserve"><value>De schermafbeeldingstoets werkt alleen in tekenmodus, dus een losse toets zoals F2 is toegestaan.</value></data>
   <data name="Hotkeys.Status.Busy" xml:space="preserve"><value>In gebruik door een ander programma. Kies een andere combinatie.</value></data>
-  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Al gebruikt door een andere Backpack-actie.</value></data>
+  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Al gebruikt door een andere Space.tools-actie.</value></data>
   <data name="Hotkeys.Status.Failed" xml:space="preserve"><value>Windows heeft de combinatie niet geregistreerd.</value></data>
   <data name="Hotkeys.Status.Invalid" xml:space="preserve"><value>Vereist Ctrl, Alt of Win plus een andere toets.</value></data>
   <data name="Hotkeys.Status.NotSet" xml:space="preserve"><value>Niet ingesteld.</value></data>
@@ -372,7 +372,7 @@ Voor compare: dezelfde stappen; vergelijk EventsTotal en Comparator per klasse. 
   <data name="Keys.Chords" xml:space="preserve"><value>Toetsen samenvoegen</value></data>
   <data name="Keys.Chords.AnyHeld" xml:space="preserve"><value>Willekeurige toetsen tegelijk ingedrukt</value></data>
   <data name="Keys.Chords.Hint" xml:space="preserve"><value>Onafhankelijk van ‘Alle toetsen / Alleen combinaties’.</value></data>
-  <data name="Keys.Chords.Limits" xml:space="preserve"><value>Backpack toont wat het toetsenbord en Windows melden. Sommige combinaties worden eerst door Windows of andere apps afgevangen, en sommige toetsenborden kunnen ze niet melden.</value></data>
+  <data name="Keys.Chords.Limits" xml:space="preserve"><value>Space.tools toont wat het toetsenbord en Windows melden. Sommige combinaties worden eerst door Windows of andere apps afgevangen, en sommige toetsenborden kunnen ze niet melden.</value></data>
   <data name="Keys.Chords.Modifiers" xml:space="preserve"><value>Met Ctrl, Alt, Shift, Win</value></data>
   <data name="Keys.Chords.Note" xml:space="preserve"><value>Toetsen vormen alleen een groep als ze echt langer dan de drempel samen worden vastgehouden; overlappende aanslagen bij snel typen blijven apart.</value></data>
   <data name="Keys.Chords.Title" xml:space="preserve"><value>Wat een combinatie vormt</value></data>
@@ -456,7 +456,7 @@ Voor compare: dezelfde stappen; vergelijk EventsTotal en Comparator per klasse. 
   <data name="Mouse.SideButtons" xml:space="preserve"><value>Zijknoppen</value></data>
   <data name="Mouse.SideButtons.Hidden" xml:space="preserve"><value>Verborgen</value></data>
   <data name="Mouse.SideButtons.Left" xml:space="preserve"><value>Links</value></data>
-  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Getoond: X1 (terug) en X2 (vooruit). Knoppen die door het muisstuurprogramma zijn omgezet, bereiken Backpack niet als aparte knoppen.</value></data>
+  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Getoond: X1 (terug) en X2 (vooruit). Knoppen die door het muisstuurprogramma zijn omgezet, bereiken Space.tools niet als aparte knoppen.</value></data>
   <data name="Mouse.SideButtons.One" xml:space="preserve"><value>Eén</value></data>
   <data name="Mouse.SideButtons.Right" xml:space="preserve"><value>Rechts</value></data>
   <data name="Mouse.SideButtons.Side" xml:space="preserve"><value>Kant</value></data>
@@ -481,7 +481,7 @@ Voor compare: dezelfde stappen; vergelijk EventsTotal en Comparator per klasse. 
   <data name="Outcome.Baseline" xml:space="preserve"><value>beginwaarde onthouden</value></data>
   <data name="Outcome.NoForeground" xml:space="preserve"><value>geen actief venster</value></data>
   <data name="Outcome.NotStarted" xml:space="preserve"><value>nog geen</value></data>
-  <data name="Outcome.OwnWindow" xml:space="preserve"><value>een Backpack-venster (niet geteld)</value></data>
+  <data name="Outcome.OwnWindow" xml:space="preserve"><value>een Space.tools-venster (niet geteld)</value></data>
   <data name="Outcome.ShownInWindow" xml:space="preserve"><value>getoond: wijziging in het venster</value></data>
   <data name="Outcome.ShownWindowSwitch" xml:space="preserve"><value>getoond: gewisseld naar een venster met een andere taal</value></data>
   <data name="Outcome.SuppressedWindowSwitch" xml:space="preserve"><value>niet getoond: wisselen tussen vensters (uit in de instellingen)</value></data>
@@ -504,7 +504,7 @@ Voor compare: dezelfde stappen; vergelijk EventsTotal en Comparator per klasse. 
   <data name="Profile.Error.Name" xml:space="preserve"><value>De profielnaam ontbreekt of is langer dan 64 tekens.</value></data>
   <data name="Profile.Error.Newer" xml:space="preserve"><value>Het profiel is gemaakt door een nieuwere versie (formaat {0}).</value></data>
   <data name="Profile.Error.NoSettings" xml:space="preserve"><value>Het profiel heeft geen instellingengedeelte.</value></data>
-  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Dit is geen Backpack-profielbestand.</value></data>
+  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Dit is geen Space.tools-profielbestand.</value></data>
   <data name="Profile.Error.NoVersion" xml:space="preserve"><value>De formaatversie van het profiel ontbreekt.</value></data>
   <data name="Profile.Error.ReadFailed" xml:space="preserve"><value>Het profielbestand kon niet worden gelezen ({0}).</value></data>
   <data name="Profile.Error.Styles" xml:space="preserve"><value>De lijst ‘styles’ is beschadigd of te lang (maximaal 16 stijlen).</value></data>
@@ -523,8 +523,8 @@ Voor compare: dezelfde stappen; vergelijk EventsTotal en Comparator per klasse. 
   <data name="Profiles.Duplicate" xml:space="preserve"><value>Dupliceren</value></data>
   <data name="Profiles.Error.Name" xml:space="preserve"><value>Voer een naam van 1 tot 64 tekens in.</value></data>
   <data name="Profiles.Export" xml:space="preserve"><value>Exporteren…</value></data>
-  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>Bestandsdialogen van Windows volgen het thema en de taal van Windows, niet de instellingen van Backpack.</value></data>
-  <data name="Profiles.FileFilter" xml:space="preserve"><value>Backpack-profiel</value></data>
+  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>Bestandsdialogen van Windows volgen het thema en de taal van Windows, niet de instellingen van Space.tools.</value></data>
+  <data name="Profiles.FileFilter" xml:space="preserve"><value>Space.tools-profiel</value></data>
   <data name="Profiles.Import" xml:space="preserve"><value>Importeren…</value></data>
   <data name="Profiles.Imported.Later" xml:space="preserve"><value>Later</value></data>
   <data name="Profiles.Imported.Message" xml:space="preserve"><value>Het profiel ‘{0}’ is aan de lijst toegevoegd. Nu laden?</value></data>
@@ -569,7 +569,7 @@ Voor compare: dezelfde stappen; vergelijk EventsTotal en Comparator per klasse. 
   <data name="Settings.Problem.Enum" xml:space="preserve"><value>{0}: ‘{1}’ is geen van {2}; de standaardwaarde wordt gebruikt.</value></data>
   <data name="Settings.Problem.Integer" xml:space="preserve"><value>{0}: een geheel getal wordt verwacht; {1} wordt gebruikt.</value></data>
   <data name="Settings.Problem.Newer" xml:space="preserve"><value>De instellingen zijn opgeslagen door een nieuwere versie (formaat {0}); de standaardinstellingen worden gebruikt en het bestand wordt niet overschreven.</value></data>
-  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>Het bestand is geen instellingenbestand van Backpack; de standaardinstellingen worden gebruikt.</value></data>
+  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>Het bestand is geen instellingenbestand van Space.tools; de standaardinstellingen worden gebruikt.</value></data>
   <data name="Settings.Problem.NotObject" xml:space="preserve"><value>Het instellingenbestand bevat geen JSON-object; de standaardinstellingen worden gebruikt.</value></data>
   <data name="Settings.Problem.NotSection" xml:space="preserve"><value>‘{0}’ moet een object zijn; daarvoor worden de standaardwaarden gebruikt.</value></data>
   <data name="Settings.Problem.NoVersion" xml:space="preserve"><value>De formaatversie van de instellingen ontbreekt; de standaardinstellingen worden gebruikt.</value></data>
@@ -582,13 +582,13 @@ Voor compare: dezelfde stappen; vergelijk EventsTotal en Comparator per klasse. 
   <data name="Settings.Problem.Unsupported" xml:space="preserve"><value>Niet-ondersteunde formaatversie van de instellingen: {0}; de standaardinstellingen worden gebruikt.</value></data>
   <data name="Settings.ResetSection" xml:space="preserve"><value>Onderdeel herstellen</value></data>
   <data name="Settings.ToTray" xml:space="preserve"><value>Minimaliseren naar systeemvak</value></data>
-  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Verbergt alle Backpack-vensters; de weergave blijft werken. Haal ze terug met het pictogram in het systeemvak.</value></data>
-  <data name="Settings.WindowTitle" xml:space="preserve"><value>Backpack</value></data>
+  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Verbergt alle Space.tools-vensters; de weergave blijft werken. Haal ze terug met het pictogram in het systeemvak.</value></data>
+  <data name="Settings.WindowTitle" xml:space="preserve"><value>Space.tools</value></data>
   <data name="Style.Error.Id" xml:space="preserve"><value>De stijl-ID is ongeldig.</value></data>
   <data name="Style.Error.Kind" xml:space="preserve"><value>Onbekend stijltype (verwacht: keycap, indicator of mouse).</value></data>
-  <data name="Style.Error.Newer" xml:space="preserve"><value>De stijl is gemaakt door een nieuwere Backpack (formaat {0}). Werk Backpack bij om hem te gebruiken.</value></data>
+  <data name="Style.Error.Newer" xml:space="preserve"><value>De stijl is gemaakt door een nieuwere Space.tools (formaat {0}). Werk Space.tools bij om hem te gebruiken.</value></data>
   <data name="Style.Error.NoLook" xml:space="preserve"><value>De stijl heeft geen onderdeel ‘look’.</value></data>
-  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Dit is geen stijlbestand van Backpack.</value></data>
+  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Dit is geen stijlbestand van Space.tools.</value></data>
   <data name="Style.Error.TooLarge" xml:space="preserve"><value>Het stijlbestand is te groot (meer dan 64 KB).</value></data>
   <data name="Style.ImportedName" xml:space="preserve"><value>{0} (geïmporteerd)</value></data>
   <data name="Style.IndicatorAccent" xml:space="preserve"><value>Accent</value></data>
@@ -621,7 +621,7 @@ Voor compare: dezelfde stappen; vergelijk EventsTotal en Comparator per klasse. 
   <data name="Styles.Delete.Message" xml:space="preserve"><value>Stijl ‘{0}’ verwijderen? Profielen die hem gebruiken, behouden hun uiterlijk: de parameters staan in het profiel.</value></data>
   <data name="Styles.Delete.Title" xml:space="preserve"><value>Stijl verwijderen</value></data>
   <data name="Styles.Duplicate" xml:space="preserve"><value>Dupliceren</value></data>
-  <data name="Styles.FileFilter" xml:space="preserve"><value>Backpack-stijl</value></data>
+  <data name="Styles.FileFilter" xml:space="preserve"><value>Space.tools-stijl</value></data>
   <data name="Styles.FolderFailed" xml:space="preserve"><value>Kan de map {0} niet openen.</value></data>
   <data name="Styles.Imported.Added" xml:space="preserve"><value>De stijl ‘{0}’ is aan de catalogus toegevoegd.</value></data>
   <data name="Styles.Imported.OtherKind" xml:space="preserve"><value>De stijl ‘{0}’ is toegevoegd aan de catalogus van een ander element (toetsen, indicator of muis).</value></data>
@@ -650,28 +650,28 @@ Voor compare: dezelfde stappen; vergelijk EventsTotal en Comparator per klasse. 
   <data name="Styles.Status.Modified" xml:space="preserve"><value>Gebaseerd op {0} • gewijzigd. Sla hem op als eigen stijl of herstel het origineel.</value></data>
   <data name="Styles.Status.Selected" xml:space="preserve"><value>Geselecteerd: {0}.</value></data>
   <data name="Tray.CombosOnly" xml:space="preserve"><value>Alleen combinaties</value></data>
-  <data name="Tray.Exit" xml:space="preserve"><value>Backpack afsluiten</value></data>
+  <data name="Tray.Exit" xml:space="preserve"><value>Space.tools afsluiten</value></data>
   <data name="Tray.FirstHide.Exit" xml:space="preserve"><value>Toch afsluiten</value></data>
   <data name="Tray.FirstHide.Message" xml:space="preserve"><value>Het venster is verborgen; de weergave blijft werken.
 
-Het Backpack-pictogram staat in het systeemvak van de taakbalk. Windows kan het bij de verborgen pictogrammen zetten (pijl ^).
+Het Space.tools-pictogram staat in het systeemvak van de taakbalk. Windows kan het bij de verborgen pictogrammen zetten (pijl ^).
 
-Klik op het pictogram om de vensters terug te halen. Klik er met rechts op voor snelle schakelaars en ‘Backpack afsluiten’.
+Klik op het pictogram om de vensters terug te halen. Klik er met rechts op voor snelle schakelaars en ‘Space.tools afsluiten’.
 
 U kunt × laten afsluiten via Instellingen → Toepassing.</value></data>
   <data name="Tray.FirstHide.Ok" xml:space="preserve"><value>Begrepen</value></data>
-  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>Backpack blijft actief</value></data>
+  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>Space.tools blijft actief</value></data>
   <data name="Tray.Help" xml:space="preserve"><value>Help</value></data>
   <data name="Tray.LayoutIndicator" xml:space="preserve"><value>Indelingsindicator</value></data>
   <data name="Tray.MouseCircle" xml:space="preserve"><value>Klikcirkel bij de aanwijzer</value></data>
   <data name="Tray.MouseIcon" xml:space="preserve"><value>Muispictogram bij de aanwijzer</value></data>
   <data name="Tray.MouseInRow" xml:space="preserve"><value>Muisknoppen in de rij</value></data>
-  <data name="Tray.OpenSettings" xml:space="preserve"><value>Backpack openen</value></data>
+  <data name="Tray.OpenSettings" xml:space="preserve"><value>Space.tools openen</value></data>
   <data name="Tray.Profile" xml:space="preserve"><value>Profiel: {0}</value></data>
   <data name="Tray.ShowOverlay" xml:space="preserve"><value>Weergave tonen</value></data>
-  <data name="Tray.ShowWindows" xml:space="preserve"><value>Backpack-vensters tonen</value></data>
-  <data name="Tray.Tooltip" xml:space="preserve"><value>Backpack</value></data>
-  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Backpack — weergave verborgen</value></data>
+  <data name="Tray.ShowWindows" xml:space="preserve"><value>Space.tools-vensters tonen</value></data>
+  <data name="Tray.Tooltip" xml:space="preserve"><value>Space.tools</value></data>
+  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Space.tools — weergave verborgen</value></data>
   <data name="Unit.Ms" xml:space="preserve"><value>ms</value></data>
   <data name="Unit.Sec" xml:space="preserve"><value>s</value></data>
   <data name="Update.Available" xml:space="preserve"><value>Versie {0} is beschikbaar.</value></data>
@@ -683,7 +683,7 @@ U kunt × laten afsluiten via Instellingen → Toepassing.</value></data>
   <data name="Update.RateLimited" xml:space="preserve"><value>GitHub heeft het aantal verzoeken beperkt. Probeer het later opnieuw.</value></data>
   <data name="Update.Timeout" xml:space="preserve"><value>GitHub antwoordde niet op tijd.</value></data>
   <data name="Update.UpToDate" xml:space="preserve"><value>U hebt de nieuwste versie voor dit kanaal.</value></data>
-  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Het venstertema is nu Backpack Emerald. Terug naar het vorige uiterlijk: App-instellingen → Kleurenthema → Klassiek.</value></data>
+  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Het venstertema is nu Saffier. Terug naar het vorige uiterlijk: App-instellingen → Kleurenthema → Klassiek.</value></data>
   <data name="Note.PrivacyFailed" xml:space="preserve"><value>Dynamische privacy kon de invoerfocus niet volgen ({0}, fout {1}); de toetsweergave blijft verborgen zolang privacy aan staat.</value></data>
   <data name="Privacy.Status.Password" xml:space="preserve"><value>Beveiligd veld</value></data>
   <data name="Privacy.Status.BlockedApp" xml:space="preserve"><value>Verborgen voor deze app</value></data>
@@ -727,7 +727,7 @@ U kunt × laten afsluiten via Instellingen → Toepassing.</value></data>
   <data name="Draw.Markers.Size" xml:space="preserve"><value>Grootte van markering</value></data>
   <data name="Draw.Markers.Note" xml:space="preserve"><value>Klik om het volgende nummer te plaatsen, sleep om het te verplaatsen. Ongedaan maken houdt de nummering kloppend.</value></data>
   <data name="App.Palette.Title" xml:space="preserve"><value>Kleurenthema</value></data>
-  <data name="App.Palette.Hint" xml:space="preserve"><value>Kleuren van de Backpack-vensters. Onafhankelijk van de lichte of donkere modus en van de stijlen van hulpmiddelen (toetsen, Focus-kader).</value></data>
+  <data name="App.Palette.Hint" xml:space="preserve"><value>Kleuren van de Space.tools-vensters. Onafhankelijk van de lichte of donkere modus en van de stijlen van hulpmiddelen (toetsen, Focus-kader).</value></data>
   <data name="App.Palette" xml:space="preserve"><value>Kleuren</value></data>
   <data name="App.ReducedMotion" xml:space="preserve"><value>Beweging beperken</value></data>
   <data name="App.ReducedMotionHint" xml:space="preserve"><value>De demo op Start speelt niet vanzelf af.</value></data>
@@ -754,23 +754,23 @@ U kunt × laten afsluiten via Instellingen → Toepassing.</value></data>
   <data name="Commands.Category.Drawing" xml:space="preserve"><value>Tekenen</value></data>
   <data name="Commands.Category.Settings" xml:space="preserve"><value>Instellingen openen</value></data>
   <data name="Commands.Category.Plugins" xml:space="preserve"><value>Plug-ins</value></data>
-  <data name="Commands.AppOpen" xml:space="preserve"><value>Backpack openen</value></data>
+  <data name="Commands.AppOpen" xml:space="preserve"><value>Space.tools openen</value></data>
   <data name="Commands.ProfileNext" xml:space="preserve"><value>Volgend profiel laden</value></data>
   <data name="Commands.Drawing" xml:space="preserve"><value>Tekenen</value></data>
   <data name="Commands.MarkersReset" xml:space="preserve"><value>Nummering herstellen</value></data>
   <data name="Commands.Scope.Global" xml:space="preserve"><value>algemeen</value></data>
-  <data name="Commands.Scope.Local" xml:space="preserve"><value>in Backpack-vensters</value></data>
+  <data name="Commands.Scope.Local" xml:space="preserve"><value>in Space.tools-vensters</value></data>
   <data name="Commands.Scope.Tool" xml:space="preserve"><value>alleen binnen het hulpmiddel</value></data>
   <data name="Commands.LocalOnly" xml:space="preserve"><value>vast</value></data>
   <data name="Commands.Rules.Title" xml:space="preserve"><value>Regels</value></data>
   <data name="Commands.Rules" xml:space="preserve"><value>Algemene sneltoetsen hebben Ctrl, Alt of Win nodig. Sneltoetsen van hulpmiddelen werken alleen terwijl het hulpmiddel actief is (daar zijn F2–F24 los toegestaan). Een toets ingedrukt houden herhaalt geen opdracht; een sneltoets slaat nooit een bevestiging over.</value></data>
   <data name="Plugins.BuiltIn.Title" xml:space="preserve"><value>Ingebouwde hulpmiddelen</value></data>
-  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>Toetsen en de muis bij de aanwijzer horen bij Backpack; al het andere is een plug-in.</value></data>
+  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>Toetsen en de muis bij de aanwijzer horen bij Space.tools; al het andere is een plug-in.</value></data>
   <data name="Plugins.On" xml:space="preserve"><value>aan</value></data>
   <data name="Plugins.Off" xml:space="preserve"><value>uit</value></data>
   <data name="Plugins.External.Title" xml:space="preserve"><value>Externe plug-ins</value></data>
   <data name="Plugins.External.Hint" xml:space="preserve"><value>De ster toont een plug-in in het zijmenu. Hij schakelt de plug-in niet in en verwijdert hem niet.</value></data>
-  <data name="Plugins.TrustNote" xml:space="preserve"><value>Een plug-in is een programma dat met uw gebruikersrechten in een eigen proces draait. Backpack beperkt wat het aan de plug-in doorgeeft (geen verborgen invoer, geen veldinhoud, geen scherm), maar kan u niet beschermen tegen schadelijke code. Schakel alleen plug-ins in uit een bron die u vertrouwt.</value></data>
+  <data name="Plugins.TrustNote" xml:space="preserve"><value>Een plug-in is een programma dat met uw gebruikersrechten in een eigen proces draait. Space.tools beperkt wat het aan de plug-in doorgeeft (geen verborgen invoer, geen veldinhoud, geen scherm), maar kan u niet beschermen tegen schadelijke code. Schakel alleen plug-ins in uit een bron die u vertrouwt.</value></data>
   <data name="Plugins.SafeMode" xml:space="preserve"><value>Veilige start: plug-ins worden in deze sessie niet gestart (--no-plugins).</value></data>
   <data name="Plugins.Favorite" xml:space="preserve"><value>In het menu</value></data>
   <data name="Plugins.Details" xml:space="preserve"><value>Details</value></data>
@@ -779,12 +779,12 @@ U kunt × laten afsluiten via Instellingen → Toepassing.</value></data>
   <data name="Plugins.Remove" xml:space="preserve"><value>Verwijderen</value></data>
   <data name="Plugins.Update" xml:space="preserve"><value>Bijwerken vanuit een bestand</value></data>
   <data name="Plugins.Import" xml:space="preserve"><value>Een plug-in importeren</value></data>
-  <data name="Plugins.FileFilter" xml:space="preserve"><value>Backpack-plug-in</value></data>
+  <data name="Plugins.FileFilter" xml:space="preserve"><value>Space.tools-plug-in</value></data>
   <data name="Plugins.Imported" xml:space="preserve"><value>‘{0}’ is geïnstalleerd en uitgeschakeld. Open het om de details te bekijken en het in te schakelen.</value></data>
   <data name="Plugins.Updated" xml:space="preserve"><value>‘{0}’ is bijgewerkt van {1} naar {2} en blijft uitgeschakeld tot u het weer inschakelt.</value></data>
   <data name="Plugins.ImportFailed" xml:space="preserve"><value>Het pakket is niet geïnstalleerd:</value></data>
   <data name="Plugins.Trust.Title" xml:space="preserve"><value>Een plug-in inschakelen</value></data>
-  <data name="Plugins.Trust.Message" xml:space="preserve"><value>‘{0}’ van {1} is een programma. Het draait in een eigen proces met uw gebruikersrechten. Backpack kan u niet beschermen tegen schadelijke code in een plug-in. Schakel het alleen in als u de bron vertrouwt.</value></data>
+  <data name="Plugins.Trust.Message" xml:space="preserve"><value>‘{0}’ van {1} is een programma. Het draait in een eigen proces met uw gebruikersrechten. Space.tools kan u niet beschermen tegen schadelijke code in een plug-in. Schakel het alleen in als u de bron vertrouwt.</value></data>
   <data name="Plugins.Trust.Yes" xml:space="preserve"><value>Ik vertrouw het, inschakelen</value></data>
   <data name="Plugins.Remove.Title" xml:space="preserve"><value>Een plug-in verwijderen</value></data>
   <data name="Plugins.Remove.Message" xml:space="preserve"><value>‘{0}’ en de instellingen ervan verwijderen?</value></data>
@@ -826,7 +826,7 @@ U kunt × laten afsluiten via Instellingen → Toepassing.</value></data>
   <data name="App.More.Title" xml:space="preserve"><value>Meer in dit onderdeel</value></data>
   <data name="App.More.Hint" xml:space="preserve"><value>Deze pagina’s staan ook in het menu links, onder App-instellingen.</value></data>
   <data name="Material.Title" xml:space="preserve"><value>Venstermateriaal</value></data>
-  <data name="Material.Hint" xml:space="preserve"><value>Geldt voor elk Backpack-venster: het venster zelf, het zijpaneel, kaarten, menu’s en dialoogvensters. Tekst en bedieningselementen blijven altijd ondoorzichtig.</value></data>
+  <data name="Material.Hint" xml:space="preserve"><value>Geldt voor elk Space.tools-venster: het venster zelf, het zijpaneel, kaarten, menu’s en dialoogvensters. Tekst en bedieningselementen blijven altijd ondoorzichtig.</value></data>
   <data name="Material.Kind" xml:space="preserve"><value>Materiaal</value></data>
   <data name="Material.Opaque" xml:space="preserve"><value>Ondoorzichtig</value></data>
   <data name="Material.Mica" xml:space="preserve"><value>Mica</value></data>
@@ -839,7 +839,7 @@ U kunt × laten afsluiten via Instellingen → Toepassing.</value></data>
   <data name="Material.Active" xml:space="preserve"><value>Nu in gebruik: {0}.</value></data>
   <data name="Material.Fallback.NotSupported" xml:space="preserve"><value>Mica en Acryl vereisen Windows 11 versie 22H2 of nieuwer. Op deze computer wordt het ondoorzichtige uiterlijk gebruikt.</value></data>
   <data name="Material.Fallback.TransparencyOff" xml:space="preserve"><value>Transparantie-effecten staan uit in Windows (Persoonlijke instellingen → Kleuren). Het ondoorzichtige uiterlijk wordt gebruikt tot u ze inschakelt.</value></data>
-  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>Hoog contrast staat aan: Backpack gebruikt ondoorzichtige oppervlakken en geen gloed.</value></data>
+  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>Hoog contrast staat aan: Space.tools gebruikt ondoorzichtige oppervlakken en geen gloed.</value></data>
   <data name="Material.Note" xml:space="preserve"><value>Menu’s en knopinfo zijn aparte pop-upvensters; Windows geeft ze geen systeemmateriaal, dus ze gebruiken een dichte vulling.</value></data>
   <data name="Glow.Title" xml:space="preserve"><value>Accentgloed</value></data>
   <data name="Glow.Enable" xml:space="preserve"><value>Gloed van accentelementen</value></data>
@@ -848,7 +848,7 @@ U kunt × laten afsluiten via Instellingen → Toepassing.</value></data>
   <data name="Glow.Intensity" xml:space="preserve"><value>Sterkte van de gloed</value></data>
   <data name="Fonts.Ui.Title" xml:space="preserve"><value>Lettertype van koppen</value></data>
   <data name="Fonts.Ui" xml:space="preserve"><value>Koppen en programmanaam</value></data>
-  <data name="Fonts.UiHint" xml:space="preserve"><value>Koppen van pagina’s en kaarten en de naam ‘Backpack’. Alle andere tekst blijft voor de leesbaarheid in het standaardlettertype. Opgeslagen in het profiel.</value></data>
+  <data name="Fonts.UiHint" xml:space="preserve"><value>Koppen van pagina’s en kaarten en de naam ‘Space.tools’. Alle andere tekst blijft voor de leesbaarheid in het standaardlettertype. Opgeslagen in het profiel.</value></data>
   <data name="Fonts.UiNote" xml:space="preserve"><value>Beide lettertypen zijn ingebouwd en niet in Windows geïnstalleerd.</value></data>
   <data name="Fonts.Keycap.Title" xml:space="preserve"><value>Lettertype van toetsen</value></data>
   <data name="Fonts.Keycap" xml:space="preserve"><value>Lettertype van toetslabels</value></data>
@@ -936,7 +936,7 @@ U kunt × laten afsluiten via Instellingen → Toepassing.</value></data>
   <data name="Plugins.Command.Hold" xml:space="preserve"><value>Werkt zolang ingedrukt</value></data>
   <data name="Plugins.Command.Off" xml:space="preserve"><value>Beschikbaar nadat de plug-in is ingeschakeld.</value></data>
   <data name="Plugins.Bundled.Title" xml:space="preserve"><value>Niet-geïnstalleerde plug-ins van de maker</value></data>
-  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>Ze worden met Backpack meegeleverd. Een verwijderde plug-in wordt niet vanzelf weer toegevoegd; voeg hem hier toe. Instellingen en sneltoetsen van de vroegere ingebouwde hulpmiddelen worden overgenomen. Schakel daarna elk ervan in — Backpack vraagt u eerst uw vertrouwen te bevestigen.</value></data>
+  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>Ze worden met Space.tools meegeleverd. Een verwijderde plug-in wordt niet vanzelf weer toegevoegd; voeg hem hier toe. Instellingen en sneltoetsen van de vroegere ingebouwde hulpmiddelen worden overgenomen. Schakel daarna elk ervan in — Space.tools vraagt u eerst uw vertrouwen te bevestigen.</value></data>
   <data name="Plugins.Bundled.Import" xml:space="preserve"><value>Opnieuw toevoegen</value></data>
   <data name="Plugins.Bundled.Done" xml:space="preserve"><value>Toegevoegd: {0}. Schakel de plug-ins in op hun kaarten.</value></data>
   <data name="Draw.OpacityValue" xml:space="preserve"><value>Dekking: {0} %</value></data>
@@ -953,8 +953,8 @@ U kunt × laten afsluiten via Instellingen → Toepassing.</value></data>
   <data name="Labels.SizeHint" xml:space="preserve"><value>Aandeel van de standaardgrootte van het label.</value></data>
   <data name="Labels.OffsetX" xml:space="preserve"><value>Horizontale verschuiving</value></data>
   <data name="Labels.OffsetY" xml:space="preserve"><value>Verticale verschuiving</value></data>
-  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>vergrootglas getekend door Backpack (er wordt geen schermbeeld aan de plug-in doorgegeven)</value></data>
-  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>dimmen rond een gebied, getekend door Backpack</value></data>
+  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>vergrootglas getekend door Space.tools (er wordt geen schermbeeld aan de plug-in doorgegeven)</value></data>
+  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>dimmen rond een gebied, getekend door Space.tools</value></data>
   <data name="Labels.MainSize" xml:space="preserve"><value>Grootte van hoofdlabel</value></data>
   <data name="Labels.MainSizeHint" xml:space="preserve"><value>Aandeel van de standaardgrootte van het label; in de modus met twee labels is de hoofdletter iets kleiner.</value></data>
   <data name="Labels.OffsetHint" xml:space="preserve"><value>Vanaf het veilige punt in de gekozen hoek; positieve waarden verschuiven naar het midden van het toetsvlak.</value></data>
@@ -968,7 +968,7 @@ U kunt × laten afsluiten via Instellingen → Toepassing.</value></data>
   <data name="Surface.LiquidGlass" xml:space="preserve"><value>Liquid Glass</value></data>
   <data name="Surface.Neon" xml:space="preserve"><value>Backpack Neon</value></data>
   <data name="Surface.Standard.Hint" xml:space="preserve"><value>Rustige kaarten met zachte neutrale randen.</value></data>
-  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Glazen kaarten met een glans en lichte verlooprand. Dit is de Backpack-look, geen systeemeffect van Windows; met Mica of Acryl schijnt het materiaal door.</value></data>
+  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Glazen kaarten met een glans en lichte verlooprand. Dit is de Space.tools-look, geen systeemeffect van Windows; met Mica of Acryl schijnt het materiaal door.</value></data>
   <data name="Surface.Neon.Hint" xml:space="preserve"><value>De donkerste basis, dunne randen in de gloedkleur van het thema en een zachte gloed op actieve elementen. Kaarten blijven rustig, velden zijn duidelijker, de selectie is het felst. Tekst gloeit niet.</value></data>
   <data name="Surface.HighContrast" xml:space="preserve"><value>Hoog contrast staat aan: de standaardstijl wordt gebruikt tot het wordt uitgeschakeld.</value></data>
   <data name="Backdrop.Kind" xml:space="preserve"><value>Materiaal</value></data>
@@ -990,10 +990,10 @@ U kunt × laten afsluiten via Instellingen → Toepassing.</value></data>
   <data name="IndicatorStyle.Hint" xml:space="preserve"><value>Het uiterlijk dat de plug-in Indelingsindicator gebruikt wanneer het uiterlijk op ‘Indicatorstijl’ staat. Wanneer en waar hij verschijnt, stelt u in op de pagina van de plug-in.</value></data>
   <data name="App.Shot.Hint" xml:space="preserve"><value>Schermafbeeldingen die op het tekencanvas zijn gemaakt, worden hier opgeslagen.</value></data>
   <data name="Plugins.Creator" xml:space="preserve"><value>Van de maker</value></data>
-  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Meegeleverd met deze versie van Backpack: het geïnstalleerde pakket komt via de SHA-256-controlesom overeen met de leveringsindex. Dit is geen cryptografische handtekening van de uitgever.</value></data>
+  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Meegeleverd met deze versie van Space.tools: het geïnstalleerde pakket komt via de SHA-256-controlesom overeen met de leveringsindex. Dit is geen cryptografische handtekening van de uitgever.</value></data>
   <data name="Note.ToolsArePlugins" xml:space="preserve"><value>Tekenen en de indelingsindicator zijn nu plug-ins: {0}. Uw instellingen en sneltoetsen zijn overgenomen. Ze blijven uit tot u ze inschakelt bij Plug-ins.</value></data>
-  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>tekencanvas getekend door Backpack (de plug-in krijgt geen tekeningen en geen schermbeelden)</value></data>
-  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>indicator boven het scherm getekend door Backpack</value></data>
+  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>tekencanvas getekend door Space.tools (de plug-in krijgt geen tekeningen en geen schermbeelden)</value></data>
+  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>indicator boven het scherm getekend door Space.tools</value></data>
   <data name="Plugins.Cap.input.layout" xml:space="preserve"><value>wijzigingen van de toetsenbordindeling (geen toetsaanslagen)</value></data>
   <data name="Plugins.Display.Title" xml:space="preserve"><value>Weergave</value></data>
   <data name="Plugins.Symbol" xml:space="preserve"><value>Pictogram</value></data>
@@ -1025,5 +1025,5 @@ U kunt × laten afsluiten via Instellingen → Toepassing.</value></data>
   <data name="Snapshot.Button.Replace" xml:space="preserve"><value>Vervangen: nieuw gebied vastleggen</value></data>
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Verbergen (de afbeelding blijft in het geheugen)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Afbeelding wissen</value></data>
-  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>door Backpack getekende afbeelding van een schermgebied (de plug-in krijgt geen beeld)</value></data>
+  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>door Space.tools getekende afbeelding van een schermgebied (de plug-in krijgt geen beeld)</value></data>
 </root>

@@ -7,14 +7,14 @@
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <data name="About.Author" xml:space="preserve"><value>Δημιουργός</value></data>
   <data name="About.AutoCheck" xml:space="preserve"><value>Αυτόματος έλεγχος</value></data>
-  <data name="About.AutoCheckHint" xml:space="preserve"><value>Μία φορά την ημέρα όσο εκτελείται το Backpack. Μόνο ένα αίτημα στο GitHub· οι ρυθμίσεις και ό,τι πληκτρολογείτε δεν αποστέλλονται ποτέ.</value></data>
+  <data name="About.AutoCheckHint" xml:space="preserve"><value>Μία φορά την ημέρα όσο εκτελείται το Space.tools. Μόνο ένα αίτημα στο GitHub· οι ρυθμίσεις και ό,τι πληκτρολογείτε δεν αποστέλλονται ποτέ.</value></data>
   <data name="About.Channel" xml:space="preserve"><value>Κανάλι</value></data>
   <data name="About.ChannelHint" xml:space="preserve"><value>Το Σταθερό δεν προσφέρει ποτέ προεκδόσεις.</value></data>
   <data name="About.Check" xml:space="preserve"><value>Έλεγχος</value></data>
   <data name="About.Checking" xml:space="preserve"><value>Έλεγχος…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Έλεγχος τώρα</value></data>
   <data name="About.License" xml:space="preserve"><value>Άδεια</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Πυρήνας του Backpack. Πλήρες κείμενο: το αρχείο LICENSE δίπλα στο πρόγραμμα και στο αποθετήριο κώδικα· η σημείωση πνευματικών δικαιωμάτων βρίσκεται στο NOTICE. Το SDK προσθέτων και τα πρόσθετα του δημιουργού έχουν ξεχωριστούς όρους (LICENSE-STATUS.md). Το κουμπί ανοίγει την επίσημη σελίδα.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Πυρήνας του Space.tools. Πλήρες κείμενο: το αρχείο LICENSE δίπλα στο πρόγραμμα και στο αποθετήριο κώδικα· η σημείωση πνευματικών δικαιωμάτων βρίσκεται στο NOTICE. Το SDK προσθέτων και τα πρόσθετα του δημιουργού έχουν ξεχωριστούς όρους (LICENSE-STATUS.md). Το κουμπί ανοίγει την επίσημη σελίδα.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>Ο δημιουργός δεν έχει επιλέξει ακόμη την άδεια του έργου.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>δεν έχει επιλεγεί ακόμη</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>δεν έχει ρυθμιστεί</value></data>
@@ -28,8 +28,8 @@
   <data name="About.ThirdParty" xml:space="preserve"><value>Στοιχεία τρίτων</value></data>
   <data name="About.ThirdPartyLine" xml:space="preserve"><value>{0} · {1}</value></data>
   <data name="About.ThirdPartyNote" xml:space="preserve"><value>Τα κείμενα των αδειών βρίσκονται στον φάκελο Licenses δίπλα στο πρόγραμμα.</value></data>
-  <data name="About.Title" xml:space="preserve"><value>Backpack</value></data>
-  <data name="About.UpdateNote" xml:space="preserve"><value>Το Backpack δεν κατεβάζει ούτε εκτελεί ποτέ ενημερώσεις μόνο του: η σελίδα λήψης ανοίγει στο πρόγραμμα περιήγησης.</value></data>
+  <data name="About.Title" xml:space="preserve"><value>Space.tools (Backpack)</value></data>
+  <data name="About.UpdateNote" xml:space="preserve"><value>Το Space.tools δεν κατεβάζει ούτε εκτελεί ποτέ ενημερώσεις μόνο του: η σελίδα λήψης ανοίγει στο πρόγραμμα περιήγησης.</value></data>
   <data name="About.Updates" xml:space="preserve"><value>Ενημερώσεις</value></data>
   <data name="About.UpdateSource" xml:space="preserve"><value>Πηγή εκδόσεων</value></data>
   <data name="About.UpdateSourceNone" xml:space="preserve"><value>Σε αυτή την έκδοση δεν έχει οριστεί αποθετήριο με εκδόσεις, γι’ αυτό δεν μπορεί να γίνει έλεγχος ενημερώσεων.</value></data>
@@ -53,7 +53,7 @@
   <data name="App.Language.Title" xml:space="preserve"><value>Γλώσσα</value></data>
   <data name="App.Theme" xml:space="preserve"><value>Φωτεινό ή σκοτεινό</value></data>
   <data name="App.Theme.Dark" xml:space="preserve"><value>Σκοτεινό</value></data>
-  <data name="App.Theme.Hint" xml:space="preserve"><value>Φωτεινά ή σκοτεινά παράθυρα του Backpack. Τα πλήκτρα, η ένδειξη και το ποντίκι κρατούν τα δικά τους χρώματα.</value></data>
+  <data name="App.Theme.Hint" xml:space="preserve"><value>Φωτεινά ή σκοτεινά παράθυρα του Space.tools. Τα πλήκτρα, η ένδειξη και το ποντίκι κρατούν τα δικά τους χρώματα.</value></data>
   <data name="App.Theme.Light" xml:space="preserve"><value>Φωτεινό</value></data>
   <data name="App.Theme.System" xml:space="preserve"><value>Συστήματος</value></data>
   <data name="App.Tray.Close" xml:space="preserve"><value>Κλείσιμο του κύριου παραθύρου</value></data>
@@ -64,7 +64,7 @@
   <data name="App.Tray.Note" xml:space="preserve"><value>Τα Windows αποφασίζουν αν το εικονίδιο είναι στη γραμμή εργασιών ή κάτω από το βέλος ^.</value></data>
   <data name="App.Autostart.Title" xml:space="preserve"><value>Εκκίνηση</value></data>
   <data name="App.Autostart" xml:space="preserve"><value>Εκκίνηση μαζί με τα Windows</value></data>
-  <data name="App.Autostart.Hint" xml:space="preserve"><value>Το Backpack ξεκινά στην περιοχή ειδοποιήσεων όταν συνδέεστε στα Windows. Δεν χρειάζονται δικαιώματα διαχειριστή.</value></data>
+  <data name="App.Autostart.Hint" xml:space="preserve"><value>Το Space.tools ξεκινά στην περιοχή ειδοποιήσεων όταν συνδέεστε στα Windows. Δεν χρειάζονται δικαιώματα διαχειριστή.</value></data>
   <data name="App.Autostart.OtherCopy" xml:space="preserve"><value>Η αυτόματη εκκίνηση έχει οριστεί για άλλο αντίγραφο: {0}. Ενεργοποιήστε τη για να ξεκινά αυτό το αντίγραφο.</value></data>
   <data name="App.Autostart.Missing" xml:space="preserve"><value>Η αυτόματη εκκίνηση δείχνει σε αρχείο που δεν υπάρχει πια: {0}. Ενεργοποιήστε τη για να ξεκινά αυτό το αντίγραφο.</value></data>
   <data name="App.Autostart.Disabled" xml:space="preserve"><value>Απενεργοποιήθηκε στη λίστα εφαρμογών εκκίνησης των Windows. Ενεργοποιήστε τη εδώ για να επιτραπεί ξανά.</value></data>
@@ -143,7 +143,7 @@
   <data name="Demo.TrailFade.Title" xml:space="preserve"><value>Ίχνος που σβήνει</value></data>
   <data name="Demo.TrailNone.Text" xml:space="preserve"><value>Κάθε νέο γράμμα αντικαθιστά το προηγούμενο· στην οθόνη είναι μόνο το τρέχον πλήκτρο.</value></data>
   <data name="Demo.TrailNone.Title" xml:space="preserve"><value>Ήρεμη πληκτρολόγηση</value></data>
-  <data name="Demo.WindowTitle" xml:space="preserve"><value>Backpack — παράδειγμα</value></data>
+  <data name="Demo.WindowTitle" xml:space="preserve"><value>Space.tools — παράδειγμα</value></data>
   <data name="Diag.BuildError" xml:space="preserve"><value>Δεν ήταν δυνατή η δημιουργία διαγνωστικών: {0}</value></data>
   <data name="Diag.Checklist" xml:space="preserve"><value>1. Η επικάλυψη στο κάτω μέρος της οθόνης δεν παίρνει την εστίαση: πληκτρολογήστε στο Σημειωματάριο — ο δρομέας μένει στο Σημειωματάριο.
 2. Κάντε κλικ σε ένα πλήκτρο της επικάλυψης — το κλικ φτάνει στο παράθυρο από κάτω.
@@ -183,7 +183,7 @@
   <data name="Diag.Layout.NotStarted" xml:space="preserve"><value>δεν ξεκίνησε</value></data>
   <data name="Diag.Layout.Off" xml:space="preserve"><value>ανενεργό</value></data>
   <data name="Diag.Layout.Polling" xml:space="preserve"><value>παρακολουθείται</value></data>
-  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   ερωτήματα {0}: χωρίς παράθυρο {1}, χωρίς HKL {2}, παράθυρα Backpack {3}· σημεία αναφοράς {4}· εμφανίστηκε σε παράθυρο {5}, κατά την αλλαγή {6}, κρυφό λόγω ρύθμισης {7}</value></data>
+  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   ερωτήματα {0}: χωρίς παράθυρο {1}, χωρίς HKL {2}, παράθυρα Space.tools {3}· σημεία αναφοράς {4}· εμφανίστηκε σε παράθυρο {5}, κατά την αλλαγή {6}, κρυφό λόγω ρύθμισης {7}</value></data>
   <data name="Diag.Layout.Source" xml:space="preserve"><value>   Πηγή HKL: νήμα του παραθύρου με εστίαση {0}, ενεργό παράθυρο {1}, κάτοχος παραθύρου {2}· νήμα εστίασης ≠ νήμα παραθύρου: {3}· HKL εστίασης ≠ HKL κατόχου: {4}</value></data>
   <data name="Diag.ModeFromSettings" xml:space="preserve"><value>Λειτουργία: {0}, κύρια πηγή: {1}, παραμονή: {2} ms (από τις ρυθμίσεις)</value></data>
   <data name="Diag.ModeOverride" xml:space="preserve"><value>Λειτουργία: {0}, κύρια πηγή: {1}, παραμονή: {2} ms (--linger-ms)</value></data>
@@ -212,7 +212,7 @@
   <data name="Diag.UpToUs" xml:space="preserve"><value>≤{0} µs</value></data>
   <data name="Diag.Us" xml:space="preserve"><value>{0} µs</value></data>
   <data name="Diag.Visible" xml:space="preserve"><value>ορατή</value></data>
-  <data name="Diag.WindowTitle" xml:space="preserve"><value>Backpack — διαγνωστικά</value></data>
+  <data name="Diag.WindowTitle" xml:space="preserve"><value>Space.tools — διαγνωστικά</value></data>
   <data name="Dialog.Cancel" xml:space="preserve"><value>Ακύρωση</value></data>
   <data name="Dialog.Ok" xml:space="preserve"><value>OK</value></data>
   <data name="Draw.Clear" xml:space="preserve"><value>Εκκαθάριση όλων</value></data>
@@ -299,7 +299,7 @@
   <data name="Help.ImageZoomHint" xml:space="preserve"><value>Κάντε κλικ για μεγέθυνση</value></data>
   <data name="Help.NothingFound" xml:space="preserve"><value>Δεν βρέθηκε τίποτα</value></data>
   <data name="Help.Search" xml:space="preserve"><value>Αναζήτηση στη βοήθεια</value></data>
-  <data name="Help.WindowTitle" xml:space="preserve"><value>Βοήθεια Backpack — {0}</value></data>
+  <data name="Help.WindowTitle" xml:space="preserve"><value>Βοήθεια Space.tools — {0}</value></data>
   <data name="Help.ZoomIn" xml:space="preserve"><value>Μεγαλύτερο κείμενο</value></data>
   <data name="Help.ZoomOut" xml:space="preserve"><value>Μικρότερο κείμενο</value></data>
   <data name="HelpSection.Diag.Title" xml:space="preserve"><value>Έλεγχοι</value></data>
@@ -348,7 +348,7 @@
   <data name="Hotkeys.Hide.Title" xml:space="preserve"><value>Τι κρύβει η «απόκρυψη προβολής»</value></data>
   <data name="Hotkeys.Hint" xml:space="preserve"><value>Ρυθμίσεις αυτού του υπολογιστή: η εισαγωγή προφίλ δεν τις αλλάζει. Κάντε κλικ σε ένα πεδίο και πατήστε τον συνδυασμό.</value></data>
   <data name="Hotkeys.Lens" xml:space="preserve"><value>Ζωντανός μεγεθυντικός φακός</value></data>
-  <data name="Hotkeys.Note" xml:space="preserve"><value>Το F1 μένει τοπικό στα παράθυρα του Backpack. Μια καθολική συντόμευση πιάνει μόνο τον δικό της συνδυασμό· άλλη είσοδος δεν μπλοκάρεται. Το κράτημα των πλήκτρων δεν επαναλαμβάνει την ενέργεια.</value></data>
+  <data name="Hotkeys.Note" xml:space="preserve"><value>Το F1 μένει τοπικό στα παράθυρα του Space.tools. Μια καθολική συντόμευση πιάνει μόνο τον δικό της συνδυασμό· άλλη είσοδος δεν μπλοκάρεται. Το κράτημα των πλήκτρων δεν επαναλαμβάνει την ενέργεια.</value></data>
   <data name="Hotkeys.NotSet" xml:space="preserve"><value>δεν έχει οριστεί</value></data>
   <data name="Hotkeys.PressKeys" xml:space="preserve"><value>Πατήστε έναν συνδυασμό…</value></data>
   <data name="Hotkeys.Radial" xml:space="preserve"><value>Κυκλικό μενού (σε λειτουργία σχεδίασης)</value></data>
@@ -356,7 +356,7 @@
   <data name="Hotkeys.Screenshot" xml:space="preserve"><value>Στιγμιότυπο οθόνης (σε λειτουργία σχεδίασης)</value></data>
   <data name="Hotkeys.ScreenshotNote" xml:space="preserve"><value>Το πλήκτρο στιγμιότυπου λειτουργεί μόνο σε λειτουργία σχεδίασης, γι’ αυτό επιτρέπεται ένα μεμονωμένο πλήκτρο όπως το F2.</value></data>
   <data name="Hotkeys.Status.Busy" xml:space="preserve"><value>Χρησιμοποιείται από άλλο πρόγραμμα. Επιλέξτε άλλον συνδυασμό.</value></data>
-  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Χρησιμοποιείται ήδη από άλλη ενέργεια του Backpack.</value></data>
+  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Χρησιμοποιείται ήδη από άλλη ενέργεια του Space.tools.</value></data>
   <data name="Hotkeys.Status.Failed" xml:space="preserve"><value>Τα Windows δεν καταχώρισαν τον συνδυασμό.</value></data>
   <data name="Hotkeys.Status.Invalid" xml:space="preserve"><value>Απαιτεί Ctrl, Alt ή Win και ένα άλλο πλήκτρο.</value></data>
   <data name="Hotkeys.Status.NotSet" xml:space="preserve"><value>Δεν έχει οριστεί.</value></data>
@@ -372,7 +372,7 @@
   <data name="Keys.Chords" xml:space="preserve"><value>Ένωση πλήκτρων</value></data>
   <data name="Keys.Chords.AnyHeld" xml:space="preserve"><value>Οποιαδήποτε πλήκτρα κρατιούνται μαζί</value></data>
   <data name="Keys.Chords.Hint" xml:space="preserve"><value>Ανεξάρτητο από το «Όλα τα πλήκτρα / Μόνο συνδυασμοί».</value></data>
-  <data name="Keys.Chords.Limits" xml:space="preserve"><value>Το Backpack δείχνει ό,τι αναφέρουν το πληκτρολόγιο και τα Windows. Ορισμένους συνδυασμούς τους πιάνουν πρώτα τα Windows ή άλλες εφαρμογές, και ορισμένα πληκτρολόγια δεν μπορούν να τους αναφέρουν.</value></data>
+  <data name="Keys.Chords.Limits" xml:space="preserve"><value>Το Space.tools δείχνει ό,τι αναφέρουν το πληκτρολόγιο και τα Windows. Ορισμένους συνδυασμούς τους πιάνουν πρώτα τα Windows ή άλλες εφαρμογές, και ορισμένα πληκτρολόγια δεν μπορούν να τους αναφέρουν.</value></data>
   <data name="Keys.Chords.Modifiers" xml:space="preserve"><value>Με Ctrl, Alt, Shift, Win</value></data>
   <data name="Keys.Chords.Note" xml:space="preserve"><value>Τα πλήκτρα σχηματίζουν ομάδα μόνο όταν πράγματι κρατιούνται μαζί περισσότερο από το κατώφλι· τα επικαλυπτόμενα πατήματα στη γρήγορη πληκτρολόγηση μένουν χωριστά.</value></data>
   <data name="Keys.Chords.Title" xml:space="preserve"><value>Τι σχηματίζει συνδυασμό</value></data>
@@ -456,7 +456,7 @@
   <data name="Mouse.SideButtons" xml:space="preserve"><value>Πλαϊνά κουμπιά</value></data>
   <data name="Mouse.SideButtons.Hidden" xml:space="preserve"><value>Κρυφά</value></data>
   <data name="Mouse.SideButtons.Left" xml:space="preserve"><value>Αριστερά</value></data>
-  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Εμφανίζονται: X1 (πίσω) και X2 (εμπρός). Κουμπιά που έχει αντιστοιχίσει εκ νέου το πρόγραμμα οδήγησης του ποντικιού δεν φτάνουν στο Backpack ως ξεχωριστά κουμπιά.</value></data>
+  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Εμφανίζονται: X1 (πίσω) και X2 (εμπρός). Κουμπιά που έχει αντιστοιχίσει εκ νέου το πρόγραμμα οδήγησης του ποντικιού δεν φτάνουν στο Space.tools ως ξεχωριστά κουμπιά.</value></data>
   <data name="Mouse.SideButtons.One" xml:space="preserve"><value>Ένα</value></data>
   <data name="Mouse.SideButtons.Right" xml:space="preserve"><value>Δεξιά</value></data>
   <data name="Mouse.SideButtons.Side" xml:space="preserve"><value>Πλευρά</value></data>
@@ -481,7 +481,7 @@
   <data name="Outcome.Baseline" xml:space="preserve"><value>η αρχική τιμή απομνημονεύτηκε</value></data>
   <data name="Outcome.NoForeground" xml:space="preserve"><value>κανένα ενεργό παράθυρο</value></data>
   <data name="Outcome.NotStarted" xml:space="preserve"><value>κανένα ακόμη</value></data>
-  <data name="Outcome.OwnWindow" xml:space="preserve"><value>παράθυρο του Backpack (δεν μετράει)</value></data>
+  <data name="Outcome.OwnWindow" xml:space="preserve"><value>παράθυρο του Space.tools (δεν μετράει)</value></data>
   <data name="Outcome.ShownInWindow" xml:space="preserve"><value>εμφανίστηκε: αλλαγή στο παράθυρο</value></data>
   <data name="Outcome.ShownWindowSwitch" xml:space="preserve"><value>εμφανίστηκε: μετάβαση σε παράθυρο με άλλη γλώσσα</value></data>
   <data name="Outcome.SuppressedWindowSwitch" xml:space="preserve"><value>δεν εμφανίστηκε: εναλλαγή μεταξύ παραθύρων (ανενεργό στις ρυθμίσεις)</value></data>
@@ -504,7 +504,7 @@
   <data name="Profile.Error.Name" xml:space="preserve"><value>Το όνομα προφίλ λείπει ή υπερβαίνει τους 64 χαρακτήρες.</value></data>
   <data name="Profile.Error.Newer" xml:space="preserve"><value>Το προφίλ δημιουργήθηκε από νεότερη έκδοση (μορφή {0}).</value></data>
   <data name="Profile.Error.NoSettings" xml:space="preserve"><value>Το προφίλ δεν έχει ενότητα ρυθμίσεων.</value></data>
-  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Αυτό δεν είναι αρχείο προφίλ του Backpack.</value></data>
+  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Αυτό δεν είναι αρχείο προφίλ του Space.tools.</value></data>
   <data name="Profile.Error.NoVersion" xml:space="preserve"><value>Λείπει η έκδοση μορφής του προφίλ.</value></data>
   <data name="Profile.Error.ReadFailed" xml:space="preserve"><value>Το αρχείο προφίλ δεν διαβάστηκε ({0}).</value></data>
   <data name="Profile.Error.Styles" xml:space="preserve"><value>Η λίστα «styles» είναι κατεστραμμένη ή πολύ μεγάλη (έως 16 στιλ).</value></data>
@@ -523,8 +523,8 @@
   <data name="Profiles.Duplicate" xml:space="preserve"><value>Διπλότυπο</value></data>
   <data name="Profiles.Error.Name" xml:space="preserve"><value>Εισαγάγετε όνομα 1–64 χαρακτήρων.</value></data>
   <data name="Profiles.Export" xml:space="preserve"><value>Εξαγωγή…</value></data>
-  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>Οι διάλογοι αρχείων των Windows ακολουθούν το θέμα και τη γλώσσα των Windows, όχι τις ρυθμίσεις του Backpack.</value></data>
-  <data name="Profiles.FileFilter" xml:space="preserve"><value>Προφίλ Backpack</value></data>
+  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>Οι διάλογοι αρχείων των Windows ακολουθούν το θέμα και τη γλώσσα των Windows, όχι τις ρυθμίσεις του Space.tools.</value></data>
+  <data name="Profiles.FileFilter" xml:space="preserve"><value>Προφίλ Space.tools</value></data>
   <data name="Profiles.Import" xml:space="preserve"><value>Εισαγωγή…</value></data>
   <data name="Profiles.Imported.Later" xml:space="preserve"><value>Αργότερα</value></data>
   <data name="Profiles.Imported.Message" xml:space="preserve"><value>Το προφίλ «{0}» προστέθηκε στη λίστα. Φόρτωση τώρα;</value></data>
@@ -569,7 +569,7 @@
   <data name="Settings.Problem.Enum" xml:space="preserve"><value>{0}: το «{1}» δεν είναι ένα από τα {2}· χρησιμοποιείται η προεπιλογή.</value></data>
   <data name="Settings.Problem.Integer" xml:space="preserve"><value>{0}: αναμένεται ακέραιος αριθμός· χρησιμοποιείται {1}.</value></data>
   <data name="Settings.Problem.Newer" xml:space="preserve"><value>Οι ρυθμίσεις αποθηκεύτηκαν από νεότερη έκδοση (μορφή {0})· χρησιμοποιούνται οι προεπιλεγμένες ρυθμίσεις και το αρχείο δεν αντικαθίσταται.</value></data>
-  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>Το αρχείο δεν είναι αρχείο ρυθμίσεων του Backpack· χρησιμοποιούνται οι προεπιλεγμένες ρυθμίσεις.</value></data>
+  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>Το αρχείο δεν είναι αρχείο ρυθμίσεων του Space.tools· χρησιμοποιούνται οι προεπιλεγμένες ρυθμίσεις.</value></data>
   <data name="Settings.Problem.NotObject" xml:space="preserve"><value>Το αρχείο ρυθμίσεων δεν περιέχει αντικείμενο JSON· χρησιμοποιούνται οι προεπιλεγμένες ρυθμίσεις.</value></data>
   <data name="Settings.Problem.NotSection" xml:space="preserve"><value>Το «{0}» πρέπει να είναι αντικείμενο· χρησιμοποιούνται οι προεπιλογές του.</value></data>
   <data name="Settings.Problem.NoVersion" xml:space="preserve"><value>Λείπει η έκδοση μορφής των ρυθμίσεων· χρησιμοποιούνται οι προεπιλεγμένες ρυθμίσεις.</value></data>
@@ -582,13 +582,13 @@
   <data name="Settings.Problem.Unsupported" xml:space="preserve"><value>Μη υποστηριζόμενη έκδοση μορφής ρυθμίσεων: {0}· χρησιμοποιούνται οι προεπιλεγμένες ρυθμίσεις.</value></data>
   <data name="Settings.ResetSection" xml:space="preserve"><value>Επαναφορά ενότητας</value></data>
   <data name="Settings.ToTray" xml:space="preserve"><value>Ελαχιστοποίηση στην περιοχή ειδοποιήσεων</value></data>
-  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Κρύβει όλα τα παράθυρα του Backpack· η προβολή συνεχίζει να λειτουργεί. Επαναφέρετέ τα από το εικονίδιο στην περιοχή ειδοποιήσεων.</value></data>
-  <data name="Settings.WindowTitle" xml:space="preserve"><value>Backpack</value></data>
+  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Κρύβει όλα τα παράθυρα του Space.tools· η προβολή συνεχίζει να λειτουργεί. Επαναφέρετέ τα από το εικονίδιο στην περιοχή ειδοποιήσεων.</value></data>
+  <data name="Settings.WindowTitle" xml:space="preserve"><value>Space.tools</value></data>
   <data name="Style.Error.Id" xml:space="preserve"><value>Το αναγνωριστικό στιλ δεν είναι έγκυρο.</value></data>
   <data name="Style.Error.Kind" xml:space="preserve"><value>Άγνωστο είδος στιλ (αναμένεται keycap, indicator ή mouse).</value></data>
-  <data name="Style.Error.Newer" xml:space="preserve"><value>Το στιλ δημιουργήθηκε από νεότερο Backpack (μορφή {0}). Ενημερώστε το Backpack για να το χρησιμοποιήσετε.</value></data>
+  <data name="Style.Error.Newer" xml:space="preserve"><value>Το στιλ δημιουργήθηκε από νεότερο Space.tools (μορφή {0}). Ενημερώστε το Space.tools για να το χρησιμοποιήσετε.</value></data>
   <data name="Style.Error.NoLook" xml:space="preserve"><value>Το στιλ δεν έχει ενότητα «look».</value></data>
-  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Αυτό δεν είναι αρχείο στιλ του Backpack.</value></data>
+  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Αυτό δεν είναι αρχείο στιλ του Space.tools.</value></data>
   <data name="Style.Error.TooLarge" xml:space="preserve"><value>Το αρχείο στιλ είναι πολύ μεγάλο (πάνω από 64 KB).</value></data>
   <data name="Style.ImportedName" xml:space="preserve"><value>{0} (εισαγόμενο)</value></data>
   <data name="Style.IndicatorAccent" xml:space="preserve"><value>Έμφαση</value></data>
@@ -621,7 +621,7 @@
   <data name="Styles.Delete.Message" xml:space="preserve"><value>Διαγραφή του στιλ «{0}»; Τα προφίλ που το χρησιμοποιούν κρατούν την εμφάνισή τους: οι παράμετροι αποθηκεύονται στο προφίλ.</value></data>
   <data name="Styles.Delete.Title" xml:space="preserve"><value>Διαγραφή στιλ</value></data>
   <data name="Styles.Duplicate" xml:space="preserve"><value>Διπλότυπο</value></data>
-  <data name="Styles.FileFilter" xml:space="preserve"><value>Στιλ Backpack</value></data>
+  <data name="Styles.FileFilter" xml:space="preserve"><value>Στιλ Space.tools</value></data>
   <data name="Styles.FolderFailed" xml:space="preserve"><value>Δεν ήταν δυνατό να ανοίξει ο φάκελος {0}.</value></data>
   <data name="Styles.Imported.Added" xml:space="preserve"><value>Το στιλ «{0}» προστέθηκε στον κατάλογο.</value></data>
   <data name="Styles.Imported.OtherKind" xml:space="preserve"><value>Το στιλ «{0}» προστέθηκε στον κατάλογο άλλου στοιχείου (πλήκτρα, ένδειξη ή ποντίκι).</value></data>
@@ -650,28 +650,28 @@
   <data name="Styles.Status.Modified" xml:space="preserve"><value>Βασισμένο στο {0} • τροποποιημένο. Αποθηκεύστε το ως δικό σας στιλ ή επαναφέρετε το αρχικό.</value></data>
   <data name="Styles.Status.Selected" xml:space="preserve"><value>Επιλεγμένο: {0}.</value></data>
   <data name="Tray.CombosOnly" xml:space="preserve"><value>Μόνο συνδυασμοί</value></data>
-  <data name="Tray.Exit" xml:space="preserve"><value>Έξοδος από το Backpack</value></data>
+  <data name="Tray.Exit" xml:space="preserve"><value>Έξοδος από το Space.tools</value></data>
   <data name="Tray.FirstHide.Exit" xml:space="preserve"><value>Έξοδος αντί γι’ αυτό</value></data>
   <data name="Tray.FirstHide.Message" xml:space="preserve"><value>Το παράθυρο είναι κρυφό· η προβολή συνεχίζει να λειτουργεί.
 
-Το εικονίδιο του Backpack βρίσκεται στην περιοχή ειδοποιήσεων της γραμμής εργασιών. Τα Windows μπορεί να το βάλουν στα κρυφά εικονίδια (βέλος ^).
+Το εικονίδιο του Space.tools βρίσκεται στην περιοχή ειδοποιήσεων της γραμμής εργασιών. Τα Windows μπορεί να το βάλουν στα κρυφά εικονίδια (βέλος ^).
 
-Κάντε κλικ στο εικονίδιο για να επαναφέρετε τα παράθυρα. Με δεξί κλικ έχετε γρήγορους διακόπτες και «Έξοδος από το Backpack».
+Κάντε κλικ στο εικονίδιο για να επαναφέρετε τα παράθυρα. Με δεξί κλικ έχετε γρήγορους διακόπτες και «Έξοδος από το Space.tools».
 
 Μπορείτε να ορίσετε το × να τερματίζει την εφαρμογή στις Ρυθμίσεις → Εφαρμογή.</value></data>
   <data name="Tray.FirstHide.Ok" xml:space="preserve"><value>Κατάλαβα</value></data>
-  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>Το Backpack συνεχίζει να εκτελείται</value></data>
+  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>Το Space.tools συνεχίζει να εκτελείται</value></data>
   <data name="Tray.Help" xml:space="preserve"><value>Βοήθεια</value></data>
   <data name="Tray.LayoutIndicator" xml:space="preserve"><value>Ένδειξη διάταξης</value></data>
   <data name="Tray.MouseCircle" xml:space="preserve"><value>Κύκλος κλικ στον δείκτη</value></data>
   <data name="Tray.MouseIcon" xml:space="preserve"><value>Εικονίδιο ποντικιού στον δείκτη</value></data>
   <data name="Tray.MouseInRow" xml:space="preserve"><value>Κουμπιά ποντικιού στη σειρά</value></data>
-  <data name="Tray.OpenSettings" xml:space="preserve"><value>Άνοιγμα Backpack</value></data>
+  <data name="Tray.OpenSettings" xml:space="preserve"><value>Άνοιγμα Space.tools</value></data>
   <data name="Tray.Profile" xml:space="preserve"><value>Προφίλ: {0}</value></data>
   <data name="Tray.ShowOverlay" xml:space="preserve"><value>Εμφάνιση προβολής</value></data>
-  <data name="Tray.ShowWindows" xml:space="preserve"><value>Εμφάνιση παραθύρων Backpack</value></data>
-  <data name="Tray.Tooltip" xml:space="preserve"><value>Backpack</value></data>
-  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Backpack — η προβολή είναι κρυφή</value></data>
+  <data name="Tray.ShowWindows" xml:space="preserve"><value>Εμφάνιση παραθύρων Space.tools</value></data>
+  <data name="Tray.Tooltip" xml:space="preserve"><value>Space.tools</value></data>
+  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Space.tools — η προβολή είναι κρυφή</value></data>
   <data name="Unit.Ms" xml:space="preserve"><value>ms</value></data>
   <data name="Unit.Sec" xml:space="preserve"><value>s</value></data>
   <data name="Update.Available" xml:space="preserve"><value>Η έκδοση {0} είναι διαθέσιμη.</value></data>
@@ -683,7 +683,7 @@
   <data name="Update.RateLimited" xml:space="preserve"><value>Το GitHub περιόρισε τον αριθμό αιτημάτων. Δοκιμάστε ξανά αργότερα.</value></data>
   <data name="Update.Timeout" xml:space="preserve"><value>Το GitHub δεν απάντησε εγκαίρως.</value></data>
   <data name="Update.UpToDate" xml:space="preserve"><value>Έχετε την πιο πρόσφατη έκδοση αυτού του καναλιού.</value></data>
-  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Το θέμα των παραθύρων είναι πλέον Backpack Emerald. Για επιστροφή στην προηγούμενη εμφάνιση: Ρυθμίσεις εφαρμογής → Θέμα χρωμάτων → Κλασικό.</value></data>
+  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Το θέμα των παραθύρων είναι πλέον Ζαφείρι. Για επιστροφή στην προηγούμενη εμφάνιση: Ρυθμίσεις εφαρμογής → Θέμα χρωμάτων → Κλασικό.</value></data>
   <data name="Note.PrivacyFailed" xml:space="preserve"><value>Το δυναμικό απόρρητο δεν μπόρεσε να παρακολουθήσει την εστίαση εισόδου ({0}, σφάλμα {1})· η εμφάνιση πλήκτρων μένει κρυφή όσο το απόρρητο είναι ενεργό.</value></data>
   <data name="Privacy.Status.Password" xml:space="preserve"><value>Προστατευμένο πεδίο</value></data>
   <data name="Privacy.Status.BlockedApp" xml:space="preserve"><value>Κρυφό για αυτή την εφαρμογή</value></data>
@@ -727,7 +727,7 @@
   <data name="Draw.Markers.Size" xml:space="preserve"><value>Μέγεθος σημαδιού</value></data>
   <data name="Draw.Markers.Note" xml:space="preserve"><value>Κάντε κλικ για να τοποθετήσετε τον επόμενο αριθμό, σύρετε για να τον μετακινήσετε. Η αναίρεση κρατά την αρίθμηση συνεπή.</value></data>
   <data name="App.Palette.Title" xml:space="preserve"><value>Θέμα χρωμάτων</value></data>
-  <data name="App.Palette.Hint" xml:space="preserve"><value>Χρώματα των παραθύρων του Backpack. Ανεξάρτητα από τη φωτεινή ή σκοτεινή λειτουργία και από τα στιλ των εργαλείων (πλήκτρα, πλαίσιο Εστίασης).</value></data>
+  <data name="App.Palette.Hint" xml:space="preserve"><value>Χρώματα των παραθύρων του Space.tools. Ανεξάρτητα από τη φωτεινή ή σκοτεινή λειτουργία και από τα στιλ των εργαλείων (πλήκτρα, πλαίσιο Εστίασης).</value></data>
   <data name="App.Palette" xml:space="preserve"><value>Χρώματα</value></data>
   <data name="App.ReducedMotion" xml:space="preserve"><value>Μείωση κίνησης</value></data>
   <data name="App.ReducedMotionHint" xml:space="preserve"><value>Η επίδειξη της Αρχικής δεν ξεκινά μόνη της.</value></data>
@@ -754,23 +754,23 @@
   <data name="Commands.Category.Drawing" xml:space="preserve"><value>Σχεδίαση</value></data>
   <data name="Commands.Category.Settings" xml:space="preserve"><value>Άνοιγμα ρυθμίσεων</value></data>
   <data name="Commands.Category.Plugins" xml:space="preserve"><value>Πρόσθετα</value></data>
-  <data name="Commands.AppOpen" xml:space="preserve"><value>Άνοιγμα Backpack</value></data>
+  <data name="Commands.AppOpen" xml:space="preserve"><value>Άνοιγμα Space.tools</value></data>
   <data name="Commands.ProfileNext" xml:space="preserve"><value>Φόρτωση του επόμενου προφίλ</value></data>
   <data name="Commands.Drawing" xml:space="preserve"><value>Σχεδίαση</value></data>
   <data name="Commands.MarkersReset" xml:space="preserve"><value>Επαναφορά αρίθμησης</value></data>
   <data name="Commands.Scope.Global" xml:space="preserve"><value>καθολική</value></data>
-  <data name="Commands.Scope.Local" xml:space="preserve"><value>στα παράθυρα του Backpack</value></data>
+  <data name="Commands.Scope.Local" xml:space="preserve"><value>στα παράθυρα του Space.tools</value></data>
   <data name="Commands.Scope.Tool" xml:space="preserve"><value>μόνο μέσα στο εργαλείο</value></data>
   <data name="Commands.LocalOnly" xml:space="preserve"><value>σταθερή</value></data>
   <data name="Commands.Rules.Title" xml:space="preserve"><value>Κανόνες</value></data>
   <data name="Commands.Rules" xml:space="preserve"><value>Οι καθολικές συντομεύσεις χρειάζονται Ctrl, Alt ή Win. Οι συντομεύσεις εργαλείων λειτουργούν μόνο όσο το εργαλείο είναι ενεργό (εκεί επιτρέπονται σκέτα τα F2–F24). Το κράτημα ενός πλήκτρου δεν επαναλαμβάνει εντολή· μια συντόμευση δεν παραλείπει ποτέ επιβεβαίωση.</value></data>
   <data name="Plugins.BuiltIn.Title" xml:space="preserve"><value>Ενσωματωμένα εργαλεία</value></data>
-  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>Τα πλήκτρα και το ποντίκι δίπλα στον δείκτη είναι μέρος του Backpack· όλα τα άλλα είναι πρόσθετα.</value></data>
+  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>Τα πλήκτρα και το ποντίκι δίπλα στον δείκτη είναι μέρος του Space.tools· όλα τα άλλα είναι πρόσθετα.</value></data>
   <data name="Plugins.On" xml:space="preserve"><value>ενεργό</value></data>
   <data name="Plugins.Off" xml:space="preserve"><value>ανενεργό</value></data>
   <data name="Plugins.External.Title" xml:space="preserve"><value>Εξωτερικά πρόσθετα</value></data>
   <data name="Plugins.External.Hint" xml:space="preserve"><value>Το αστέρι δείχνει ένα πρόσθετο στο πλαϊνό μενού. Δεν το ενεργοποιεί ούτε το αφαιρεί.</value></data>
-  <data name="Plugins.TrustNote" xml:space="preserve"><value>Ένα πρόσθετο είναι πρόγραμμα που εκτελείται με τα δικαιώματα χρήστη σας σε δική του διεργασία. Το Backpack περιορίζει τι του μεταβιβάζει (χωρίς κρυφή είσοδο, χωρίς περιεχόμενο πεδίων, χωρίς οθόνη), αλλά δεν μπορεί να σας προστατεύσει από κακόβουλο κώδικα. Ενεργοποιείτε μόνο πρόσθετα από πηγή που εμπιστεύεστε.</value></data>
+  <data name="Plugins.TrustNote" xml:space="preserve"><value>Ένα πρόσθετο είναι πρόγραμμα που εκτελείται με τα δικαιώματα χρήστη σας σε δική του διεργασία. Το Space.tools περιορίζει τι του μεταβιβάζει (χωρίς κρυφή είσοδο, χωρίς περιεχόμενο πεδίων, χωρίς οθόνη), αλλά δεν μπορεί να σας προστατεύσει από κακόβουλο κώδικα. Ενεργοποιείτε μόνο πρόσθετα από πηγή που εμπιστεύεστε.</value></data>
   <data name="Plugins.SafeMode" xml:space="preserve"><value>Ασφαλής εκκίνηση: τα πρόσθετα δεν ξεκινούν σε αυτή την περίοδο λειτουργίας (--no-plugins).</value></data>
   <data name="Plugins.Favorite" xml:space="preserve"><value>Στο μενού</value></data>
   <data name="Plugins.Details" xml:space="preserve"><value>Λεπτομέρειες</value></data>
@@ -779,12 +779,12 @@
   <data name="Plugins.Remove" xml:space="preserve"><value>Αφαίρεση</value></data>
   <data name="Plugins.Update" xml:space="preserve"><value>Ενημέρωση από αρχείο</value></data>
   <data name="Plugins.Import" xml:space="preserve"><value>Εισαγωγή προσθέτου</value></data>
-  <data name="Plugins.FileFilter" xml:space="preserve"><value>Πρόσθετο Backpack</value></data>
+  <data name="Plugins.FileFilter" xml:space="preserve"><value>Πρόσθετο Space.tools</value></data>
   <data name="Plugins.Imported" xml:space="preserve"><value>Το «{0}» εγκαταστάθηκε και είναι ανενεργό. Ανοίξτε το για να ελέγξετε τις λεπτομέρειες και να το ενεργοποιήσετε.</value></data>
   <data name="Plugins.Updated" xml:space="preserve"><value>Το «{0}» ενημερώθηκε από {1} σε {2} και μένει ανενεργό μέχρι να το ενεργοποιήσετε ξανά.</value></data>
   <data name="Plugins.ImportFailed" xml:space="preserve"><value>Το πακέτο δεν εγκαταστάθηκε:</value></data>
   <data name="Plugins.Trust.Title" xml:space="preserve"><value>Ενεργοποίηση προσθέτου</value></data>
-  <data name="Plugins.Trust.Message" xml:space="preserve"><value>Το «{0}» του {1} είναι πρόγραμμα. Θα εκτελείται σε δική του διεργασία με τα δικαιώματα χρήστη σας. Το Backpack δεν μπορεί να σας προστατεύσει από κακόβουλο κώδικα σε ένα πρόσθετο. Ενεργοποιήστε το μόνο αν εμπιστεύεστε την πηγή του.</value></data>
+  <data name="Plugins.Trust.Message" xml:space="preserve"><value>Το «{0}» του {1} είναι πρόγραμμα. Θα εκτελείται σε δική του διεργασία με τα δικαιώματα χρήστη σας. Το Space.tools δεν μπορεί να σας προστατεύσει από κακόβουλο κώδικα σε ένα πρόσθετο. Ενεργοποιήστε το μόνο αν εμπιστεύεστε την πηγή του.</value></data>
   <data name="Plugins.Trust.Yes" xml:space="preserve"><value>Το εμπιστεύομαι, ενεργοποίηση</value></data>
   <data name="Plugins.Remove.Title" xml:space="preserve"><value>Αφαίρεση προσθέτου</value></data>
   <data name="Plugins.Remove.Message" xml:space="preserve"><value>Αφαίρεση του «{0}» και των ρυθμίσεών του;</value></data>
@@ -826,7 +826,7 @@
   <data name="App.More.Title" xml:space="preserve"><value>Περισσότερα σε αυτή την ενότητα</value></data>
   <data name="App.More.Hint" xml:space="preserve"><value>Αυτές οι σελίδες υπάρχουν και στο μενού αριστερά, στις Ρυθμίσεις εφαρμογής.</value></data>
   <data name="Material.Title" xml:space="preserve"><value>Υλικό παραθύρων</value></data>
-  <data name="Material.Hint" xml:space="preserve"><value>Ισχύει για κάθε παράθυρο του Backpack: το ίδιο το παράθυρο, το πλαϊνό πλαίσιο, τις κάρτες, τα μενού και τους διαλόγους. Το κείμενο και τα στοιχεία ελέγχου μένουν πάντα αδιαφανή.</value></data>
+  <data name="Material.Hint" xml:space="preserve"><value>Ισχύει για κάθε παράθυρο του Space.tools: το ίδιο το παράθυρο, το πλαϊνό πλαίσιο, τις κάρτες, τα μενού και τους διαλόγους. Το κείμενο και τα στοιχεία ελέγχου μένουν πάντα αδιαφανή.</value></data>
   <data name="Material.Kind" xml:space="preserve"><value>Υλικό</value></data>
   <data name="Material.Opaque" xml:space="preserve"><value>Αδιαφανές</value></data>
   <data name="Material.Mica" xml:space="preserve"><value>Mica</value></data>
@@ -839,7 +839,7 @@
   <data name="Material.Active" xml:space="preserve"><value>Σε χρήση τώρα: {0}.</value></data>
   <data name="Material.Fallback.NotSupported" xml:space="preserve"><value>Τα Mica και Ακρυλικό απαιτούν Windows 11 έκδοση 22H2 ή νεότερη. Σε αυτόν τον υπολογιστή χρησιμοποιείται η αδιαφανής εμφάνιση.</value></data>
   <data name="Material.Fallback.TransparencyOff" xml:space="preserve"><value>Τα εφέ διαφάνειας είναι απενεργοποιημένα στα Windows (Εξατομίκευση → Χρώματα). Χρησιμοποιείται η αδιαφανής εμφάνιση μέχρι να τα ενεργοποιήσετε.</value></data>
-  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>Η υψηλή αντίθεση είναι ενεργή: το Backpack χρησιμοποιεί αδιαφανείς επιφάνειες χωρίς λάμψη.</value></data>
+  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>Η υψηλή αντίθεση είναι ενεργή: το Space.tools χρησιμοποιεί αδιαφανείς επιφάνειες χωρίς λάμψη.</value></data>
   <data name="Material.Note" xml:space="preserve"><value>Τα μενού και οι συμβουλές είναι ξεχωριστά αναδυόμενα παράθυρα· τα Windows δεν τους δίνουν το υλικό συστήματος, γι’ αυτό έχουν πυκνό γέμισμα.</value></data>
   <data name="Glow.Title" xml:space="preserve"><value>Λάμψη έμφασης</value></data>
   <data name="Glow.Enable" xml:space="preserve"><value>Λάμψη στοιχείων έμφασης</value></data>
@@ -848,7 +848,7 @@
   <data name="Glow.Intensity" xml:space="preserve"><value>Ένταση λάμψης</value></data>
   <data name="Fonts.Ui.Title" xml:space="preserve"><value>Γραμματοσειρά τίτλων</value></data>
   <data name="Fonts.Ui" xml:space="preserve"><value>Τίτλοι και όνομα προγράμματος</value></data>
-  <data name="Fonts.UiHint" xml:space="preserve"><value>Τίτλοι σελίδων και καρτών και το όνομα «Backpack». Όλο το υπόλοιπο κείμενο μένει στην τυπική γραμματοσειρά για αναγνωσιμότητα. Αποθηκεύεται στο προφίλ.</value></data>
+  <data name="Fonts.UiHint" xml:space="preserve"><value>Τίτλοι σελίδων και καρτών και το όνομα «Space.tools». Όλο το υπόλοιπο κείμενο μένει στην τυπική γραμματοσειρά για αναγνωσιμότητα. Αποθηκεύεται στο προφίλ.</value></data>
   <data name="Fonts.UiNote" xml:space="preserve"><value>Και οι δύο γραμματοσειρές είναι ενσωματωμένες και δεν εγκαθίστανται στα Windows.</value></data>
   <data name="Fonts.Keycap.Title" xml:space="preserve"><value>Γραμματοσειρά πλήκτρων</value></data>
   <data name="Fonts.Keycap" xml:space="preserve"><value>Γραμματοσειρά ετικετών πλήκτρων</value></data>
@@ -936,7 +936,7 @@
   <data name="Plugins.Command.Hold" xml:space="preserve"><value>Λειτουργεί όσο κρατιέται πατημένο</value></data>
   <data name="Plugins.Command.Off" xml:space="preserve"><value>Διαθέσιμο αφού ενεργοποιηθεί το πρόσθετο.</value></data>
   <data name="Plugins.Bundled.Title" xml:space="preserve"><value>Μη εγκατεστημένα πρόσθετα του δημιουργού</value></data>
-  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>Συνοδεύουν το Backpack. Ένα πρόσθετο που αφαιρέσατε δεν προστίθεται ξανά μόνο του· προσθέστε το εδώ. Οι ρυθμίσεις και οι συντομεύσεις των παλιών ενσωματωμένων εργαλείων μεταφέρονται. Έπειτα ενεργοποιήστε το καθένα — το Backpack σας ζητά πρώτα να επιβεβαιώσετε την εμπιστοσύνη.</value></data>
+  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>Συνοδεύουν το Space.tools. Ένα πρόσθετο που αφαιρέσατε δεν προστίθεται ξανά μόνο του· προσθέστε το εδώ. Οι ρυθμίσεις και οι συντομεύσεις των παλιών ενσωματωμένων εργαλείων μεταφέρονται. Έπειτα ενεργοποιήστε το καθένα — το Space.tools σας ζητά πρώτα να επιβεβαιώσετε την εμπιστοσύνη.</value></data>
   <data name="Plugins.Bundled.Import" xml:space="preserve"><value>Προσθήκη ξανά</value></data>
   <data name="Plugins.Bundled.Done" xml:space="preserve"><value>Προστέθηκαν: {0}. Ενεργοποιήστε τα πρόσθετα στις κάρτες τους.</value></data>
   <data name="Draw.OpacityValue" xml:space="preserve"><value>Αδιαφάνεια: {0} %</value></data>
@@ -953,8 +953,8 @@
   <data name="Labels.SizeHint" xml:space="preserve"><value>Ποσοστό του τυπικού μεγέθους ετικέτας.</value></data>
   <data name="Labels.OffsetX" xml:space="preserve"><value>Οριζόντια μετατόπιση</value></data>
   <data name="Labels.OffsetY" xml:space="preserve"><value>Κατακόρυφη μετατόπιση</value></data>
-  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>μεγεθυντικός φακός που σχεδιάζει το Backpack (καμία εικόνα της οθόνης δεν δίνεται στο πρόσθετο)</value></data>
-  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>σκίαση γύρω από μια περιοχή, που σχεδιάζει το Backpack</value></data>
+  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>μεγεθυντικός φακός που σχεδιάζει το Space.tools (καμία εικόνα της οθόνης δεν δίνεται στο πρόσθετο)</value></data>
+  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>σκίαση γύρω από μια περιοχή, που σχεδιάζει το Space.tools</value></data>
   <data name="Labels.MainSize" xml:space="preserve"><value>Μέγεθος κύριας ετικέτας</value></data>
   <data name="Labels.MainSizeHint" xml:space="preserve"><value>Ποσοστό του τυπικού μεγέθους ετικέτας· σε λειτουργία δύο ετικετών το κύριο γράμμα είναι λίγο μικρότερο.</value></data>
   <data name="Labels.OffsetHint" xml:space="preserve"><value>Από το ασφαλές σημείο στην επιλεγμένη γωνία· θετικές τιμές μετακινούν προς το κέντρο της επιφάνειας του πλήκτρου.</value></data>
@@ -968,7 +968,7 @@
   <data name="Surface.LiquidGlass" xml:space="preserve"><value>Liquid Glass</value></data>
   <data name="Surface.Neon" xml:space="preserve"><value>Backpack Neon</value></data>
   <data name="Surface.Standard.Hint" xml:space="preserve"><value>Ήρεμες κάρτες με απαλά ουδέτερα περιγράμματα.</value></data>
-  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Γυάλινες κάρτες με αντανάκλαση και ανοιχτά διαβαθμισμένα περιγράμματα. Είναι η εμφάνιση του Backpack, όχι εφέ συστήματος των Windows· με Mica ή Ακρυλικό το υλικό διαφαίνεται.</value></data>
+  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Γυάλινες κάρτες με αντανάκλαση και ανοιχτά διαβαθμισμένα περιγράμματα. Είναι η εμφάνιση του Space.tools, όχι εφέ συστήματος των Windows· με Mica ή Ακρυλικό το υλικό διαφαίνεται.</value></data>
   <data name="Surface.Neon.Hint" xml:space="preserve"><value>Η πιο σκοτεινή βάση, λεπτά περιγράμματα στο χρώμα λάμψης του θέματος και απαλή λάμψη στα ενεργά στοιχεία. Οι κάρτες μένουν ήρεμες, τα πεδία πιο καθαρά, η επιλογή η πιο φωτεινή. Το κείμενο δεν λάμπει.</value></data>
   <data name="Surface.HighContrast" xml:space="preserve"><value>Η υψηλή αντίθεση είναι ενεργή: χρησιμοποιείται το τυπικό στιλ μέχρι να απενεργοποιηθεί.</value></data>
   <data name="Backdrop.Kind" xml:space="preserve"><value>Υλικό</value></data>
@@ -990,10 +990,10 @@
   <data name="IndicatorStyle.Hint" xml:space="preserve"><value>Η εμφάνιση που χρησιμοποιεί το πρόσθετο Ένδειξη διάταξης όταν η Εμφάνισή του έχει οριστεί σε «Στιλ ένδειξης». Πότε και πού εμφανίζεται ρυθμίζεται στη σελίδα του προσθέτου.</value></data>
   <data name="App.Shot.Hint" xml:space="preserve"><value>Τα στιγμιότυπα οθόνης που λαμβάνονται στον καμβά σχεδίασης αποθηκεύονται εδώ.</value></data>
   <data name="Plugins.Creator" xml:space="preserve"><value>Από τον δημιουργό</value></data>
-  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Παραδόθηκε με αυτή την έκδοση του Backpack: το εγκατεστημένο πακέτο ταιριάζει με το ευρετήριο παράδοσης βάσει του αθροίσματος ελέγχου SHA-256. Δεν είναι κρυπτογραφική υπογραφή εκδότη.</value></data>
+  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Παραδόθηκε με αυτή την έκδοση του Space.tools: το εγκατεστημένο πακέτο ταιριάζει με το ευρετήριο παράδοσης βάσει του αθροίσματος ελέγχου SHA-256. Δεν είναι κρυπτογραφική υπογραφή εκδότη.</value></data>
   <data name="Note.ToolsArePlugins" xml:space="preserve"><value>Η σχεδίαση και η ένδειξη διάταξης είναι πλέον πρόσθετα: {0}. Οι ρυθμίσεις και οι συντομεύσεις σας μεταφέρθηκαν. Μένουν ανενεργά μέχρι να τα ενεργοποιήσετε στα Πρόσθετα.</value></data>
-  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>καμβάς σχεδίασης που σχεδιάζει το Backpack (το πρόσθετο δεν λαμβάνει ούτε σχέδια ούτε εικόνες οθόνης)</value></data>
-  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>ένδειξη πάνω από την οθόνη που σχεδιάζει το Backpack</value></data>
+  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>καμβάς σχεδίασης που σχεδιάζει το Space.tools (το πρόσθετο δεν λαμβάνει ούτε σχέδια ούτε εικόνες οθόνης)</value></data>
+  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>ένδειξη πάνω από την οθόνη που σχεδιάζει το Space.tools</value></data>
   <data name="Plugins.Cap.input.layout" xml:space="preserve"><value>αλλαγές διάταξης πληκτρολογίου (χωρίς πατήματα πλήκτρων)</value></data>
   <data name="Plugins.Display.Title" xml:space="preserve"><value>Προβολή</value></data>
   <data name="Plugins.Symbol" xml:space="preserve"><value>Εικονίδιο</value></data>
@@ -1025,5 +1025,5 @@
   <data name="Snapshot.Button.Replace" xml:space="preserve"><value>Αντικατάσταση: λήψη νέας περιοχής</value></data>
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Απόκρυψη (το στιγμιότυπο μένει στη μνήμη)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Διαγραφή στιγμιότυπου</value></data>
-  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>στιγμιότυπο περιοχής οθόνης που σχεδιάζει το Backpack (το πρόσθετο δεν λαμβάνει την εικόνα)</value></data>
+  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>στιγμιότυπο περιοχής οθόνης που σχεδιάζει το Space.tools (το πρόσθετο δεν λαμβάνει την εικόνα)</value></data>
 </root>

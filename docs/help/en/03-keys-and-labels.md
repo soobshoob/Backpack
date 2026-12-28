@@ -87,4 +87,4 @@ Mouse buttons in the row: the “Mouse buttons in the row” and “Mouse button
 - The **simultaneity threshold** (150 ms by default) tells a combination from fast typing. Keys join only if the first one is held at least this long, or both are still held after it. When typing fast, the first key is released earlier — no group. 0 means no threshold (the old way: any overlap forms a group).
 - Switching the option does not bring back old presses.
 
-Backpack shows only what the keyboard and Windows report to programs. Some combinations are handled by Windows or other programs before Backpack sees them, and some keyboards cannot report certain combinations at all. See [What to do if…](08-troubleshooting.md).
+Space.tools shows only what the keyboard and Windows report to programs. Some combinations are handled by Windows or other programs before Space.tools sees them, and some keyboards cannot report certain combinations at all. See [What to do if…](08-troubleshooting.md).

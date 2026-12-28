@@ -54,6 +54,7 @@
     <SolidColorBrush x:Key="Ko.DisabledTextBrush" Color="#8E8E95" />
     <SolidColorBrush x:Key="Ko.DemoBrush" Color="#0B0E0D" />
     <SolidColorBrush x:Key="Ko.LogoBrush" Color="#087F5B" />
+    <SolidColorBrush x:Key="Ko.LogoMarkBrush" Color="#087F5B" />
     <SolidColorBrush x:Key="Ko.StageBrush" Color="#E9EDEB" />
     <SolidColorBrush x:Key="Ko.StagePanelBrush" Color="#FFFFFF" />
     <SolidColorBrush x:Key="Ko.StageLineBrush" Color="#C9D1CC" />

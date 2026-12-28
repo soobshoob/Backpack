@@ -170,7 +170,7 @@ public class Phase4GTests
         Assert.Equal(MagnifierMode.Follow, mag!.Magnifier!.Mode);
         Assert.Equal(4, mag.Magnifier.Zoom);
         Assert.Equal(60, mag.Magnifier.Width);
-        Assert.Equal("#31C99A", mag.Magnifier.BorderColor);
+        Assert.Equal("#568CFF", mag.Magnifier.BorderColor);
         Assert.Null(mag.Dim);
 
         var dim = PluginToolParser.Parse(Wire("""{"id":"focus","kind":"dim","opacity":2,"monitors":"evil"}"""), out _);
@@ -228,7 +228,7 @@ public class Phase4GTests
     [Fact]
     public void Neon_palette_is_default_and_glows_while_classic_does_not()
     {
-        Assert.Equal(new ThemeColor(0x00, 0xFF, 0x9C), DrawSettings.Default.Color);
+        Assert.Equal(new ThemeColor(0x3D, 0x9B, 0xFF), DrawSettings.Default.Color);
         Assert.True(DrawingWindow.IsNeon(DrawSettings.Default.Color));
         Assert.True(DrawingWindow.IsNeon(DrawSettings.Default.Color with { A = 0x80 }));   // прозрачность не меняет набор
         Assert.Same(DrawingWindow.NeonPalette, DrawingWindow.PaletteFor(DrawSettings.Default.Color));
@@ -303,7 +303,7 @@ public class Phase4GTests
                 Assert.True(home.Focusable);
                 var content = (StackPanel)home.Content;
                 Assert.IsType<Viewbox>(content.Children[0]);                       // знак Backpack, а не значок «домик»
-                Assert.Equal("Backpack", System.Windows.Automation.AutomationProperties.GetName(content.Children[1]));
+                Assert.Equal("Space.tools", System.Windows.Automation.AutomationProperties.GetName(content.Children[1]));
                 Assert.NotNull(Backpack.Visual.Brand.Wordmark.Dot((TextBlock)content.Children[1])); // Phase 4H: «Backpack.» с точкой
                 Assert.True(((FrameworkElement)content.Children[0]).Width >= 32);  // заметно крупнее значков меню (19)
 

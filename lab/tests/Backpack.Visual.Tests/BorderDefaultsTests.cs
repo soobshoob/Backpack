@@ -7,7 +7,7 @@ using Backpack.Visual.Presentation;
 namespace Backpack.Visual.Tests;
 
 /// <summary>
-/// Рамка по умолчанию «Фокуса», «Линзы» и «Снимка поверх окон» — одна константа <see cref="ToolDefaults.BorderColor"/> (#31C99A).
+/// Рамка по умолчанию «Фокуса», «Линзы» и «Снимка поверх окон» — одна константа <see cref="ToolDefaults.BorderColor"/> (#568CFF).
 /// Чистая установка получает новый цвет; цвет, выбранный пользователем, сохраняется; прежнее значение по умолчанию (#D4D4D4),
 /// которое прежние версии сохраняли вместе со всеми полями страницы, заменяется; остальные настройки не трогаются.
 /// </summary>
@@ -30,9 +30,9 @@ public sealed class BorderDefaultsTests : IDisposable
     private static string Border(JsonObject values) => (string)values["borderColor"]!;
 
     [Fact]
-    public void Shared_constant_is_the_backpack_emerald_and_every_default_uses_it()
+    public void Shared_constant_is_the_family_blue_and_every_default_uses_it()
     {
-        Assert.Equal("#31C99A", ToolDefaults.BorderColor);
+        Assert.Equal("#568CFF", ToolDefaults.BorderColor);
         Assert.Equal(ToolDefaults.BorderColor, new DimRequest().BorderColor);
         Assert.Equal(ToolDefaults.BorderColor, new MagnifierRequest(MagnifierMode.Region).BorderColor);
         Assert.Equal(ToolDefaults.BorderColor, new SnapshotRequest().BorderColor);
@@ -55,7 +55,7 @@ public sealed class BorderDefaultsTests : IDisposable
         var store = new PluginStore(_dir);
         foreach (var name in Plugins)
         {
-            Assert.Equal("#31C99A", Border(store.LoadSettings(Sample(name))));
+            Assert.Equal("#568CFF", Border(store.LoadSettings(Sample(name))));
         }
     }
 
@@ -70,7 +70,7 @@ public sealed class BorderDefaultsTests : IDisposable
         // Прежняя версия сохраняла все поля страницы — нетронутый цвет тоже (#D4D4D4), и без отметки.
         File.WriteAllText(store.SettingsPath(m.Id), new JsonObject { ["borderColor"] = "#d4d4d4", ["radius"] = 8, ["borderWidth"] = 3.5 }.ToJsonString());
         var loaded = store.LoadSettings(m);
-        Assert.Equal("#31C99A", Border(loaded));
+        Assert.Equal("#568CFF", Border(loaded));
         Assert.Equal(8, (double)loaded["radius"]!);                         // остальные настройки не меняются
         Assert.Equal(3.5, (double)loaded["borderWidth"]!);
 
@@ -94,11 +94,11 @@ public sealed class BorderDefaultsTests : IDisposable
         var store = new PluginStore(_dir) { ProfileLoad = _ => profile, ProfileSave = (_, v) => profile = v };
         var m = Sample("Focus");
         var loaded = store.LoadSettings(m);
-        Assert.Equal("#31C99A", Border(loaded));
+        Assert.Equal("#568CFF", Border(loaded));
         Assert.Equal(40, (double)loaded["opacity"]!);
         loaded["opacity"] = 55;
         store.SaveSettings(m, loaded);                                        // пользователь изменил другое поле
-        Assert.Equal("#31C99A", (string)profile!["borderColor"]!);
+        Assert.Equal("#568CFF", (string)profile!["borderColor"]!);
         Assert.Equal(55, (double)store.LoadSettings(m)["opacity"]!);
     }
 
@@ -123,10 +123,12 @@ public sealed class BorderDefaultsTests : IDisposable
     public void Previous_defaults_are_optional_in_the_manifest_and_bounded()
     {
         var snapshot = Sample("SnapshotOverlay").Settings.Single(f => f.Key == "borderColor");
-        Assert.Null(snapshot.PreviousDefaults);                                // не выпускался с другим цветом
+        Assert.Equal(["\"#31C99A\""], snapshot.PreviousDefaults!.Select(x => x.ToJsonString()));
+        Assert.Null(Sample("Focus").Settings.Single(f => f.Key == "opacity").PreviousDefaults); // поле необязательное
         var focus = Sample("Focus").Settings.Single(f => f.Key == "borderColor");
-        Assert.Equal(["\"#D4D4D4\""], focus.PreviousDefaults!.Select(x => x.ToJsonString()));
+        Assert.Equal(["\"#D4D4D4\"", "\"#31C99A\""], focus.PreviousDefaults!.Select(x => x.ToJsonString()));
         Assert.True(PluginStore.IsPreviousDefault(focus, JsonValue.Create("#D4D4D4")!));
-        Assert.False(PluginStore.IsPreviousDefault(focus, JsonValue.Create("#31C99A")!));
+        Assert.True(PluginStore.IsPreviousDefault(focus, JsonValue.Create("#31C99A")!));
+        Assert.False(PluginStore.IsPreviousDefault(focus, JsonValue.Create("#568CFF")!));
     }
 }

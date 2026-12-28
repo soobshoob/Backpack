@@ -7,14 +7,14 @@
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <data name="About.Author" xml:space="preserve"><value>Autor</value></data>
   <data name="About.AutoCheck" xml:space="preserve"><value>Kontrolovat automaticky</value></data>
-  <data name="About.AutoCheckHint" xml:space="preserve"><value>Jednou denně, dokud Backpack běží. Pouze dotaz na GitHub; nastavení a psaný text se nikdy neodesílají.</value></data>
+  <data name="About.AutoCheckHint" xml:space="preserve"><value>Jednou denně, dokud Space.tools běží. Pouze dotaz na GitHub; nastavení a psaný text se nikdy neodesílají.</value></data>
   <data name="About.Channel" xml:space="preserve"><value>Kanál</value></data>
   <data name="About.ChannelHint" xml:space="preserve"><value>Stabilní nikdy nenabízí předběžné verze.</value></data>
   <data name="About.Check" xml:space="preserve"><value>Zkontrolovat</value></data>
   <data name="About.Checking" xml:space="preserve"><value>Kontroluje se…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Zkontrolovat nyní</value></data>
   <data name="About.License" xml:space="preserve"><value>Licence</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Jádro Backpacku. Úplný text: soubor LICENSE vedle programu a v repozitáři zdrojů; upozornění na autorská práva je v NOTICE. SDK zásuvných modulů a moduly od tvůrce mají samostatné podmínky (LICENSE-STATUS.md). Tlačítko otevře oficiální stránku.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Jádro Space.tools. Úplný text: soubor LICENSE vedle programu a v repozitáři zdrojů; upozornění na autorská práva je v NOTICE. SDK zásuvných modulů a moduly od tvůrce mají samostatné podmínky (LICENSE-STATUS.md). Tlačítko otevře oficiální stránku.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>Autor zatím nevybral licenci projektu.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>zatím nevybrána</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>nenastaveno</value></data>
@@ -28,8 +28,8 @@
   <data name="About.ThirdParty" xml:space="preserve"><value>Součásti třetích stran</value></data>
   <data name="About.ThirdPartyLine" xml:space="preserve"><value>{0} · {1}</value></data>
   <data name="About.ThirdPartyNote" xml:space="preserve"><value>Texty licencí jsou ve složce Licenses vedle programu.</value></data>
-  <data name="About.Title" xml:space="preserve"><value>Backpack</value></data>
-  <data name="About.UpdateNote" xml:space="preserve"><value>Backpack nikdy sám nestahuje ani nespouští aktualizace: stránka ke stažení se otevře v prohlížeči.</value></data>
+  <data name="About.Title" xml:space="preserve"><value>Space.tools (Backpack)</value></data>
+  <data name="About.UpdateNote" xml:space="preserve"><value>Space.tools nikdy sám nestahuje ani nespouští aktualizace: stránka ke stažení se otevře v prohlížeči.</value></data>
   <data name="About.Updates" xml:space="preserve"><value>Aktualizace</value></data>
   <data name="About.UpdateSource" xml:space="preserve"><value>Zdroj vydání</value></data>
   <data name="About.UpdateSourceNone" xml:space="preserve"><value>V tomto sestavení není nastaven repozitář s vydáními, proto nelze aktualizace kontrolovat.</value></data>
@@ -53,7 +53,7 @@
   <data name="App.Language.Title" xml:space="preserve"><value>Jazyk</value></data>
   <data name="App.Theme" xml:space="preserve"><value>Světlé nebo tmavé</value></data>
   <data name="App.Theme.Dark" xml:space="preserve"><value>Tmavé</value></data>
-  <data name="App.Theme.Hint" xml:space="preserve"><value>Světlá nebo tmavá okna Backpacku. Klávesy, indikátor a myš si ponechávají vlastní barvy.</value></data>
+  <data name="App.Theme.Hint" xml:space="preserve"><value>Světlá nebo tmavá okna Space.tools. Klávesy, indikátor a myš si ponechávají vlastní barvy.</value></data>
   <data name="App.Theme.Light" xml:space="preserve"><value>Světlé</value></data>
   <data name="App.Theme.System" xml:space="preserve"><value>Systémové</value></data>
   <data name="App.Tray.Close" xml:space="preserve"><value>Zavírání hlavního okna</value></data>
@@ -64,7 +64,7 @@
   <data name="App.Tray.Note" xml:space="preserve"><value>Windows rozhoduje, zda je ikona na hlavním panelu, nebo pod šipkou ^.</value></data>
   <data name="App.Autostart.Title" xml:space="preserve"><value>Spuštění</value></data>
   <data name="App.Autostart" xml:space="preserve"><value>Spouštět s Windows</value></data>
-  <data name="App.Autostart.Hint" xml:space="preserve"><value>Backpack se spustí v oznamovací oblasti po přihlášení do Windows. Oprávnění správce nejsou potřeba.</value></data>
+  <data name="App.Autostart.Hint" xml:space="preserve"><value>Space.tools se spustí v oznamovací oblasti po přihlášení do Windows. Oprávnění správce nejsou potřeba.</value></data>
   <data name="App.Autostart.OtherCopy" xml:space="preserve"><value>Automatické spuštění je nastaveno pro jinou kopii: {0}. Zapněte ho, aby se místo ní spouštěla tato kopie.</value></data>
   <data name="App.Autostart.Missing" xml:space="preserve"><value>Automatické spuštění odkazuje na soubor, který už neexistuje: {0}. Zapněte ho, aby se spouštěla tato kopie.</value></data>
   <data name="App.Autostart.Disabled" xml:space="preserve"><value>Vypnuto v seznamu aplikací po spuštění ve Windows. Zapněte ho zde, aby bylo znovu povoleno.</value></data>
@@ -143,7 +143,7 @@
   <data name="Demo.TrailFade.Title" xml:space="preserve"><value>Mizející stopa</value></data>
   <data name="Demo.TrailNone.Text" xml:space="preserve"><value>Každé nové písmeno nahradí předchozí; na obrazovce je jen aktuální klávesa.</value></data>
   <data name="Demo.TrailNone.Title" xml:space="preserve"><value>Klidné psaní</value></data>
-  <data name="Demo.WindowTitle" xml:space="preserve"><value>Backpack — příklad</value></data>
+  <data name="Demo.WindowTitle" xml:space="preserve"><value>Space.tools — příklad</value></data>
   <data name="Diag.BuildError" xml:space="preserve"><value>Diagnostiku se nepodařilo sestavit: {0}</value></data>
   <data name="Diag.Checklist" xml:space="preserve"><value>1. Překryvná vrstva dole na obrazovce nepřebírá fokus: pište v Poznámkovém bloku — kurzor zůstane v Poznámkovém bloku.
 2. Klikněte na klávesu na překryvné vrstvě — kliknutí dorazí do okna pod ní.
@@ -183,7 +183,7 @@ Pro compare: stejné kroky; porovnejte EventsTotal a Comparator podle tříd. Ro
   <data name="Diag.Layout.NotStarted" xml:space="preserve"><value>nespuštěno</value></data>
   <data name="Diag.Layout.Off" xml:space="preserve"><value>vypnuto</value></data>
   <data name="Diag.Layout.Polling" xml:space="preserve"><value>sleduje se</value></data>
-  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   dotazy {0}: bez okna {1}, bez HKL {2}, okna Backpacku {3}; výchozí hodnoty {4}; zobrazeno v okně {5}, při přepnutí {6}, skryto nastavením {7}</value></data>
+  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   dotazy {0}: bez okna {1}, bez HKL {2}, okna Space.tools {3}; výchozí hodnoty {4}; zobrazeno v okně {5}, při přepnutí {6}, skryto nastavením {7}</value></data>
   <data name="Diag.Layout.Source" xml:space="preserve"><value>   Zdroj HKL: vlákno okna s fokusem {0}, aktivní okno {1}, vlastník okna {2}; vlákno fokusu ≠ vlákno okna: {3}; HKL fokusu ≠ HKL vlastníka: {4}</value></data>
   <data name="Diag.ModeFromSettings" xml:space="preserve"><value>Režim: {0}, hlavní zdroj: {1}, doba zobrazení: {2} ms (z nastavení)</value></data>
   <data name="Diag.ModeOverride" xml:space="preserve"><value>Režim: {0}, hlavní zdroj: {1}, doba zobrazení: {2} ms (--linger-ms)</value></data>
@@ -212,7 +212,7 @@ Pro compare: stejné kroky; porovnejte EventsTotal a Comparator podle tříd. Ro
   <data name="Diag.UpToUs" xml:space="preserve"><value>≤{0} µs</value></data>
   <data name="Diag.Us" xml:space="preserve"><value>{0} µs</value></data>
   <data name="Diag.Visible" xml:space="preserve"><value>vidět</value></data>
-  <data name="Diag.WindowTitle" xml:space="preserve"><value>Backpack — diagnostika</value></data>
+  <data name="Diag.WindowTitle" xml:space="preserve"><value>Space.tools — diagnostika</value></data>
   <data name="Dialog.Cancel" xml:space="preserve"><value>Zrušit</value></data>
   <data name="Dialog.Ok" xml:space="preserve"><value>OK</value></data>
   <data name="Draw.Clear" xml:space="preserve"><value>Vymazat vše</value></data>
@@ -299,7 +299,7 @@ Pro compare: stejné kroky; porovnejte EventsTotal a Comparator podle tříd. Ro
   <data name="Help.ImageZoomHint" xml:space="preserve"><value>Kliknutím zvětšíte</value></data>
   <data name="Help.NothingFound" xml:space="preserve"><value>Nic nenalezeno</value></data>
   <data name="Help.Search" xml:space="preserve"><value>Hledat v nápovědě</value></data>
-  <data name="Help.WindowTitle" xml:space="preserve"><value>Nápověda Backpack — {0}</value></data>
+  <data name="Help.WindowTitle" xml:space="preserve"><value>Nápověda Space.tools — {0}</value></data>
   <data name="Help.ZoomIn" xml:space="preserve"><value>Větší text</value></data>
   <data name="Help.ZoomOut" xml:space="preserve"><value>Menší text</value></data>
   <data name="HelpSection.Diag.Title" xml:space="preserve"><value>Kontroly</value></data>
@@ -348,7 +348,7 @@ Pro compare: stejné kroky; porovnejte EventsTotal a Comparator podle tříd. Ro
   <data name="Hotkeys.Hide.Title" xml:space="preserve"><value>Co skryje „skrýt zobrazení“</value></data>
   <data name="Hotkeys.Hint" xml:space="preserve"><value>Nastavení tohoto počítače: import profilu je nemění. Klikněte do pole a stiskněte kombinaci.</value></data>
   <data name="Hotkeys.Lens" xml:space="preserve"><value>Živá lupa</value></data>
-  <data name="Hotkeys.Note" xml:space="preserve"><value>F1 zůstává omezena na okna Backpacku. Globální klávesová zkratka zachytí jen vlastní kombinaci; jiný vstup se neblokuje. Podržení kláves akci neopakuje.</value></data>
+  <data name="Hotkeys.Note" xml:space="preserve"><value>F1 zůstává omezena na okna Space.tools. Globální klávesová zkratka zachytí jen vlastní kombinaci; jiný vstup se neblokuje. Podržení kláves akci neopakuje.</value></data>
   <data name="Hotkeys.NotSet" xml:space="preserve"><value>nenastaveno</value></data>
   <data name="Hotkeys.PressKeys" xml:space="preserve"><value>Stiskněte kombinaci…</value></data>
   <data name="Hotkeys.Radial" xml:space="preserve"><value>Kruhová nabídka (v režimu kreslení)</value></data>
@@ -356,7 +356,7 @@ Pro compare: stejné kroky; porovnejte EventsTotal a Comparator podle tříd. Ro
   <data name="Hotkeys.Screenshot" xml:space="preserve"><value>Snímek obrazovky (v režimu kreslení)</value></data>
   <data name="Hotkeys.ScreenshotNote" xml:space="preserve"><value>Klávesa snímku funguje jen v režimu kreslení, proto je pro ni povolena samostatná klávesa jako F2.</value></data>
   <data name="Hotkeys.Status.Busy" xml:space="preserve"><value>Používá ji jiný program. Zvolte jinou kombinaci.</value></data>
-  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Již ji používá jiná akce Backpacku.</value></data>
+  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Již ji používá jiná akce Space.tools.</value></data>
   <data name="Hotkeys.Status.Failed" xml:space="preserve"><value>Windows kombinaci nezaregistroval.</value></data>
   <data name="Hotkeys.Status.Invalid" xml:space="preserve"><value>Vyžaduje Ctrl, Alt nebo Win a další klávesu.</value></data>
   <data name="Hotkeys.Status.NotSet" xml:space="preserve"><value>Nenastaveno.</value></data>
@@ -372,7 +372,7 @@ Pro compare: stejné kroky; porovnejte EventsTotal a Comparator podle tříd. Ro
   <data name="Keys.Chords" xml:space="preserve"><value>Spojování kláves</value></data>
   <data name="Keys.Chords.AnyHeld" xml:space="preserve"><value>Libovolné klávesy držené současně</value></data>
   <data name="Keys.Chords.Hint" xml:space="preserve"><value>Nezávisle na „Všechny klávesy / Jen kombinace“.</value></data>
-  <data name="Keys.Chords.Limits" xml:space="preserve"><value>Backpack zobrazuje, co hlásí klávesnice a Windows. Některé kombinace zachytí dříve Windows nebo jiné aplikace a některé klávesnice je neumějí nahlásit.</value></data>
+  <data name="Keys.Chords.Limits" xml:space="preserve"><value>Space.tools zobrazuje, co hlásí klávesnice a Windows. Některé kombinace zachytí dříve Windows nebo jiné aplikace a některé klávesnice je neumějí nahlásit.</value></data>
   <data name="Keys.Chords.Modifiers" xml:space="preserve"><value>S Ctrl, Alt, Shift, Win</value></data>
   <data name="Keys.Chords.Note" xml:space="preserve"><value>Klávesy tvoří skupinu jen tehdy, když jsou opravdu drženy společně déle než práh; překrývající se stisky při rychlém psaní zůstanou oddělené.</value></data>
   <data name="Keys.Chords.Title" xml:space="preserve"><value>Co tvoří kombinaci</value></data>
@@ -456,7 +456,7 @@ Pro compare: stejné kroky; porovnejte EventsTotal a Comparator podle tříd. Ro
   <data name="Mouse.SideButtons" xml:space="preserve"><value>Boční tlačítka</value></data>
   <data name="Mouse.SideButtons.Hidden" xml:space="preserve"><value>Skrytá</value></data>
   <data name="Mouse.SideButtons.Left" xml:space="preserve"><value>Vlevo</value></data>
-  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Zobrazeno: X1 (zpět) a X2 (vpřed). Tlačítka přemapovaná ovladačem myši se do Backpacku nedostanou jako samostatná tlačítka.</value></data>
+  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Zobrazeno: X1 (zpět) a X2 (vpřed). Tlačítka přemapovaná ovladačem myši se do Space.tools nedostanou jako samostatná tlačítka.</value></data>
   <data name="Mouse.SideButtons.One" xml:space="preserve"><value>Jedno</value></data>
   <data name="Mouse.SideButtons.Right" xml:space="preserve"><value>Vpravo</value></data>
   <data name="Mouse.SideButtons.Side" xml:space="preserve"><value>Strana</value></data>
@@ -481,7 +481,7 @@ Pro compare: stejné kroky; porovnejte EventsTotal a Comparator podle tříd. Ro
   <data name="Outcome.Baseline" xml:space="preserve"><value>výchozí hodnota zapamatována</value></data>
   <data name="Outcome.NoForeground" xml:space="preserve"><value>žádné aktivní okno</value></data>
   <data name="Outcome.NotStarted" xml:space="preserve"><value>zatím žádné</value></data>
-  <data name="Outcome.OwnWindow" xml:space="preserve"><value>okno Backpacku (nepočítá se)</value></data>
+  <data name="Outcome.OwnWindow" xml:space="preserve"><value>okno Space.tools (nepočítá se)</value></data>
   <data name="Outcome.ShownInWindow" xml:space="preserve"><value>zobrazeno: změna v okně</value></data>
   <data name="Outcome.ShownWindowSwitch" xml:space="preserve"><value>zobrazeno: přechod do okna s jiným jazykem</value></data>
   <data name="Outcome.SuppressedWindowSwitch" xml:space="preserve"><value>nezobrazeno: přepínání mezi okny (v nastavení vypnuto)</value></data>
@@ -504,7 +504,7 @@ Pro compare: stejné kroky; porovnejte EventsTotal a Comparator podle tříd. Ro
   <data name="Profile.Error.Name" xml:space="preserve"><value>Název profilu chybí nebo je delší než 64 znaků.</value></data>
   <data name="Profile.Error.Newer" xml:space="preserve"><value>Profil vytvořila novější verze (formát {0}).</value></data>
   <data name="Profile.Error.NoSettings" xml:space="preserve"><value>Profil nemá oddíl nastavení.</value></data>
-  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Toto není soubor profilu Backpack.</value></data>
+  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Toto není soubor profilu Space.tools.</value></data>
   <data name="Profile.Error.NoVersion" xml:space="preserve"><value>Chybí verze formátu profilu.</value></data>
   <data name="Profile.Error.ReadFailed" xml:space="preserve"><value>Soubor profilu se nepodařilo přečíst ({0}).</value></data>
   <data name="Profile.Error.Styles" xml:space="preserve"><value>Seznam „styles“ je poškozený nebo příliš dlouhý (nejvýše 16 stylů).</value></data>
@@ -523,8 +523,8 @@ Pro compare: stejné kroky; porovnejte EventsTotal a Comparator podle tříd. Ro
   <data name="Profiles.Duplicate" xml:space="preserve"><value>Duplikovat</value></data>
   <data name="Profiles.Error.Name" xml:space="preserve"><value>Zadejte název o délce 1 až 64 znaků.</value></data>
   <data name="Profiles.Export" xml:space="preserve"><value>Exportovat…</value></data>
-  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>Dialogy souborů Windows se řídí motivem a jazykem Windows, ne nastavením Backpacku.</value></data>
-  <data name="Profiles.FileFilter" xml:space="preserve"><value>Profil Backpack</value></data>
+  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>Dialogy souborů Windows se řídí motivem a jazykem Windows, ne nastavením Space.tools.</value></data>
+  <data name="Profiles.FileFilter" xml:space="preserve"><value>Profil Space.tools</value></data>
   <data name="Profiles.Import" xml:space="preserve"><value>Importovat…</value></data>
   <data name="Profiles.Imported.Later" xml:space="preserve"><value>Později</value></data>
   <data name="Profiles.Imported.Message" xml:space="preserve"><value>Profil „{0}“ byl přidán do seznamu. Načíst ho teď?</value></data>
@@ -569,7 +569,7 @@ Pro compare: stejné kroky; porovnejte EventsTotal a Comparator podle tříd. Ro
   <data name="Settings.Problem.Enum" xml:space="preserve"><value>{0}: „{1}“ není žádná z hodnot {2}; použije se výchozí hodnota.</value></data>
   <data name="Settings.Problem.Integer" xml:space="preserve"><value>{0}: očekává se celé číslo; použije se {1}.</value></data>
   <data name="Settings.Problem.Newer" xml:space="preserve"><value>Nastavení uložila novější verze (formát {0}); použijí se výchozí nastavení a soubor se nepřepíše.</value></data>
-  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>Soubor není souborem nastavení Backpack; použijí se výchozí nastavení.</value></data>
+  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>Soubor není souborem nastavení Space.tools; použijí se výchozí nastavení.</value></data>
   <data name="Settings.Problem.NotObject" xml:space="preserve"><value>Soubor nastavení neobsahuje objekt JSON; použijí se výchozí nastavení.</value></data>
   <data name="Settings.Problem.NotSection" xml:space="preserve"><value>„{0}“ musí být objekt; použijí se pro něj výchozí hodnoty.</value></data>
   <data name="Settings.Problem.NoVersion" xml:space="preserve"><value>Chybí verze formátu nastavení; použijí se výchozí nastavení.</value></data>
@@ -582,13 +582,13 @@ Pro compare: stejné kroky; porovnejte EventsTotal a Comparator podle tříd. Ro
   <data name="Settings.Problem.Unsupported" xml:space="preserve"><value>Nepodporovaná verze formátu nastavení: {0}; použijí se výchozí nastavení.</value></data>
   <data name="Settings.ResetSection" xml:space="preserve"><value>Obnovit oddíl</value></data>
   <data name="Settings.ToTray" xml:space="preserve"><value>Minimalizovat do oznamovací oblasti</value></data>
-  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Skryje všechna okna Backpacku; zobrazení dál funguje. Vrátíte je ikonou v oznamovací oblasti.</value></data>
-  <data name="Settings.WindowTitle" xml:space="preserve"><value>Backpack</value></data>
+  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Skryje všechna okna Space.tools; zobrazení dál funguje. Vrátíte je ikonou v oznamovací oblasti.</value></data>
+  <data name="Settings.WindowTitle" xml:space="preserve"><value>Space.tools</value></data>
   <data name="Style.Error.Id" xml:space="preserve"><value>Identifikátor stylu je neplatný.</value></data>
   <data name="Style.Error.Kind" xml:space="preserve"><value>Neznámý druh stylu (očekává se keycap, indicator nebo mouse).</value></data>
-  <data name="Style.Error.Newer" xml:space="preserve"><value>Styl vytvořil novější Backpack (formát {0}). Aktualizujte Backpack, abyste ho mohli použít.</value></data>
+  <data name="Style.Error.Newer" xml:space="preserve"><value>Styl vytvořil novější Space.tools (formát {0}). Aktualizujte Space.tools, abyste ho mohli použít.</value></data>
   <data name="Style.Error.NoLook" xml:space="preserve"><value>Styl nemá oddíl „look“.</value></data>
-  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Toto není soubor stylu Backpack.</value></data>
+  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Toto není soubor stylu Space.tools.</value></data>
   <data name="Style.Error.TooLarge" xml:space="preserve"><value>Soubor stylu je příliš velký (více než 64 KB).</value></data>
   <data name="Style.ImportedName" xml:space="preserve"><value>{0} (importováno)</value></data>
   <data name="Style.IndicatorAccent" xml:space="preserve"><value>Zvýraznění</value></data>
@@ -621,7 +621,7 @@ Pro compare: stejné kroky; porovnejte EventsTotal a Comparator podle tříd. Ro
   <data name="Styles.Delete.Message" xml:space="preserve"><value>Odstranit styl „{0}“? Profily, které ho používají, si zachovají vzhled: parametry jsou uloženy v profilu.</value></data>
   <data name="Styles.Delete.Title" xml:space="preserve"><value>Odstranit styl</value></data>
   <data name="Styles.Duplicate" xml:space="preserve"><value>Duplikovat</value></data>
-  <data name="Styles.FileFilter" xml:space="preserve"><value>Styl Backpack</value></data>
+  <data name="Styles.FileFilter" xml:space="preserve"><value>Styl Space.tools</value></data>
   <data name="Styles.FolderFailed" xml:space="preserve"><value>Složku {0} se nepodařilo otevřít.</value></data>
   <data name="Styles.Imported.Added" xml:space="preserve"><value>Styl „{0}“ byl přidán do katalogu.</value></data>
   <data name="Styles.Imported.OtherKind" xml:space="preserve"><value>Styl „{0}“ byl přidán do katalogu jiného prvku (klávesy, indikátor nebo myš).</value></data>
@@ -650,28 +650,28 @@ Pro compare: stejné kroky; porovnejte EventsTotal a Comparator podle tříd. Ro
   <data name="Styles.Status.Modified" xml:space="preserve"><value>Vychází z {0} • změněno. Uložte ho jako vlastní styl nebo obnovte originál.</value></data>
   <data name="Styles.Status.Selected" xml:space="preserve"><value>Vybráno: {0}.</value></data>
   <data name="Tray.CombosOnly" xml:space="preserve"><value>Jen kombinace</value></data>
-  <data name="Tray.Exit" xml:space="preserve"><value>Ukončit Backpack</value></data>
+  <data name="Tray.Exit" xml:space="preserve"><value>Ukončit Space.tools</value></data>
   <data name="Tray.FirstHide.Exit" xml:space="preserve"><value>Raději ukončit</value></data>
   <data name="Tray.FirstHide.Message" xml:space="preserve"><value>Okno je skryté; zobrazení dál funguje.
 
-Ikona Backpacku je v oznamovací oblasti hlavního panelu. Windows ji může umístit mezi skryté ikony (šipka ^).
+Ikona Space.tools je v oznamovací oblasti hlavního panelu. Windows ji může umístit mezi skryté ikony (šipka ^).
 
-Kliknutím na ikonu okna vrátíte. Pravým tlačítkem otevřete rychlé přepínače a „Ukončit Backpack“.
+Kliknutím na ikonu okna vrátíte. Pravým tlačítkem otevřete rychlé přepínače a „Ukončit Space.tools“.
 
 V Nastavení → Aplikace můžete nastavit, aby × aplikaci ukončilo.</value></data>
   <data name="Tray.FirstHide.Ok" xml:space="preserve"><value>Rozumím</value></data>
-  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>Backpack dál běží</value></data>
+  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>Space.tools dál běží</value></data>
   <data name="Tray.Help" xml:space="preserve"><value>Nápověda</value></data>
   <data name="Tray.LayoutIndicator" xml:space="preserve"><value>Indikátor rozložení</value></data>
   <data name="Tray.MouseCircle" xml:space="preserve"><value>Kruh kliknutí u ukazatele</value></data>
   <data name="Tray.MouseIcon" xml:space="preserve"><value>Ikona myši u ukazatele</value></data>
   <data name="Tray.MouseInRow" xml:space="preserve"><value>Tlačítka myši v řadě</value></data>
-  <data name="Tray.OpenSettings" xml:space="preserve"><value>Otevřít Backpack</value></data>
+  <data name="Tray.OpenSettings" xml:space="preserve"><value>Otevřít Space.tools</value></data>
   <data name="Tray.Profile" xml:space="preserve"><value>Profil: {0}</value></data>
   <data name="Tray.ShowOverlay" xml:space="preserve"><value>Zobrazit</value></data>
-  <data name="Tray.ShowWindows" xml:space="preserve"><value>Zobrazit okna Backpacku</value></data>
-  <data name="Tray.Tooltip" xml:space="preserve"><value>Backpack</value></data>
-  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Backpack — zobrazení skryto</value></data>
+  <data name="Tray.ShowWindows" xml:space="preserve"><value>Zobrazit okna Space.tools</value></data>
+  <data name="Tray.Tooltip" xml:space="preserve"><value>Space.tools</value></data>
+  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Space.tools — zobrazení skryto</value></data>
   <data name="Unit.Ms" xml:space="preserve"><value>ms</value></data>
   <data name="Unit.Sec" xml:space="preserve"><value>s</value></data>
   <data name="Update.Available" xml:space="preserve"><value>Je k dispozici verze {0}.</value></data>
@@ -683,7 +683,7 @@ V Nastavení → Aplikace můžete nastavit, aby × aplikaci ukončilo.</value><
   <data name="Update.RateLimited" xml:space="preserve"><value>GitHub omezil počet požadavků. Zkuste to později.</value></data>
   <data name="Update.Timeout" xml:space="preserve"><value>GitHub neodpověděl včas.</value></data>
   <data name="Update.UpToDate" xml:space="preserve"><value>Máte nejnovější verzi pro tento kanál.</value></data>
-  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Motiv oken je nyní Backpack Emerald. Návrat k předchozímu vzhledu: Nastavení aplikace → Barevný motiv → Klasický.</value></data>
+  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Motiv oken je nyní Safír. Návrat k předchozímu vzhledu: Nastavení aplikace → Barevný motiv → Klasický.</value></data>
   <data name="Note.PrivacyFailed" xml:space="preserve"><value>Dynamické soukromí nemohlo sledovat fokus vstupu ({0}, chyba {1}); zobrazení kláves zůstane skryté, dokud je soukromí zapnuté.</value></data>
   <data name="Privacy.Status.Password" xml:space="preserve"><value>Chráněné pole</value></data>
   <data name="Privacy.Status.BlockedApp" xml:space="preserve"><value>Skryto pro tuto aplikaci</value></data>
@@ -727,7 +727,7 @@ V Nastavení → Aplikace můžete nastavit, aby × aplikaci ukončilo.</value><
   <data name="Draw.Markers.Size" xml:space="preserve"><value>Velikost značky</value></data>
   <data name="Draw.Markers.Note" xml:space="preserve"><value>Kliknutím umístíte další číslo, tažením ho přesunete. Zpět udržuje číslování konzistentní.</value></data>
   <data name="App.Palette.Title" xml:space="preserve"><value>Barevný motiv</value></data>
-  <data name="App.Palette.Hint" xml:space="preserve"><value>Barvy oken Backpacku. Nezávislé na světlém či tmavém režimu a na stylech nástrojů (klávesy, rámeček Fokusu).</value></data>
+  <data name="App.Palette.Hint" xml:space="preserve"><value>Barvy oken Space.tools. Nezávislé na světlém či tmavém režimu a na stylech nástrojů (klávesy, rámeček Fokusu).</value></data>
   <data name="App.Palette" xml:space="preserve"><value>Barvy</value></data>
   <data name="App.ReducedMotion" xml:space="preserve"><value>Omezit pohyb</value></data>
   <data name="App.ReducedMotionHint" xml:space="preserve"><value>Ukázka na stránce Domů se nespustí sama.</value></data>
@@ -754,23 +754,23 @@ V Nastavení → Aplikace můžete nastavit, aby × aplikaci ukončilo.</value><
   <data name="Commands.Category.Drawing" xml:space="preserve"><value>Kreslení</value></data>
   <data name="Commands.Category.Settings" xml:space="preserve"><value>Otevřít nastavení</value></data>
   <data name="Commands.Category.Plugins" xml:space="preserve"><value>Zásuvné moduly</value></data>
-  <data name="Commands.AppOpen" xml:space="preserve"><value>Otevřít Backpack</value></data>
+  <data name="Commands.AppOpen" xml:space="preserve"><value>Otevřít Space.tools</value></data>
   <data name="Commands.ProfileNext" xml:space="preserve"><value>Načíst další profil</value></data>
   <data name="Commands.Drawing" xml:space="preserve"><value>Kreslení</value></data>
   <data name="Commands.MarkersReset" xml:space="preserve"><value>Obnovit číslování</value></data>
   <data name="Commands.Scope.Global" xml:space="preserve"><value>globální</value></data>
-  <data name="Commands.Scope.Local" xml:space="preserve"><value>v oknech Backpacku</value></data>
+  <data name="Commands.Scope.Local" xml:space="preserve"><value>v oknech Space.tools</value></data>
   <data name="Commands.Scope.Tool" xml:space="preserve"><value>jen uvnitř nástroje</value></data>
   <data name="Commands.LocalOnly" xml:space="preserve"><value>pevná</value></data>
   <data name="Commands.Rules.Title" xml:space="preserve"><value>Pravidla</value></data>
   <data name="Commands.Rules" xml:space="preserve"><value>Globální klávesové zkratky vyžadují Ctrl, Alt nebo Win. Zkratky nástroje fungují jen tehdy, když je nástroj aktivní (tam jsou povoleny samotné F2–F24). Podržení klávesy neopakuje příkaz; zkratka nikdy nepřeskočí potvrzení.</value></data>
   <data name="Plugins.BuiltIn.Title" xml:space="preserve"><value>Vestavěné nástroje</value></data>
-  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>Klávesy a myš u ukazatele jsou součástí Backpacku; vše ostatní je zásuvný modul.</value></data>
+  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>Klávesy a myš u ukazatele jsou součástí Space.tools; vše ostatní je zásuvný modul.</value></data>
   <data name="Plugins.On" xml:space="preserve"><value>zap.</value></data>
   <data name="Plugins.Off" xml:space="preserve"><value>vyp.</value></data>
   <data name="Plugins.External.Title" xml:space="preserve"><value>Externí zásuvné moduly</value></data>
   <data name="Plugins.External.Hint" xml:space="preserve"><value>Hvězdička zobrazí zásuvný modul v postranní nabídce. Nezapíná ho ani neodebírá.</value></data>
-  <data name="Plugins.TrustNote" xml:space="preserve"><value>Zásuvný modul je program, který běží s vašimi uživatelskými právy ve vlastním procesu. Backpack omezuje, co mu předává (žádný skrytý vstup, žádný obsah polí, žádná obrazovka), ale nemůže vás ochránit před škodlivým kódem. Zapínejte jen zásuvné moduly ze zdroje, kterému důvěřujete.</value></data>
+  <data name="Plugins.TrustNote" xml:space="preserve"><value>Zásuvný modul je program, který běží s vašimi uživatelskými právy ve vlastním procesu. Space.tools omezuje, co mu předává (žádný skrytý vstup, žádný obsah polí, žádná obrazovka), ale nemůže vás ochránit před škodlivým kódem. Zapínejte jen zásuvné moduly ze zdroje, kterému důvěřujete.</value></data>
   <data name="Plugins.SafeMode" xml:space="preserve"><value>Bezpečný start: zásuvné moduly se v této relaci nespouštějí (--no-plugins).</value></data>
   <data name="Plugins.Favorite" xml:space="preserve"><value>V nabídce</value></data>
   <data name="Plugins.Details" xml:space="preserve"><value>Podrobnosti</value></data>
@@ -779,12 +779,12 @@ V Nastavení → Aplikace můžete nastavit, aby × aplikaci ukončilo.</value><
   <data name="Plugins.Remove" xml:space="preserve"><value>Odebrat</value></data>
   <data name="Plugins.Update" xml:space="preserve"><value>Aktualizovat ze souboru</value></data>
   <data name="Plugins.Import" xml:space="preserve"><value>Importovat zásuvný modul</value></data>
-  <data name="Plugins.FileFilter" xml:space="preserve"><value>Zásuvný modul Backpack</value></data>
+  <data name="Plugins.FileFilter" xml:space="preserve"><value>Zásuvný modul Space.tools</value></data>
   <data name="Plugins.Imported" xml:space="preserve"><value>„{0}“ je nainstalován a vypnut. Otevřete ho, zkontrolujte podrobnosti a zapněte ho.</value></data>
   <data name="Plugins.Updated" xml:space="preserve"><value>„{0}“ byl aktualizován z {1} na {2} a zůstane vypnutý, dokud ho znovu nezapnete.</value></data>
   <data name="Plugins.ImportFailed" xml:space="preserve"><value>Balíček nebyl nainstalován:</value></data>
   <data name="Plugins.Trust.Title" xml:space="preserve"><value>Zapnout zásuvný modul</value></data>
-  <data name="Plugins.Trust.Message" xml:space="preserve"><value>„{0}“ od {1} je program. Poběží ve vlastním procesu s vašimi uživatelskými právy. Backpack vás nemůže ochránit před škodlivým kódem v zásuvném modulu. Zapněte ho, jen pokud důvěřujete jeho zdroji.</value></data>
+  <data name="Plugins.Trust.Message" xml:space="preserve"><value>„{0}“ od {1} je program. Poběží ve vlastním procesu s vašimi uživatelskými právy. Space.tools vás nemůže ochránit před škodlivým kódem v zásuvném modulu. Zapněte ho, jen pokud důvěřujete jeho zdroji.</value></data>
   <data name="Plugins.Trust.Yes" xml:space="preserve"><value>Důvěřuji, zapnout</value></data>
   <data name="Plugins.Remove.Title" xml:space="preserve"><value>Odebrat zásuvný modul</value></data>
   <data name="Plugins.Remove.Message" xml:space="preserve"><value>Odebrat „{0}“ a jeho nastavení?</value></data>
@@ -826,7 +826,7 @@ V Nastavení → Aplikace můžete nastavit, aby × aplikaci ukončilo.</value><
   <data name="App.More.Title" xml:space="preserve"><value>Další v tomto oddílu</value></data>
   <data name="App.More.Hint" xml:space="preserve"><value>Tyto stránky jsou také v nabídce vlevo pod Nastavení aplikace.</value></data>
   <data name="Material.Title" xml:space="preserve"><value>Materiál oken</value></data>
-  <data name="Material.Hint" xml:space="preserve"><value>Platí pro každé okno Backpacku: samotné okno, boční panel, karty, nabídky a dialogy. Text a ovládací prvky zůstávají vždy neprůhledné.</value></data>
+  <data name="Material.Hint" xml:space="preserve"><value>Platí pro každé okno Space.tools: samotné okno, boční panel, karty, nabídky a dialogy. Text a ovládací prvky zůstávají vždy neprůhledné.</value></data>
   <data name="Material.Kind" xml:space="preserve"><value>Materiál</value></data>
   <data name="Material.Opaque" xml:space="preserve"><value>Neprůhledný</value></data>
   <data name="Material.Mica" xml:space="preserve"><value>Mica</value></data>
@@ -839,7 +839,7 @@ V Nastavení → Aplikace můžete nastavit, aby × aplikaci ukončilo.</value><
   <data name="Material.Active" xml:space="preserve"><value>Nyní se používá: {0}.</value></data>
   <data name="Material.Fallback.NotSupported" xml:space="preserve"><value>Mica a Akryl vyžadují Windows 11 verze 22H2 nebo novější. Na tomto počítači se používá neprůhledný vzhled.</value></data>
   <data name="Material.Fallback.TransparencyOff" xml:space="preserve"><value>Efekty průhlednosti jsou ve Windows vypnuté (Přizpůsobení → Barvy). Neprůhledný vzhled se používá, dokud je nezapnete.</value></data>
-  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>Je zapnutý vysoký kontrast: Backpack používá neprůhledné plochy a žádnou záři.</value></data>
+  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>Je zapnutý vysoký kontrast: Space.tools používá neprůhledné plochy a žádnou záři.</value></data>
   <data name="Material.Note" xml:space="preserve"><value>Nabídky a popisky jsou samostatná místní okna; Windows jim systémový materiál nedává, proto mají hustou výplň.</value></data>
   <data name="Glow.Title" xml:space="preserve"><value>Záře zvýraznění</value></data>
   <data name="Glow.Enable" xml:space="preserve"><value>Záře prvků zvýraznění</value></data>
@@ -848,7 +848,7 @@ V Nastavení → Aplikace můžete nastavit, aby × aplikaci ukončilo.</value><
   <data name="Glow.Intensity" xml:space="preserve"><value>Síla záře</value></data>
   <data name="Fonts.Ui.Title" xml:space="preserve"><value>Písmo nadpisů</value></data>
   <data name="Fonts.Ui" xml:space="preserve"><value>Nadpisy a název programu</value></data>
-  <data name="Fonts.UiHint" xml:space="preserve"><value>Nadpisy stránek a karet a název „Backpack“. Veškerý ostatní text zůstává kvůli čitelnosti ve standardním písmu. Ukládá se do profilu.</value></data>
+  <data name="Fonts.UiHint" xml:space="preserve"><value>Nadpisy stránek a karet a název „Space.tools“. Veškerý ostatní text zůstává kvůli čitelnosti ve standardním písmu. Ukládá se do profilu.</value></data>
   <data name="Fonts.UiNote" xml:space="preserve"><value>Obě písma jsou vestavěná a nejsou nainstalována ve Windows.</value></data>
   <data name="Fonts.Keycap.Title" xml:space="preserve"><value>Písmo kláves</value></data>
   <data name="Fonts.Keycap" xml:space="preserve"><value>Písmo popisků kláves</value></data>
@@ -936,7 +936,7 @@ V Nastavení → Aplikace můžete nastavit, aby × aplikaci ukončilo.</value><
   <data name="Plugins.Command.Hold" xml:space="preserve"><value>Funguje během držení</value></data>
   <data name="Plugins.Command.Off" xml:space="preserve"><value>K dispozici po zapnutí zásuvného modulu.</value></data>
   <data name="Plugins.Bundled.Title" xml:space="preserve"><value>Nenainstalované zásuvné moduly od tvůrce</value></data>
-  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>Dodávají se s Backpackem. Odebraný zásuvný modul se sám nevrátí; přidejte ho zde. Nastavení a klávesové zkratky dřívějších vestavěných nástrojů se přenesou. Potom každý zapněte — Backpack vás nejprve požádá o potvrzení důvěry.</value></data>
+  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>Dodávají se s Space.tools. Odebraný zásuvný modul se sám nevrátí; přidejte ho zde. Nastavení a klávesové zkratky dřívějších vestavěných nástrojů se přenesou. Potom každý zapněte — Space.tools vás nejprve požádá o potvrzení důvěry.</value></data>
   <data name="Plugins.Bundled.Import" xml:space="preserve"><value>Přidat zpět</value></data>
   <data name="Plugins.Bundled.Done" xml:space="preserve"><value>Přidáno: {0}. Zapněte zásuvné moduly v jejich kartách.</value></data>
   <data name="Draw.OpacityValue" xml:space="preserve"><value>Krytí: {0} %</value></data>
@@ -953,8 +953,8 @@ V Nastavení → Aplikace můžete nastavit, aby × aplikaci ukončilo.</value><
   <data name="Labels.SizeHint" xml:space="preserve"><value>Podíl standardní velikosti popisku.</value></data>
   <data name="Labels.OffsetX" xml:space="preserve"><value>Vodorovný posun</value></data>
   <data name="Labels.OffsetY" xml:space="preserve"><value>Svislý posun</value></data>
-  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>lupa kreslená Backpackem (zásuvnému modulu se nepředává žádný obraz obrazovky)</value></data>
-  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>ztmavení kolem oblasti, kreslené Backpackem</value></data>
+  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>lupa kreslená Space.tools (zásuvnému modulu se nepředává žádný obraz obrazovky)</value></data>
+  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>ztmavení kolem oblasti, kreslené Space.tools</value></data>
   <data name="Labels.MainSize" xml:space="preserve"><value>Velikost hlavního popisku</value></data>
   <data name="Labels.MainSizeHint" xml:space="preserve"><value>Podíl standardní velikosti popisku; v režimu dvou popisků je hlavní písmeno o něco menší.</value></data>
   <data name="Labels.OffsetHint" xml:space="preserve"><value>Od bezpečného bodu ve zvoleném rohu; kladné hodnoty posouvají ke středu plochy klávesy.</value></data>
@@ -968,7 +968,7 @@ V Nastavení → Aplikace můžete nastavit, aby × aplikaci ukončilo.</value><
   <data name="Surface.LiquidGlass" xml:space="preserve"><value>Liquid Glass</value></data>
   <data name="Surface.Neon" xml:space="preserve"><value>Backpack Neon</value></data>
   <data name="Surface.Standard.Hint" xml:space="preserve"><value>Klidné karty s jemným neutrálním ohraničením.</value></data>
-  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Skleněné karty s odleskem a světlým přechodovým ohraničením. Je to vzhled Backpacku, ne systémový efekt Windows; s Mica nebo Akrylem materiál prosvítá.</value></data>
+  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Skleněné karty s odleskem a světlým přechodovým ohraničením. Je to vzhled Space.tools, ne systémový efekt Windows; s Mica nebo Akrylem materiál prosvítá.</value></data>
   <data name="Surface.Neon.Hint" xml:space="preserve"><value>Nejtmavší základ, tenké ohraničení v barvě záře motivu a jemná záře na aktivních prvcích. Karty zůstávají klidné, pole jsou zřetelnější, výběr je nejjasnější. Text nezáří.</value></data>
   <data name="Surface.HighContrast" xml:space="preserve"><value>Je zapnutý vysoký kontrast: používá se standardní styl, dokud se nevypne.</value></data>
   <data name="Backdrop.Kind" xml:space="preserve"><value>Materiál</value></data>
@@ -990,10 +990,10 @@ V Nastavení → Aplikace můžete nastavit, aby × aplikaci ukončilo.</value><
   <data name="IndicatorStyle.Hint" xml:space="preserve"><value>Vzhled, který zásuvný modul Indikátor rozložení používá, když má Vzhled nastaven na „Styl indikátoru“. Kdy a kde se zobrazí, se nastavuje na stránce zásuvného modulu.</value></data>
   <data name="App.Shot.Hint" xml:space="preserve"><value>Sem se ukládají snímky obrazovky pořízené na kreslicím plátně.</value></data>
   <data name="Plugins.Creator" xml:space="preserve"><value>Od tvůrce</value></data>
-  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Dodáno s touto verzí Backpacku: nainstalovaný balíček odpovídá indexu dodávky podle kontrolního součtu SHA-256. Nejde o kryptografický podpis vydavatele.</value></data>
+  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Dodáno s touto verzí Space.tools: nainstalovaný balíček odpovídá indexu dodávky podle kontrolního součtu SHA-256. Nejde o kryptografický podpis vydavatele.</value></data>
   <data name="Note.ToolsArePlugins" xml:space="preserve"><value>Kreslení a indikátor rozložení jsou nyní zásuvné moduly: {0}. Vaše nastavení a klávesové zkratky byly přeneseny. Zůstávají vypnuté, dokud je nezapnete v Zásuvných modulech.</value></data>
-  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>kreslicí plátno kreslené Backpackem (zásuvný modul nedostává kresby ani obrazy obrazovky)</value></data>
-  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>indikátor nad obrazovkou kreslený Backpackem</value></data>
+  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>kreslicí plátno kreslené Space.tools (zásuvný modul nedostává kresby ani obrazy obrazovky)</value></data>
+  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>indikátor nad obrazovkou kreslený Space.tools</value></data>
   <data name="Plugins.Cap.input.layout" xml:space="preserve"><value>změny rozložení klávesnice (žádné stisky kláves)</value></data>
   <data name="Plugins.Display.Title" xml:space="preserve"><value>Zobrazení</value></data>
   <data name="Plugins.Symbol" xml:space="preserve"><value>Ikona</value></data>
@@ -1025,5 +1025,5 @@ V Nastavení → Aplikace můžete nastavit, aby × aplikaci ukončilo.</value><
   <data name="Snapshot.Button.Replace" xml:space="preserve"><value>Nahradit: zachytit novou oblast</value></data>
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Skrýt (snímek zůstane v paměti)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Smazat snímek</value></data>
-  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>snímek oblasti obrazovky vykreslený Backpackem (plugin obrázek nedostane)</value></data>
+  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>snímek oblasti obrazovky vykreslený Space.tools (plugin obrázek nedostane)</value></data>
 </root>

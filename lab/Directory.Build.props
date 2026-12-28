@@ -14,8 +14,8 @@
       Дата выпуска задаётся явно (скрипт упаковки, -ReleaseDate), а не берётся из времени сборки; пустая — сборка разработчика.
       Репозиторий обновлений («владелец/репозиторий» GitHub) задаёт владелец; пустой — «источник обновлений не настроен».
     -->
-    <VersionPrefix>0.4.0</VersionPrefix>
-    <VersionSuffix>preview.8</VersionSuffix>
+    <VersionPrefix>0.5.0</VersionPrefix>
+    <VersionSuffix>preview.1</VersionSuffix>
     <BackpackChannel>Preview</BackpackChannel>
     <BackpackReleaseDate></BackpackReleaseDate>
     <BackpackUpdateRepository></BackpackUpdateRepository>
@@ -26,7 +26,7 @@
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <Deterministic>true</Deterministic>
     <Authors>soobshoob</Authors>
-    <Product>Backpack</Product>
+    <Product>Space.tools (Backpack)</Product>
     <Copyright>Copyright soobshoob</Copyright>
   </PropertyGroup>
 </Project>

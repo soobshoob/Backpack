@@ -7,14 +7,14 @@
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <data name="About.Author" xml:space="preserve"><value>Autorius</value></data>
   <data name="About.AutoCheck" xml:space="preserve"><value>Tikrinti automatiškai</value></data>
-  <data name="About.AutoCheckHint" xml:space="preserve"><value>Kartą per dieną, kol veikia Backpack. Tik užklausa į GitHub; nustatymai ir įvestas tekstas niekada nesiunčiami.</value></data>
+  <data name="About.AutoCheckHint" xml:space="preserve"><value>Kartą per dieną, kol veikia Space.tools. Tik užklausa į GitHub; nustatymai ir įvestas tekstas niekada nesiunčiami.</value></data>
   <data name="About.Channel" xml:space="preserve"><value>Kanalas</value></data>
   <data name="About.ChannelHint" xml:space="preserve"><value>Stabilus niekada nesiūlo išankstinių versijų.</value></data>
   <data name="About.Check" xml:space="preserve"><value>Tikrinti</value></data>
   <data name="About.Checking" xml:space="preserve"><value>Tikrinama…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Tikrinti dabar</value></data>
   <data name="About.License" xml:space="preserve"><value>Licencija</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Backpack branduolys. Visas tekstas: failas LICENSE šalia programos ir šaltinio saugykloje; autorių teisių pranešimas yra NOTICE. Papildinių SDK ir kūrėjo papildiniams taikomos atskiros sąlygos (LICENSE-STATUS.md). Mygtukas atveria oficialų puslapį.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Space.tools branduolys. Visas tekstas: failas LICENSE šalia programos ir šaltinio saugykloje; autorių teisių pranešimas yra NOTICE. Papildinių SDK ir kūrėjo papildiniams taikomos atskiros sąlygos (LICENSE-STATUS.md). Mygtukas atveria oficialų puslapį.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>Autorius dar nepasirinko projekto licencijos.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>dar nepasirinkta</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>nenustatyta</value></data>
@@ -28,8 +28,8 @@
   <data name="About.ThirdParty" xml:space="preserve"><value>Trečiųjų šalių komponentai</value></data>
   <data name="About.ThirdPartyLine" xml:space="preserve"><value>{0} · {1}</value></data>
   <data name="About.ThirdPartyNote" xml:space="preserve"><value>Licencijų tekstai yra aplanke Licenses šalia programos.</value></data>
-  <data name="About.Title" xml:space="preserve"><value>Backpack</value></data>
-  <data name="About.UpdateNote" xml:space="preserve"><value>Backpack niekada pats neatsisiunčia ir nepaleidžia naujinimų: atsisiuntimo puslapis atsiveria naršyklėje.</value></data>
+  <data name="About.Title" xml:space="preserve"><value>Space.tools (Backpack)</value></data>
+  <data name="About.UpdateNote" xml:space="preserve"><value>Space.tools niekada pats neatsisiunčia ir nepaleidžia naujinimų: atsisiuntimo puslapis atsiveria naršyklėje.</value></data>
   <data name="About.Updates" xml:space="preserve"><value>Naujinimai</value></data>
   <data name="About.UpdateSource" xml:space="preserve"><value>Leidimų šaltinis</value></data>
   <data name="About.UpdateSourceNone" xml:space="preserve"><value>Šioje versijoje nenustatyta leidimų saugykla, todėl naujinimų patikrinti negalima.</value></data>
@@ -53,7 +53,7 @@
   <data name="App.Language.Title" xml:space="preserve"><value>Kalba</value></data>
   <data name="App.Theme" xml:space="preserve"><value>Šviesi ar tamsi</value></data>
   <data name="App.Theme.Dark" xml:space="preserve"><value>Tamsi</value></data>
-  <data name="App.Theme.Hint" xml:space="preserve"><value>Šviesūs arba tamsūs Backpack langai. Klavišai, indikatorius ir pelė išlaiko savo spalvas.</value></data>
+  <data name="App.Theme.Hint" xml:space="preserve"><value>Šviesūs arba tamsūs Space.tools langai. Klavišai, indikatorius ir pelė išlaiko savo spalvas.</value></data>
   <data name="App.Theme.Light" xml:space="preserve"><value>Šviesi</value></data>
   <data name="App.Theme.System" xml:space="preserve"><value>Sistemos</value></data>
   <data name="App.Tray.Close" xml:space="preserve"><value>Pagrindinio lango uždarymas</value></data>
@@ -64,7 +64,7 @@
   <data name="App.Tray.Note" xml:space="preserve"><value>Windows nusprendžia, ar piktograma yra užduočių juostoje, ar po rodykle ^.</value></data>
   <data name="App.Autostart.Title" xml:space="preserve"><value>Paleistis</value></data>
   <data name="App.Autostart" xml:space="preserve"><value>Paleisti kartu su Windows</value></data>
-  <data name="App.Autostart.Hint" xml:space="preserve"><value>Backpack paleidžiama pranešimų srityje prisijungus prie Windows. Administratoriaus teisių nereikia.</value></data>
+  <data name="App.Autostart.Hint" xml:space="preserve"><value>Space.tools paleidžiama pranešimų srityje prisijungus prie Windows. Administratoriaus teisių nereikia.</value></data>
   <data name="App.Autostart.OtherCopy" xml:space="preserve"><value>Automatinis paleidimas nustatytas kitai kopijai: {0}. Įjunkite, kad vietoj jos būtų paleidžiama ši kopija.</value></data>
   <data name="App.Autostart.Missing" xml:space="preserve"><value>Automatinis paleidimas nurodo failą, kurio nebėra: {0}. Įjunkite, kad būtų paleidžiama ši kopija.</value></data>
   <data name="App.Autostart.Disabled" xml:space="preserve"><value>Išjungta Windows paleisties programų sąraše. Įjunkite čia, kad vėl leistumėte.</value></data>
@@ -143,7 +143,7 @@
   <data name="Demo.TrailFade.Title" xml:space="preserve"><value>Blunkantis pėdsakas</value></data>
   <data name="Demo.TrailNone.Text" xml:space="preserve"><value>Kiekviena nauja raidė pakeičia ankstesnę; ekrane tik dabartinis klavišas.</value></data>
   <data name="Demo.TrailNone.Title" xml:space="preserve"><value>Ramus rašymas</value></data>
-  <data name="Demo.WindowTitle" xml:space="preserve"><value>Backpack — pavyzdys</value></data>
+  <data name="Demo.WindowTitle" xml:space="preserve"><value>Space.tools — pavyzdys</value></data>
   <data name="Diag.BuildError" xml:space="preserve"><value>Nepavyko sudaryti diagnostikos: {0}</value></data>
   <data name="Diag.Checklist" xml:space="preserve"><value>1. Perdanga ekrano apačioje neperima židinio: rašykite Užrašų knygelėje — žymeklis lieka Užrašų knygelėje.
 2. Spustelėkite klavišą perdangoje — spustelėjimas pasiekia apačioje esantį langą.
@@ -183,7 +183,7 @@ Režimui compare: tie patys žingsniai; palyginkite EventsTotal ir Comparator pa
   <data name="Diag.Layout.NotStarted" xml:space="preserve"><value>nepaleista</value></data>
   <data name="Diag.Layout.Off" xml:space="preserve"><value>išjungta</value></data>
   <data name="Diag.Layout.Polling" xml:space="preserve"><value>stebima</value></data>
-  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   užklausos {0}: nėra lango {1}, nėra HKL {2}, Backpack langai {3}; atskaitos {4}; parodyta lange {5}, perjungiant {6}, paslėpta nustatymu {7}</value></data>
+  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   užklausos {0}: nėra lango {1}, nėra HKL {2}, Space.tools langai {3}; atskaitos {4}; parodyta lange {5}, perjungiant {6}, paslėpta nustatymu {7}</value></data>
   <data name="Diag.Layout.Source" xml:space="preserve"><value>   HKL šaltinis: lango su židiniu gija {0}, aktyvus langas {1}, lango savininkas {2}; židinio gija ≠ lango gija: {3}; židinio HKL ≠ savininko HKL: {4}</value></data>
   <data name="Diag.ModeFromSettings" xml:space="preserve"><value>Režimas: {0}, pagrindinis šaltinis: {1}, rodymo laikas: {2} ms (iš nustatymų)</value></data>
   <data name="Diag.ModeOverride" xml:space="preserve"><value>Režimas: {0}, pagrindinis šaltinis: {1}, rodymo laikas: {2} ms (--linger-ms)</value></data>
@@ -212,7 +212,7 @@ Režimui compare: tie patys žingsniai; palyginkite EventsTotal ir Comparator pa
   <data name="Diag.UpToUs" xml:space="preserve"><value>≤{0} µs</value></data>
   <data name="Diag.Us" xml:space="preserve"><value>{0} µs</value></data>
   <data name="Diag.Visible" xml:space="preserve"><value>matoma</value></data>
-  <data name="Diag.WindowTitle" xml:space="preserve"><value>Backpack — diagnostika</value></data>
+  <data name="Diag.WindowTitle" xml:space="preserve"><value>Space.tools — diagnostika</value></data>
   <data name="Dialog.Cancel" xml:space="preserve"><value>Atšaukti</value></data>
   <data name="Dialog.Ok" xml:space="preserve"><value>Gerai</value></data>
   <data name="Draw.Clear" xml:space="preserve"><value>Išvalyti viską</value></data>
@@ -299,7 +299,7 @@ Režimui compare: tie patys žingsniai; palyginkite EventsTotal ir Comparator pa
   <data name="Help.ImageZoomHint" xml:space="preserve"><value>Spustelėkite, kad padidintumėte</value></data>
   <data name="Help.NothingFound" xml:space="preserve"><value>Nieko nerasta</value></data>
   <data name="Help.Search" xml:space="preserve"><value>Ieškoti žinyne</value></data>
-  <data name="Help.WindowTitle" xml:space="preserve"><value>Backpack žinynas — {0}</value></data>
+  <data name="Help.WindowTitle" xml:space="preserve"><value>Space.tools žinynas — {0}</value></data>
   <data name="Help.ZoomIn" xml:space="preserve"><value>Didesnis tekstas</value></data>
   <data name="Help.ZoomOut" xml:space="preserve"><value>Mažesnis tekstas</value></data>
   <data name="HelpSection.Diag.Title" xml:space="preserve"><value>Patikros</value></data>
@@ -348,7 +348,7 @@ Režimui compare: tie patys žingsniai; palyginkite EventsTotal ir Comparator pa
   <data name="Hotkeys.Hide.Title" xml:space="preserve"><value>Ką paslepia „slėpti rodinį“</value></data>
   <data name="Hotkeys.Hint" xml:space="preserve"><value>Šio kompiuterio nustatymai: profilio importas jų nekeičia. Spustelėkite lauką ir paspauskite derinį.</value></data>
   <data name="Hotkeys.Lens" xml:space="preserve"><value>Tiesioginis didinamasis stiklas</value></data>
-  <data name="Hotkeys.Note" xml:space="preserve"><value>F1 veikia tik „Backpack“ languose. Visuotinis spartusis klavišas perima tik savo derinį; kita įvestis neblokuojama. Laikant klavišus veiksmas nekartojamas.</value></data>
+  <data name="Hotkeys.Note" xml:space="preserve"><value>F1 veikia tik „Space.tools“ languose. Visuotinis spartusis klavišas perima tik savo derinį; kita įvestis neblokuojama. Laikant klavišus veiksmas nekartojamas.</value></data>
   <data name="Hotkeys.NotSet" xml:space="preserve"><value>nenustatyta</value></data>
   <data name="Hotkeys.PressKeys" xml:space="preserve"><value>Paspauskite derinį…</value></data>
   <data name="Hotkeys.Radial" xml:space="preserve"><value>Apskritasis meniu (piešimo režime)</value></data>
@@ -356,7 +356,7 @@ Režimui compare: tie patys žingsniai; palyginkite EventsTotal ir Comparator pa
   <data name="Hotkeys.Screenshot" xml:space="preserve"><value>Ekrano kopija (piešimo režime)</value></data>
   <data name="Hotkeys.ScreenshotNote" xml:space="preserve"><value>Ekrano kopijos klavišas veikia tik piešimo režime, todėl leidžiamas vienas klavišas, pvz., F2.</value></data>
   <data name="Hotkeys.Status.Busy" xml:space="preserve"><value>Naudoja kita programa. Pasirinkite kitą derinį.</value></data>
-  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Jau naudoja kitas „Backpack“ veiksmas.</value></data>
+  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Jau naudoja kitas „Space.tools“ veiksmas.</value></data>
   <data name="Hotkeys.Status.Failed" xml:space="preserve"><value>„Windows“ neužregistravo derinio.</value></data>
   <data name="Hotkeys.Status.Invalid" xml:space="preserve"><value>Reikia Ctrl, Alt arba Win ir kito klavišo.</value></data>
   <data name="Hotkeys.Status.NotSet" xml:space="preserve"><value>Nenustatyta.</value></data>
@@ -372,7 +372,7 @@ Režimui compare: tie patys žingsniai; palyginkite EventsTotal ir Comparator pa
   <data name="Keys.Chords" xml:space="preserve"><value>Klavišų jungimas</value></data>
   <data name="Keys.Chords.AnyHeld" xml:space="preserve"><value>Bet kurie kartu laikomi klavišai</value></data>
   <data name="Keys.Chords.Hint" xml:space="preserve"><value>Nepriklauso nuo „Visi klavišai / Tik deriniai“.</value></data>
-  <data name="Keys.Chords.Limits" xml:space="preserve"><value>„Backpack“ rodo tai, ką praneša klaviatūra ir „Windows“. Kai kuriuos derinius pirmiau perima „Windows“ ar kitos programos, o kai kurios klaviatūros negali jų pranešti.</value></data>
+  <data name="Keys.Chords.Limits" xml:space="preserve"><value>„Space.tools“ rodo tai, ką praneša klaviatūra ir „Windows“. Kai kuriuos derinius pirmiau perima „Windows“ ar kitos programos, o kai kurios klaviatūros negali jų pranešti.</value></data>
   <data name="Keys.Chords.Modifiers" xml:space="preserve"><value>Su Ctrl, Alt, Shift, Win</value></data>
   <data name="Keys.Chords.Note" xml:space="preserve"><value>Klavišai sudaro grupę tik tada, kai iš tiesų laikomi kartu ilgiau nei slenkstis; persidengiantys paspaudimai greitai rašant lieka atskiri.</value></data>
   <data name="Keys.Chords.Title" xml:space="preserve"><value>Kas sudaro derinį</value></data>
@@ -456,7 +456,7 @@ Režimui compare: tie patys žingsniai; palyginkite EventsTotal ir Comparator pa
   <data name="Mouse.SideButtons" xml:space="preserve"><value>Šoniniai mygtukai</value></data>
   <data name="Mouse.SideButtons.Hidden" xml:space="preserve"><value>Paslėpti</value></data>
   <data name="Mouse.SideButtons.Left" xml:space="preserve"><value>Kairėje</value></data>
-  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Rodoma: X1 (atgal) ir X2 (pirmyn). Pelės tvarkyklės perskirti mygtukai nepasiekia „Backpack“ kaip atskiri mygtukai.</value></data>
+  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Rodoma: X1 (atgal) ir X2 (pirmyn). Pelės tvarkyklės perskirti mygtukai nepasiekia „Space.tools“ kaip atskiri mygtukai.</value></data>
   <data name="Mouse.SideButtons.One" xml:space="preserve"><value>Vienas</value></data>
   <data name="Mouse.SideButtons.Right" xml:space="preserve"><value>Dešinėje</value></data>
   <data name="Mouse.SideButtons.Side" xml:space="preserve"><value>Pusė</value></data>
@@ -481,7 +481,7 @@ Režimui compare: tie patys žingsniai; palyginkite EventsTotal ir Comparator pa
   <data name="Outcome.Baseline" xml:space="preserve"><value>pradinė reikšmė įsiminta</value></data>
   <data name="Outcome.NoForeground" xml:space="preserve"><value>nėra aktyvaus lango</value></data>
   <data name="Outcome.NotStarted" xml:space="preserve"><value>dar nėra</value></data>
-  <data name="Outcome.OwnWindow" xml:space="preserve"><value>„Backpack“ langas (neskaičiuojamas)</value></data>
+  <data name="Outcome.OwnWindow" xml:space="preserve"><value>„Space.tools“ langas (neskaičiuojamas)</value></data>
   <data name="Outcome.ShownInWindow" xml:space="preserve"><value>parodyta: pakeitimas lange</value></data>
   <data name="Outcome.ShownWindowSwitch" xml:space="preserve"><value>parodyta: perėjimas į langą su kita kalba</value></data>
   <data name="Outcome.SuppressedWindowSwitch" xml:space="preserve"><value>neparodyta: perjungimas tarp langų (išjungta nustatymuose)</value></data>
@@ -504,7 +504,7 @@ Režimui compare: tie patys žingsniai; palyginkite EventsTotal ir Comparator pa
   <data name="Profile.Error.Name" xml:space="preserve"><value>Profilio pavadinimo nėra arba jis ilgesnis nei 64 simboliai.</value></data>
   <data name="Profile.Error.Newer" xml:space="preserve"><value>Profilis sukurtas naujesne versija (formatas {0}).</value></data>
   <data name="Profile.Error.NoSettings" xml:space="preserve"><value>Profilyje nėra nustatymų skyriaus.</value></data>
-  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Tai ne „Backpack“ profilio failas.</value></data>
+  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Tai ne „Space.tools“ profilio failas.</value></data>
   <data name="Profile.Error.NoVersion" xml:space="preserve"><value>Trūksta profilio formato versijos.</value></data>
   <data name="Profile.Error.ReadFailed" xml:space="preserve"><value>Nepavyko perskaityti profilio failo ({0}).</value></data>
   <data name="Profile.Error.Styles" xml:space="preserve"><value>Sąrašas „styles“ sugadintas arba per ilgas (daugiausia 16 stilių).</value></data>
@@ -523,8 +523,8 @@ Režimui compare: tie patys žingsniai; palyginkite EventsTotal ir Comparator pa
   <data name="Profiles.Duplicate" xml:space="preserve"><value>Dubliuoti</value></data>
   <data name="Profiles.Error.Name" xml:space="preserve"><value>Įveskite 1–64 simbolių pavadinimą.</value></data>
   <data name="Profiles.Export" xml:space="preserve"><value>Eksportuoti…</value></data>
-  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>„Windows“ failų dialogai naudoja „Windows“ temą ir kalbą, o ne „Backpack“ nustatymus.</value></data>
-  <data name="Profiles.FileFilter" xml:space="preserve"><value>„Backpack“ profilis</value></data>
+  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>„Windows“ failų dialogai naudoja „Windows“ temą ir kalbą, o ne „Space.tools“ nustatymus.</value></data>
+  <data name="Profiles.FileFilter" xml:space="preserve"><value>„Space.tools“ profilis</value></data>
   <data name="Profiles.Import" xml:space="preserve"><value>Importuoti…</value></data>
   <data name="Profiles.Imported.Later" xml:space="preserve"><value>Vėliau</value></data>
   <data name="Profiles.Imported.Message" xml:space="preserve"><value>Profilis „{0}“ įtrauktas į sąrašą. Įkelti jį dabar?</value></data>
@@ -569,7 +569,7 @@ Režimui compare: tie patys žingsniai; palyginkite EventsTotal ir Comparator pa
   <data name="Settings.Problem.Enum" xml:space="preserve"><value>{0}: „{1}“ nėra viena iš {2}; naudojama numatytoji reikšmė.</value></data>
   <data name="Settings.Problem.Integer" xml:space="preserve"><value>{0}: tikimasi sveikojo skaičiaus; naudojama {1}.</value></data>
   <data name="Settings.Problem.Newer" xml:space="preserve"><value>Nustatymus įrašė naujesnė versija (formatas {0}); naudojami numatytieji nustatymai, failas neperrašomas.</value></data>
-  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>Failas nėra „Backpack“ nustatymų failas; naudojami numatytieji nustatymai.</value></data>
+  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>Failas nėra „Space.tools“ nustatymų failas; naudojami numatytieji nustatymai.</value></data>
   <data name="Settings.Problem.NotObject" xml:space="preserve"><value>Nustatymų faile nėra JSON objekto; naudojami numatytieji nustatymai.</value></data>
   <data name="Settings.Problem.NotSection" xml:space="preserve"><value>„{0}“ turi būti objektas; jam naudojamos numatytosios reikšmės.</value></data>
   <data name="Settings.Problem.NoVersion" xml:space="preserve"><value>Trūksta nustatymų formato versijos; naudojami numatytieji nustatymai.</value></data>
@@ -582,13 +582,13 @@ Režimui compare: tie patys žingsniai; palyginkite EventsTotal ir Comparator pa
   <data name="Settings.Problem.Unsupported" xml:space="preserve"><value>Nepalaikoma nustatymų formato versija: {0}; naudojami numatytieji nustatymai.</value></data>
   <data name="Settings.ResetSection" xml:space="preserve"><value>Atkurti skyrių</value></data>
   <data name="Settings.ToTray" xml:space="preserve"><value>Sumažinti į pranešimų sritį</value></data>
-  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Paslepia visus „Backpack“ langus; rodinys toliau veikia. Grąžinkite juos pranešimų srities piktograma.</value></data>
-  <data name="Settings.WindowTitle" xml:space="preserve"><value>Backpack</value></data>
+  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Paslepia visus „Space.tools“ langus; rodinys toliau veikia. Grąžinkite juos pranešimų srities piktograma.</value></data>
+  <data name="Settings.WindowTitle" xml:space="preserve"><value>Space.tools</value></data>
   <data name="Style.Error.Id" xml:space="preserve"><value>Stiliaus identifikatorius netinkamas.</value></data>
   <data name="Style.Error.Kind" xml:space="preserve"><value>Nežinoma stiliaus rūšis (tikimasi keycap, indicator arba mouse).</value></data>
-  <data name="Style.Error.Newer" xml:space="preserve"><value>Stilius sukurtas naujesne „Backpack“ versija (formatas {0}). Atnaujinkite „Backpack“, kad galėtumėte jį naudoti.</value></data>
+  <data name="Style.Error.Newer" xml:space="preserve"><value>Stilius sukurtas naujesne „Space.tools“ versija (formatas {0}). Atnaujinkite „Space.tools“, kad galėtumėte jį naudoti.</value></data>
   <data name="Style.Error.NoLook" xml:space="preserve"><value>Stilius neturi skyriaus „look“.</value></data>
-  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Tai ne „Backpack“ stiliaus failas.</value></data>
+  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Tai ne „Space.tools“ stiliaus failas.</value></data>
   <data name="Style.Error.TooLarge" xml:space="preserve"><value>Stiliaus failas per didelis (daugiau nei 64 KB).</value></data>
   <data name="Style.ImportedName" xml:space="preserve"><value>{0} (importuotas)</value></data>
   <data name="Style.IndicatorAccent" xml:space="preserve"><value>Akcentas</value></data>
@@ -621,7 +621,7 @@ Režimui compare: tie patys žingsniai; palyginkite EventsTotal ir Comparator pa
   <data name="Styles.Delete.Message" xml:space="preserve"><value>Ištrinti stilių „{0}“? Jį naudojantys profiliai išlaikys išvaizdą: parametrai saugomi profilyje.</value></data>
   <data name="Styles.Delete.Title" xml:space="preserve"><value>Ištrinti stilių</value></data>
   <data name="Styles.Duplicate" xml:space="preserve"><value>Dubliuoti</value></data>
-  <data name="Styles.FileFilter" xml:space="preserve"><value>„Backpack“ stilius</value></data>
+  <data name="Styles.FileFilter" xml:space="preserve"><value>„Space.tools“ stilius</value></data>
   <data name="Styles.FolderFailed" xml:space="preserve"><value>Nepavyko atverti aplanko {0}.</value></data>
   <data name="Styles.Imported.Added" xml:space="preserve"><value>Stilius „{0}“ įtrauktas į katalogą.</value></data>
   <data name="Styles.Imported.OtherKind" xml:space="preserve"><value>Stilius „{0}“ įtrauktas į kito elemento katalogą (klavišai, indikatorius ar pelė).</value></data>
@@ -650,28 +650,28 @@ Režimui compare: tie patys žingsniai; palyginkite EventsTotal ir Comparator pa
   <data name="Styles.Status.Modified" xml:space="preserve"><value>Pagal {0} • pakeista. Įrašykite jį kaip savo stilių arba atkurkite originalą.</value></data>
   <data name="Styles.Status.Selected" xml:space="preserve"><value>Pasirinkta: {0}.</value></data>
   <data name="Tray.CombosOnly" xml:space="preserve"><value>Tik deriniai</value></data>
-  <data name="Tray.Exit" xml:space="preserve"><value>Išeiti iš „Backpack“</value></data>
+  <data name="Tray.Exit" xml:space="preserve"><value>Išeiti iš „Space.tools“</value></data>
   <data name="Tray.FirstHide.Exit" xml:space="preserve"><value>Verčiau išeiti</value></data>
   <data name="Tray.FirstHide.Message" xml:space="preserve"><value>Langas paslėptas; rodinys toliau veikia.
 
-„Backpack“ piktograma yra užduočių juostos pranešimų srityje. „Windows“ gali ją perkelti tarp paslėptų piktogramų (rodyklė ^).
+„Space.tools“ piktograma yra užduočių juostos pranešimų srityje. „Windows“ gali ją perkelti tarp paslėptų piktogramų (rodyklė ^).
 
-Spustelėkite piktogramą, kad grąžintumėte langus. Dešiniuoju pelės mygtuku atversite greituosius jungiklius ir „Išeiti iš „Backpack““.
+Spustelėkite piktogramą, kad grąžintumėte langus. Dešiniuoju pelės mygtuku atversite greituosius jungiklius ir „Išeiti iš „Space.tools““.
 
 Nustatymuose → Programa galite nustatyti, kad × užvertų programą.</value></data>
   <data name="Tray.FirstHide.Ok" xml:space="preserve"><value>Supratau</value></data>
-  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>„Backpack“ toliau veikia</value></data>
+  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>„Space.tools“ toliau veikia</value></data>
   <data name="Tray.Help" xml:space="preserve"><value>Žinynas</value></data>
   <data name="Tray.LayoutIndicator" xml:space="preserve"><value>Išdėstymo indikatorius</value></data>
   <data name="Tray.MouseCircle" xml:space="preserve"><value>Spustelėjimo apskritimas prie žymeklio</value></data>
   <data name="Tray.MouseIcon" xml:space="preserve"><value>Pelės piktograma prie žymeklio</value></data>
   <data name="Tray.MouseInRow" xml:space="preserve"><value>Pelės mygtukai eilutėje</value></data>
-  <data name="Tray.OpenSettings" xml:space="preserve"><value>Atverti „Backpack“</value></data>
+  <data name="Tray.OpenSettings" xml:space="preserve"><value>Atverti „Space.tools“</value></data>
   <data name="Tray.Profile" xml:space="preserve"><value>Profilis: {0}</value></data>
   <data name="Tray.ShowOverlay" xml:space="preserve"><value>Rodyti rodinį</value></data>
-  <data name="Tray.ShowWindows" xml:space="preserve"><value>Rodyti „Backpack“ langus</value></data>
-  <data name="Tray.Tooltip" xml:space="preserve"><value>Backpack</value></data>
-  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Backpack — rodinys paslėptas</value></data>
+  <data name="Tray.ShowWindows" xml:space="preserve"><value>Rodyti „Space.tools“ langus</value></data>
+  <data name="Tray.Tooltip" xml:space="preserve"><value>Space.tools</value></data>
+  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Space.tools — rodinys paslėptas</value></data>
   <data name="Unit.Ms" xml:space="preserve"><value>ms</value></data>
   <data name="Unit.Sec" xml:space="preserve"><value>s</value></data>
   <data name="Update.Available" xml:space="preserve"><value>Galima versija {0}.</value></data>
@@ -683,7 +683,7 @@ Nustatymuose → Programa galite nustatyti, kad × užvertų programą.</value><
   <data name="Update.RateLimited" xml:space="preserve"><value>„GitHub“ apribojo užklausų skaičių. Bandykite vėliau.</value></data>
   <data name="Update.Timeout" xml:space="preserve"><value>„GitHub“ neatsakė laiku.</value></data>
   <data name="Update.UpToDate" xml:space="preserve"><value>Turite naujausią šio kanalo versiją.</value></data>
-  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Langų tema dabar yra „Backpack Emerald“. Norėdami grįžti prie ankstesnės išvaizdos: Programos nustatymai → Spalvų tema → Klasikinė.</value></data>
+  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Langų tema dabar yra „Safyras“. Norėdami grįžti prie ankstesnės išvaizdos: Programos nustatymai → Spalvų tema → Klasikinė.</value></data>
   <data name="Note.PrivacyFailed" xml:space="preserve"><value>Dinaminis privatumas negalėjo stebėti įvesties fokuso ({0}, klaida {1}); klavišų rodymas lieka paslėptas, kol privatumas įjungtas.</value></data>
   <data name="Privacy.Status.Password" xml:space="preserve"><value>Apsaugotas laukas</value></data>
   <data name="Privacy.Status.BlockedApp" xml:space="preserve"><value>Paslėpta šiai programai</value></data>
@@ -727,7 +727,7 @@ Nustatymuose → Programa galite nustatyti, kad × užvertų programą.</value><
   <data name="Draw.Markers.Size" xml:space="preserve"><value>Žymės dydis</value></data>
   <data name="Draw.Markers.Note" xml:space="preserve"><value>Spustelėkite, kad padėtumėte kitą numerį, vilkite, kad jį perkeltumėte. Anuliavimas išlaiko nuoseklią numeraciją.</value></data>
   <data name="App.Palette.Title" xml:space="preserve"><value>Spalvų tema</value></data>
-  <data name="App.Palette.Hint" xml:space="preserve"><value>„Backpack“ langų spalvos. Nepriklauso nuo šviesaus ar tamsaus režimo ir nuo įrankių stilių (klavišai, Fokuso rėmelis).</value></data>
+  <data name="App.Palette.Hint" xml:space="preserve"><value>„Space.tools“ langų spalvos. Nepriklauso nuo šviesaus ar tamsaus režimo ir nuo įrankių stilių (klavišai, Fokuso rėmelis).</value></data>
   <data name="App.Palette" xml:space="preserve"><value>Spalvos</value></data>
   <data name="App.ReducedMotion" xml:space="preserve"><value>Mažinti judėjimą</value></data>
   <data name="App.ReducedMotionHint" xml:space="preserve"><value>Pradžios demonstracija nepasileidžia savaime.</value></data>
@@ -754,23 +754,23 @@ Nustatymuose → Programa galite nustatyti, kad × užvertų programą.</value><
   <data name="Commands.Category.Drawing" xml:space="preserve"><value>Piešimas</value></data>
   <data name="Commands.Category.Settings" xml:space="preserve"><value>Atverti nustatymus</value></data>
   <data name="Commands.Category.Plugins" xml:space="preserve"><value>Papildiniai</value></data>
-  <data name="Commands.AppOpen" xml:space="preserve"><value>Atverti „Backpack“</value></data>
+  <data name="Commands.AppOpen" xml:space="preserve"><value>Atverti „Space.tools“</value></data>
   <data name="Commands.ProfileNext" xml:space="preserve"><value>Įkelti kitą profilį</value></data>
   <data name="Commands.Drawing" xml:space="preserve"><value>Piešimas</value></data>
   <data name="Commands.MarkersReset" xml:space="preserve"><value>Atkurti numeraciją</value></data>
   <data name="Commands.Scope.Global" xml:space="preserve"><value>visuotinis</value></data>
-  <data name="Commands.Scope.Local" xml:space="preserve"><value>„Backpack“ languose</value></data>
+  <data name="Commands.Scope.Local" xml:space="preserve"><value>„Space.tools“ languose</value></data>
   <data name="Commands.Scope.Tool" xml:space="preserve"><value>tik įrankio viduje</value></data>
   <data name="Commands.LocalOnly" xml:space="preserve"><value>fiksuotas</value></data>
   <data name="Commands.Rules.Title" xml:space="preserve"><value>Taisyklės</value></data>
   <data name="Commands.Rules" xml:space="preserve"><value>Visuotiniams spartiesiems klavišams reikia Ctrl, Alt arba Win. Įrankių spartieji klavišai veikia tik tada, kai įrankis aktyvus (ten leidžiami vieni F2–F24). Klavišo laikymas nekartoja komandos; spartusis klavišas niekada nepraleidžia patvirtinimo.</value></data>
   <data name="Plugins.BuiltIn.Title" xml:space="preserve"><value>Integruoti įrankiai</value></data>
-  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>Klavišai ir pelė prie žymeklio yra „Backpack“ dalis; visa kita – papildiniai.</value></data>
+  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>Klavišai ir pelė prie žymeklio yra „Space.tools“ dalis; visa kita – papildiniai.</value></data>
   <data name="Plugins.On" xml:space="preserve"><value>įjungta</value></data>
   <data name="Plugins.Off" xml:space="preserve"><value>išjungta</value></data>
   <data name="Plugins.External.Title" xml:space="preserve"><value>Išoriniai papildiniai</value></data>
   <data name="Plugins.External.Hint" xml:space="preserve"><value>Žvaigždutė rodo papildinį šoniniame meniu. Ji papildinio neįjungia ir nepašalina.</value></data>
-  <data name="Plugins.TrustNote" xml:space="preserve"><value>Papildinys yra programa, veikianti su jūsų naudotojo teisėmis atskirame procese. „Backpack“ riboja, ką jam perduoda (jokios paslėptos įvesties, jokio laukų turinio, jokio ekrano), bet negali apsaugoti jūsų nuo kenkėjiško kodo. Įjunkite tik papildinius iš šaltinio, kuriuo pasitikite.</value></data>
+  <data name="Plugins.TrustNote" xml:space="preserve"><value>Papildinys yra programa, veikianti su jūsų naudotojo teisėmis atskirame procese. „Space.tools“ riboja, ką jam perduoda (jokios paslėptos įvesties, jokio laukų turinio, jokio ekrano), bet negali apsaugoti jūsų nuo kenkėjiško kodo. Įjunkite tik papildinius iš šaltinio, kuriuo pasitikite.</value></data>
   <data name="Plugins.SafeMode" xml:space="preserve"><value>Saugi paleistis: šioje sesijoje papildiniai nepaleidžiami (--no-plugins).</value></data>
   <data name="Plugins.Favorite" xml:space="preserve"><value>Meniu</value></data>
   <data name="Plugins.Details" xml:space="preserve"><value>Išsami informacija</value></data>
@@ -779,12 +779,12 @@ Nustatymuose → Programa galite nustatyti, kad × užvertų programą.</value><
   <data name="Plugins.Remove" xml:space="preserve"><value>Pašalinti</value></data>
   <data name="Plugins.Update" xml:space="preserve"><value>Atnaujinti iš failo</value></data>
   <data name="Plugins.Import" xml:space="preserve"><value>Importuoti papildinį</value></data>
-  <data name="Plugins.FileFilter" xml:space="preserve"><value>„Backpack“ papildinys</value></data>
+  <data name="Plugins.FileFilter" xml:space="preserve"><value>„Space.tools“ papildinys</value></data>
   <data name="Plugins.Imported" xml:space="preserve"><value>„{0}“ įdiegtas ir išjungtas. Atverkite jį, kad peržiūrėtumėte informaciją ir jį įjungtumėte.</value></data>
   <data name="Plugins.Updated" xml:space="preserve"><value>„{0}“ atnaujintas iš {1} į {2} ir lieka išjungtas, kol vėl jį įjungsite.</value></data>
   <data name="Plugins.ImportFailed" xml:space="preserve"><value>Paketas neįdiegtas:</value></data>
   <data name="Plugins.Trust.Title" xml:space="preserve"><value>Įjungti papildinį</value></data>
-  <data name="Plugins.Trust.Message" xml:space="preserve"><value>„{0}“ (autorius {1}) yra programa. Ji veiks atskirame procese su jūsų naudotojo teisėmis. „Backpack“ negali apsaugoti jūsų nuo kenkėjiško kodo papildinyje. Įjunkite jį, tik jei pasitikite jo šaltiniu.</value></data>
+  <data name="Plugins.Trust.Message" xml:space="preserve"><value>„{0}“ (autorius {1}) yra programa. Ji veiks atskirame procese su jūsų naudotojo teisėmis. „Space.tools“ negali apsaugoti jūsų nuo kenkėjiško kodo papildinyje. Įjunkite jį, tik jei pasitikite jo šaltiniu.</value></data>
   <data name="Plugins.Trust.Yes" xml:space="preserve"><value>Pasitikiu, įjungti</value></data>
   <data name="Plugins.Remove.Title" xml:space="preserve"><value>Pašalinti papildinį</value></data>
   <data name="Plugins.Remove.Message" xml:space="preserve"><value>Pašalinti „{0}“ ir jo nustatymus?</value></data>
@@ -826,7 +826,7 @@ Nustatymuose → Programa galite nustatyti, kad × užvertų programą.</value><
   <data name="App.More.Title" xml:space="preserve"><value>Daugiau šiame skyriuje</value></data>
   <data name="App.More.Hint" xml:space="preserve"><value>Šie puslapiai taip pat yra kairiajame meniu, skiltyje Programos nustatymai.</value></data>
   <data name="Material.Title" xml:space="preserve"><value>Lango medžiaga</value></data>
-  <data name="Material.Hint" xml:space="preserve"><value>Taikoma kiekvienam „Backpack“ langui: pačiam langui, šoniniam skydeliui, kortelėms, meniu ir dialogams. Tekstas ir valdikliai visada lieka nepermatomi.</value></data>
+  <data name="Material.Hint" xml:space="preserve"><value>Taikoma kiekvienam „Space.tools“ langui: pačiam langui, šoniniam skydeliui, kortelėms, meniu ir dialogams. Tekstas ir valdikliai visada lieka nepermatomi.</value></data>
   <data name="Material.Kind" xml:space="preserve"><value>Medžiaga</value></data>
   <data name="Material.Opaque" xml:space="preserve"><value>Nepermatoma</value></data>
   <data name="Material.Mica" xml:space="preserve"><value>Mica</value></data>
@@ -839,7 +839,7 @@ Nustatymuose → Programa galite nustatyti, kad × užvertų programą.</value><
   <data name="Material.Active" xml:space="preserve"><value>Dabar naudojama: {0}.</value></data>
   <data name="Material.Fallback.NotSupported" xml:space="preserve"><value>Mica ir Akrilui reikia „Windows 11“ 22H2 ar naujesnės versijos. Šiame kompiuteryje naudojama nepermatoma išvaizda.</value></data>
   <data name="Material.Fallback.TransparencyOff" xml:space="preserve"><value>Permatomumo efektai „Windows“ išjungti (Personalizavimas → Spalvos). Naudojama nepermatoma išvaizda, kol jų neįjungsite.</value></data>
-  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>Įjungtas didelis kontrastas: „Backpack“ naudoja nepermatomus paviršius ir be švytėjimo.</value></data>
+  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>Įjungtas didelis kontrastas: „Space.tools“ naudoja nepermatomus paviršius ir be švytėjimo.</value></data>
   <data name="Material.Note" xml:space="preserve"><value>Meniu ir patarimai yra atskiri iškylantieji langai; „Windows“ jiems nesuteikia sistemos medžiagos, todėl jie turi tankų užpildą.</value></data>
   <data name="Glow.Title" xml:space="preserve"><value>Akcento švytėjimas</value></data>
   <data name="Glow.Enable" xml:space="preserve"><value>Akcentinių elementų švytėjimas</value></data>
@@ -848,7 +848,7 @@ Nustatymuose → Programa galite nustatyti, kad × užvertų programą.</value><
   <data name="Glow.Intensity" xml:space="preserve"><value>Švytėjimo stiprumas</value></data>
   <data name="Fonts.Ui.Title" xml:space="preserve"><value>Antraščių šriftas</value></data>
   <data name="Fonts.Ui" xml:space="preserve"><value>Antraštės ir programos pavadinimas</value></data>
-  <data name="Fonts.UiHint" xml:space="preserve"><value>Puslapių ir kortelių antraštės bei pavadinimas „Backpack“. Visas kitas tekstas dėl įskaitomumo lieka standartiniu šriftu. Įrašoma į profilį.</value></data>
+  <data name="Fonts.UiHint" xml:space="preserve"><value>Puslapių ir kortelių antraštės bei pavadinimas „Space.tools“. Visas kitas tekstas dėl įskaitomumo lieka standartiniu šriftu. Įrašoma į profilį.</value></data>
   <data name="Fonts.UiNote" xml:space="preserve"><value>Abu šriftai yra integruoti ir neįdiegti „Windows“.</value></data>
   <data name="Fonts.Keycap.Title" xml:space="preserve"><value>Klavišų šriftas</value></data>
   <data name="Fonts.Keycap" xml:space="preserve"><value>Klavišų užrašų šriftas</value></data>
@@ -936,7 +936,7 @@ Nustatymuose → Programa galite nustatyti, kad × užvertų programą.</value><
   <data name="Plugins.Command.Hold" xml:space="preserve"><value>Veikia, kol laikoma</value></data>
   <data name="Plugins.Command.Off" xml:space="preserve"><value>Pasiekiama įjungus papildinį.</value></data>
   <data name="Plugins.Bundled.Title" xml:space="preserve"><value>Neįdiegti kūrėjo papildiniai</value></data>
-  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>Jie pateikiami kartu su „Backpack“. Pašalintas papildinys savaime negrąžinamas; pridėkite jį čia. Buvusių integruotų įrankių nustatymai ir spartieji klavišai perkeliami. Po to įjunkite kiekvieną — „Backpack“ pirmiausia paprašys patvirtinti pasitikėjimą.</value></data>
+  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>Jie pateikiami kartu su „Space.tools“. Pašalintas papildinys savaime negrąžinamas; pridėkite jį čia. Buvusių integruotų įrankių nustatymai ir spartieji klavišai perkeliami. Po to įjunkite kiekvieną — „Space.tools“ pirmiausia paprašys patvirtinti pasitikėjimą.</value></data>
   <data name="Plugins.Bundled.Import" xml:space="preserve"><value>Pridėti vėl</value></data>
   <data name="Plugins.Bundled.Done" xml:space="preserve"><value>Pridėta: {0}. Įjunkite papildinius jų kortelėse.</value></data>
   <data name="Draw.OpacityValue" xml:space="preserve"><value>Nepermatomumas: {0} %</value></data>
@@ -953,8 +953,8 @@ Nustatymuose → Programa galite nustatyti, kad × užvertų programą.</value><
   <data name="Labels.SizeHint" xml:space="preserve"><value>Standartinio užrašo dydžio dalis.</value></data>
   <data name="Labels.OffsetX" xml:space="preserve"><value>Horizontalus poslinkis</value></data>
   <data name="Labels.OffsetY" xml:space="preserve"><value>Vertikalus poslinkis</value></data>
-  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>„Backpack“ piešiamas didinamasis stiklas (papildiniui neperduodamas joks ekrano vaizdas)</value></data>
-  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>pritemdymas aplink sritį, piešiamas „Backpack“</value></data>
+  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>„Space.tools“ piešiamas didinamasis stiklas (papildiniui neperduodamas joks ekrano vaizdas)</value></data>
+  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>pritemdymas aplink sritį, piešiamas „Space.tools“</value></data>
   <data name="Labels.MainSize" xml:space="preserve"><value>Pagrindinio užrašo dydis</value></data>
   <data name="Labels.MainSizeHint" xml:space="preserve"><value>Standartinio užrašo dydžio dalis; dviejų užrašų režime pagrindinė raidė šiek tiek mažesnė.</value></data>
   <data name="Labels.OffsetHint" xml:space="preserve"><value>Nuo saugaus taško pasirinktame kampe; teigiamos reikšmės slenka link klavišo paviršiaus centro.</value></data>
@@ -968,7 +968,7 @@ Nustatymuose → Programa galite nustatyti, kad × užvertų programą.</value><
   <data name="Surface.LiquidGlass" xml:space="preserve"><value>Liquid Glass</value></data>
   <data name="Surface.Neon" xml:space="preserve"><value>Backpack Neon</value></data>
   <data name="Surface.Standard.Hint" xml:space="preserve"><value>Ramios kortelės su švelniais neutraliais rėmeliais.</value></data>
-  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Stiklinės kortelės su atspindžiu ir šviesiais gradientiniais rėmeliais. Tai „Backpack“ išvaizda, ne „Windows“ sistemos efektas; su Mica ar Akrilu medžiaga prasišviečia.</value></data>
+  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Stiklinės kortelės su atspindžiu ir šviesiais gradientiniais rėmeliais. Tai „Space.tools“ išvaizda, ne „Windows“ sistemos efektas; su Mica ar Akrilu medžiaga prasišviečia.</value></data>
   <data name="Surface.Neon.Hint" xml:space="preserve"><value>Tamsiausias pagrindas, ploni rėmeliai temos švytėjimo spalva ir švelnus švytėjimas ant aktyvių elementų. Kortelės lieka ramios, laukai aiškesni, žymėjimas ryškiausias. Tekstas nešviečia.</value></data>
   <data name="Surface.HighContrast" xml:space="preserve"><value>Įjungtas didelis kontrastas: naudojamas standartinis stilius, kol jis bus išjungtas.</value></data>
   <data name="Backdrop.Kind" xml:space="preserve"><value>Medžiaga</value></data>
@@ -990,10 +990,10 @@ Nustatymuose → Programa galite nustatyti, kad × užvertų programą.</value><
   <data name="IndicatorStyle.Hint" xml:space="preserve"><value>Išvaizda, kurią naudoja papildinys Išdėstymo indikatorius, kai jo Išvaizda nustatyta į „Indikatoriaus stilius“. Kada ir kur jis rodomas, nustatoma papildinio puslapyje.</value></data>
   <data name="App.Shot.Hint" xml:space="preserve"><value>Čia įrašomos ekrano kopijos, padarytos piešimo drobėje.</value></data>
   <data name="Plugins.Creator" xml:space="preserve"><value>Iš kūrėjo</value></data>
-  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Pateikta su šia „Backpack“ versija: įdiegtas paketas atitinka pristatymo indeksą pagal SHA-256 kontrolinę sumą. Tai nėra kriptografinis leidėjo parašas.</value></data>
+  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Pateikta su šia „Space.tools“ versija: įdiegtas paketas atitinka pristatymo indeksą pagal SHA-256 kontrolinę sumą. Tai nėra kriptografinis leidėjo parašas.</value></data>
   <data name="Note.ToolsArePlugins" xml:space="preserve"><value>Piešimas ir išdėstymo indikatorius dabar yra papildiniai: {0}. Jūsų nustatymai ir spartieji klavišai perkelti. Jie lieka išjungti, kol neįjungsite jų skiltyje Papildiniai.</value></data>
-  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>„Backpack“ piešiama piešimo drobė (papildinys negauna nei piešinių, nei ekrano vaizdų)</value></data>
-  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>„Backpack“ piešiamas indikatorius virš ekrano</value></data>
+  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>„Space.tools“ piešiama piešimo drobė (papildinys negauna nei piešinių, nei ekrano vaizdų)</value></data>
+  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>„Space.tools“ piešiamas indikatorius virš ekrano</value></data>
   <data name="Plugins.Cap.input.layout" xml:space="preserve"><value>klaviatūros išdėstymo pakeitimai (be klavišų paspaudimų)</value></data>
   <data name="Plugins.Display.Title" xml:space="preserve"><value>Rodinys</value></data>
   <data name="Plugins.Symbol" xml:space="preserve"><value>Piktograma</value></data>
@@ -1025,5 +1025,5 @@ Nustatymuose → Programa galite nustatyti, kad × užvertų programą.</value><
   <data name="Snapshot.Button.Replace" xml:space="preserve"><value>Pakeisti: užfiksuoti naują sritį</value></data>
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Slėpti (nuotrauka lieka atmintyje)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Ištrinti nuotrauką</value></data>
-  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>Backpack piešiama ekrano srities nuotrauka (papildinys negauna vaizdo)</value></data>
+  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>Space.tools piešiama ekrano srities nuotrauka (papildinys negauna vaizdo)</value></data>
 </root>

@@ -17,16 +17,16 @@ public class Phase4IBrandStyleTests
     public void Clean_install_selects_brand_keycaps_and_mouse_without_touching_tools()
     {
         var store = SettingsStore.Load(Path.Combine(Path.GetTempPath(), Guid.NewGuid().ToString("N"), "settings.json"));
-        Assert.Equal(BrandStyles.KeycapId, store.Current.Appearance.KeycapStyleId);
-        Assert.Equal(BrandStyles.MouseId, store.Current.Appearance.MouseLook.StyleId);
+        Assert.Equal(BrandStyles.SpaceKeycapId, store.Current.Appearance.KeycapStyleId);
+        Assert.Equal(BrandStyles.SpaceMouseId, store.Current.Appearance.MouseLook.StyleId);
         Assert.Equal(KeycapRenderer.Neon, store.Current.Appearance.Renderer);
         Assert.Equal(MouseRenderer.Neon, store.Current.Appearance.MouseLook.Renderer);
         // Только стили: остальные разделы — прежние значения по умолчанию.
         Assert.Equal(LabSettings.Default.Keys, store.Current.Keys);
         Assert.Equal(LabSettings.Default.MouseCursor, store.Current.MouseCursor);
         Assert.Equal(LabSettings.Default.Placement, store.Current.Placement);
-        Assert.True(StyleOps.Matches(store.Current, BuiltInStyles.Find(BrandStyles.KeycapId)!));
-        Assert.True(StyleOps.Matches(store.Current, BuiltInStyles.Find(BrandStyles.MouseId)!));
+        Assert.True(StyleOps.Matches(store.Current, BuiltInStyles.Find(BrandStyles.SpaceKeycapId)!));
+        Assert.True(StyleOps.Matches(store.Current, BuiltInStyles.Find(BrandStyles.SpaceMouseId)!));
     }
 
     [Fact]

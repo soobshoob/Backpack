@@ -19,7 +19,7 @@ namespace Backpack.Visual.Presentation;
 public sealed partial class DrawingWindow
 {
     private static readonly Brush ToolInk = Frozen(Color.FromRgb(0xF2, 0xF5, 0xF3));
-    private static readonly Brush SelectionInk = Frozen(Color.FromRgb(0x31, 0xC9, 0x9A));
+    private static readonly Brush SelectionInk = Frozen(Color.FromRgb(0x56, 0x8C, 0xFF));
 
     private readonly ShapeStabilizer _stabilizer = new(3);
     private Shape? _candidate;
@@ -468,7 +468,7 @@ public sealed partial class DrawingWindow
                   </Trigger>
                   <Trigger Property="Tag" Value="selected">
                     <Setter TargetName="Bd" Property="Background" Value="#FF0B6B4D" />
-                    <Setter TargetName="Bd" Property="BorderBrush" Value="#FF31C99A" />
+                    <Setter TargetName="Bd" Property="BorderBrush" Value="#FF568CFF" />
                   </Trigger>
                   <Trigger Property="IsEnabled" Value="False">
                     <Setter Property="Opacity" Value="0.4" />

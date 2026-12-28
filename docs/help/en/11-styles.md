@@ -21,7 +21,7 @@ A style is only the look of one element. Size, labels, animation, filters and po
 
 ![Example: one built-in style of each keycap renderer](../images/common/keycap-renderers.png)
 
-**Backpack Neon Emerald** is the style of a new installation: dark keycaps and mouse icon with a thin emerald line and a soft glow that gets stronger while a key or button is pressed. “Glow” on the style page sets its strength; 0 turns it off. If you used Backpack before, your styles stay as they were. “Reset section” returns this brand style.
+**Space Sapphire** is the style of a new installation: dark keycaps and mouse icon with a thin blue line. **Backpack Neon Emerald** is the same drawing with an emerald line and a soft glow that gets stronger while a key or button is pressed. “Glow” on the style page sets its strength; 0 turns it off. If you used Space.tools before, your styles stay as they were. “Reset section” returns this brand style.
 
 The 3D renderer shows the key from the front and slightly above: the label stands upright on the top face, the front face and slanted sides are visible, and a press lowers the top face together with the label. Most keys are square; service keys and Space are compact long keys; Enter can be L-shaped (“L-shaped Enter” on the same page).
 
@@ -40,7 +40,7 @@ The style actions are one compact row of icons: **save**, **save as new** | **du
 
 - “Export” writes the selected look to a `.backpack-style.json` file. “Import” checks the whole file first; a damaged or foreign file is rejected and nothing changes.
 - If a style with the same identifier but other parameters already exists, the imported one gets a new identifier and “(imported)” in the name; nothing is overwritten. The same style is not added twice.
-- A style file contains only data: colors, numbers and names. Backpack never loads code, XAML or programs from it.
+- A style file contains only data: colors, numbers and names. Space.tools never loads code, XAML or programs from it.
 - “Open styles folder” shows the folder with your styles next to the settings (see [Diagnostics and privacy](09-diagnostics-and-privacy.md)).
 
 ## Layout indicator: like keycaps or its own style

@@ -207,11 +207,11 @@ public static partial class UiTheme
 
         window.Style = Resources.StyleOf("Ko.Window");
         WindowShell.Attach(window);
-        window.Icon = Brand.LogoArt.WindowIcon(LogoColor());
+        window.Icon = Brand.LogoArt.WindowIcon(IconColor());
         void OnChanged()
         {
             WindowShell.ApplyMaterial(window);
-            window.Icon = Brand.LogoArt.WindowIcon(LogoColor());
+            window.Icon = Brand.LogoArt.WindowIcon(IconColor());
         }
 
         Changed += OnChanged;
@@ -226,6 +226,9 @@ public static partial class UiTheme
         uint c = UiPalettes.LogoColor(PaletteId, t_dark);
         return Color.FromRgb((byte)(c >> 16), (byte)(c >> 8), (byte)c);
     }
+
+    /// <summary>Цвет значка окна: у темы по умолчанию — null (градиент значка программы), у остальных — цвет логотипа темы.</summary>
+    public static Color? IconColor() => PaletteId == UiPalettes.DefaultId ? null : LogoColor();
 
     private static Color Rgb(uint c, byte a = 0xFF) => Color.FromArgb(a, (byte)(c >> 16), (byte)(c >> 8), (byte)c);
 
@@ -258,6 +261,7 @@ public static partial class UiTheme
         uint hover = values["Ko.HoverBrush"], text = values["Ko.TextBrush"], accent = values["Ko.AccentBrush"];
         r["Ko.PressedBrush"] = Solid(Rgb(UiPalettes.Mix(hover, text, dark ? 0.08 : 0.06)));
         r["Ko.LogoBrush"] = Solid(LogoColor());
+        r["Ko.LogoMarkBrush"] = PaletteId == UiPalettes.DefaultId ? Brand.LogoArt.IconBrush() : r["Ko.LogoBrush"];
         r["Ko.CaptionCloseBrush"] = Solid(Rgb(0xC42B1C));
         r["Ko.StageBrush"] = Solid(Rgb(dark ? UiPalettes.Mix(window, 0x000000, 0.25) : UiPalettes.Mix(window, accent, 0.05)));
         r["Ko.StagePanelBrush"] = Solid(Rgb(dark ? UiPalettes.Mix(card, 0xFFFFFF, 0.04) : 0xFFFFFF));

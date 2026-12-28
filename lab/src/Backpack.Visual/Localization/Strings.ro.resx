@@ -7,14 +7,14 @@
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <data name="About.Author" xml:space="preserve"><value>Autor</value></data>
   <data name="About.AutoCheck" xml:space="preserve"><value>Verifică automat</value></data>
-  <data name="About.AutoCheckHint" xml:space="preserve"><value>O dată pe zi, cât timp rulează Backpack. Doar o cerere către GitHub; setările și textul tastat nu sunt trimise niciodată.</value></data>
+  <data name="About.AutoCheckHint" xml:space="preserve"><value>O dată pe zi, cât timp rulează Space.tools. Doar o cerere către GitHub; setările și textul tastat nu sunt trimise niciodată.</value></data>
   <data name="About.Channel" xml:space="preserve"><value>Canal</value></data>
   <data name="About.ChannelHint" xml:space="preserve"><value>Stabil nu oferă niciodată versiuni de previzualizare.</value></data>
   <data name="About.Check" xml:space="preserve"><value>Verifică</value></data>
   <data name="About.Checking" xml:space="preserve"><value>Se verifică…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Verifică acum</value></data>
   <data name="About.License" xml:space="preserve"><value>Licență</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Nucleul Backpack. Textul complet: fișierul LICENSE de lângă program și din depozitul de cod; nota privind drepturile de autor este în NOTICE. SDK-ul de pluginuri și pluginurile creatorului au condiții separate (LICENSE-STATUS.md). Butonul deschide pagina oficială.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Nucleul Space.tools. Textul complet: fișierul LICENSE de lângă program și din depozitul de cod; nota privind drepturile de autor este în NOTICE. SDK-ul de pluginuri și pluginurile creatorului au condiții separate (LICENSE-STATUS.md). Butonul deschide pagina oficială.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>Autorul nu a ales încă licența proiectului.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>încă nealeasă</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>neconfigurat</value></data>
@@ -28,8 +28,8 @@
   <data name="About.ThirdParty" xml:space="preserve"><value>Componente terțe</value></data>
   <data name="About.ThirdPartyLine" xml:space="preserve"><value>{0} · {1}</value></data>
   <data name="About.ThirdPartyNote" xml:space="preserve"><value>Textele licențelor sunt în folderul Licenses de lângă program.</value></data>
-  <data name="About.Title" xml:space="preserve"><value>Backpack</value></data>
-  <data name="About.UpdateNote" xml:space="preserve"><value>Backpack nu descarcă și nu rulează niciodată singur actualizări: pagina de descărcare se deschide în browser.</value></data>
+  <data name="About.Title" xml:space="preserve"><value>Space.tools (Backpack)</value></data>
+  <data name="About.UpdateNote" xml:space="preserve"><value>Space.tools nu descarcă și nu rulează niciodată singur actualizări: pagina de descărcare se deschide în browser.</value></data>
   <data name="About.Updates" xml:space="preserve"><value>Actualizări</value></data>
   <data name="About.UpdateSource" xml:space="preserve"><value>Sursa versiunilor</value></data>
   <data name="About.UpdateSourceNone" xml:space="preserve"><value>În această versiune nu este setat depozitul cu versiuni, deci actualizările nu pot fi verificate.</value></data>
@@ -53,7 +53,7 @@
   <data name="App.Language.Title" xml:space="preserve"><value>Limbă</value></data>
   <data name="App.Theme" xml:space="preserve"><value>Luminos sau întunecat</value></data>
   <data name="App.Theme.Dark" xml:space="preserve"><value>Întunecat</value></data>
-  <data name="App.Theme.Hint" xml:space="preserve"><value>Ferestre luminoase sau întunecate ale Backpack. Tastele, indicatorul și mouse-ul își păstrează culorile.</value></data>
+  <data name="App.Theme.Hint" xml:space="preserve"><value>Ferestre luminoase sau întunecate ale Space.tools. Tastele, indicatorul și mouse-ul își păstrează culorile.</value></data>
   <data name="App.Theme.Light" xml:space="preserve"><value>Luminos</value></data>
   <data name="App.Theme.System" xml:space="preserve"><value>Sistem</value></data>
   <data name="App.Tray.Close" xml:space="preserve"><value>Închiderea ferestrei principale</value></data>
@@ -64,7 +64,7 @@
   <data name="App.Tray.Note" xml:space="preserve"><value>Windows decide dacă pictograma este pe bara de activități sau sub săgeata ^.</value></data>
   <data name="App.Autostart.Title" xml:space="preserve"><value>Pornire</value></data>
   <data name="App.Autostart" xml:space="preserve"><value>Pornește odată cu Windows</value></data>
-  <data name="App.Autostart.Hint" xml:space="preserve"><value>Backpack pornește în zona de notificare la conectarea în Windows. Nu sunt necesare drepturi de administrator.</value></data>
+  <data name="App.Autostart.Hint" xml:space="preserve"><value>Space.tools pornește în zona de notificare la conectarea în Windows. Nu sunt necesare drepturi de administrator.</value></data>
   <data name="App.Autostart.OtherCopy" xml:space="preserve"><value>Pornirea automată este setată pentru altă copie: {0}. Activați pentru a porni în schimb această copie.</value></data>
   <data name="App.Autostart.Missing" xml:space="preserve"><value>Pornirea automată indică un fișier care nu mai există: {0}. Activați pentru a porni această copie.</value></data>
   <data name="App.Autostart.Disabled" xml:space="preserve"><value>Dezactivat în lista aplicațiilor de pornire Windows. Activați aici pentru a o permite din nou.</value></data>
@@ -143,7 +143,7 @@
   <data name="Demo.TrailFade.Title" xml:space="preserve"><value>Urmă care se estompează</value></data>
   <data name="Demo.TrailNone.Text" xml:space="preserve"><value>Fiecare literă nouă o înlocuiește pe cea anterioară; doar tasta curentă este pe ecran.</value></data>
   <data name="Demo.TrailNone.Title" xml:space="preserve"><value>Tastare liniștită</value></data>
-  <data name="Demo.WindowTitle" xml:space="preserve"><value>Backpack — exemplu</value></data>
+  <data name="Demo.WindowTitle" xml:space="preserve"><value>Space.tools — exemplu</value></data>
   <data name="Diag.BuildError" xml:space="preserve"><value>Diagnosticarea nu a putut fi construită: {0}</value></data>
   <data name="Diag.Checklist" xml:space="preserve"><value>1. Suprapunerea din partea de jos a ecranului nu preia focusul: tastați în Notepad — cursorul rămâne în Notepad.
 2. Faceți clic pe o tastă din suprapunere — clicul ajunge la fereastra de dedesubt.
@@ -183,7 +183,7 @@ Pentru compare: aceiași pași; comparați EventsTotal și Comparator pe clase. 
   <data name="Diag.Layout.NotStarted" xml:space="preserve"><value>nepornit</value></data>
   <data name="Diag.Layout.Off" xml:space="preserve"><value>oprit</value></data>
   <data name="Diag.Layout.Polling" xml:space="preserve"><value>urmărit</value></data>
-  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   interogări {0}: fără fereastră {1}, fără HKL {2}, ferestre Backpack {3}; referințe {4}; afișat într-o fereastră {5}, la comutare {6}, ascuns de setare {7}</value></data>
+  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   interogări {0}: fără fereastră {1}, fără HKL {2}, ferestre Space.tools {3}; referințe {4}; afișat într-o fereastră {5}, la comutare {6}, ascuns de setare {7}</value></data>
   <data name="Diag.Layout.Source" xml:space="preserve"><value>   Sursa HKL: firul ferestrei cu focus {0}, fereastra activă {1}, proprietarul ferestrei {2}; firul focusului ≠ firul ferestrei: {3}; HKL-ul focusului ≠ HKL-ul proprietarului: {4}</value></data>
   <data name="Diag.ModeFromSettings" xml:space="preserve"><value>Mod: {0}, sursă principală: {1}, menținere: {2} ms (din setări)</value></data>
   <data name="Diag.ModeOverride" xml:space="preserve"><value>Mod: {0}, sursă principală: {1}, menținere: {2} ms (--linger-ms)</value></data>
@@ -212,7 +212,7 @@ Pentru compare: aceiași pași; comparați EventsTotal și Comparator pe clase. 
   <data name="Diag.UpToUs" xml:space="preserve"><value>≤{0} µs</value></data>
   <data name="Diag.Us" xml:space="preserve"><value>{0} µs</value></data>
   <data name="Diag.Visible" xml:space="preserve"><value>vizibilă</value></data>
-  <data name="Diag.WindowTitle" xml:space="preserve"><value>Backpack — diagnosticare</value></data>
+  <data name="Diag.WindowTitle" xml:space="preserve"><value>Space.tools — diagnosticare</value></data>
   <data name="Dialog.Cancel" xml:space="preserve"><value>Anulare</value></data>
   <data name="Dialog.Ok" xml:space="preserve"><value>OK</value></data>
   <data name="Draw.Clear" xml:space="preserve"><value>Șterge tot</value></data>
@@ -299,7 +299,7 @@ Pentru compare: aceiași pași; comparați EventsTotal și Comparator pe clase. 
   <data name="Help.ImageZoomHint" xml:space="preserve"><value>Faceți clic pentru mărire</value></data>
   <data name="Help.NothingFound" xml:space="preserve"><value>Nimic găsit</value></data>
   <data name="Help.Search" xml:space="preserve"><value>Căutare în ajutor</value></data>
-  <data name="Help.WindowTitle" xml:space="preserve"><value>Ajutor Backpack — {0}</value></data>
+  <data name="Help.WindowTitle" xml:space="preserve"><value>Ajutor Space.tools — {0}</value></data>
   <data name="Help.ZoomIn" xml:space="preserve"><value>Text mai mare</value></data>
   <data name="Help.ZoomOut" xml:space="preserve"><value>Text mai mic</value></data>
   <data name="HelpSection.Diag.Title" xml:space="preserve"><value>Verificări</value></data>
@@ -348,7 +348,7 @@ Pentru compare: aceiași pași; comparați EventsTotal și Comparator pe clase. 
   <data name="Hotkeys.Hide.Title" xml:space="preserve"><value>Ce ascunde „ascundere afișare”</value></data>
   <data name="Hotkeys.Hint" xml:space="preserve"><value>Setările acestui computer: importul unui profil nu le schimbă. Faceți clic într-un câmp și apăsați combinația.</value></data>
   <data name="Hotkeys.Lens" xml:space="preserve"><value>Lupă în timp real</value></data>
-  <data name="Hotkeys.Note" xml:space="preserve"><value>F1 rămâne local în ferestrele Backpack. O comandă rapidă globală interceptează doar propria combinație; alte intrări nu sunt blocate. Ținerea tastelor apăsate nu repetă acțiunea.</value></data>
+  <data name="Hotkeys.Note" xml:space="preserve"><value>F1 rămâne local în ferestrele Space.tools. O comandă rapidă globală interceptează doar propria combinație; alte intrări nu sunt blocate. Ținerea tastelor apăsate nu repetă acțiunea.</value></data>
   <data name="Hotkeys.NotSet" xml:space="preserve"><value>nesetat</value></data>
   <data name="Hotkeys.PressKeys" xml:space="preserve"><value>Apăsați o combinație…</value></data>
   <data name="Hotkeys.Radial" xml:space="preserve"><value>Meniu radial (în modul desen)</value></data>
@@ -356,7 +356,7 @@ Pentru compare: aceiași pași; comparați EventsTotal și Comparator pe clase. 
   <data name="Hotkeys.Screenshot" xml:space="preserve"><value>Captură de ecran (în modul desen)</value></data>
   <data name="Hotkeys.ScreenshotNote" xml:space="preserve"><value>Tasta de captură funcționează doar în modul desen, deci este permisă o singură tastă precum F2.</value></data>
   <data name="Hotkeys.Status.Busy" xml:space="preserve"><value>Folosită de alt program. Alegeți altă combinație.</value></data>
-  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Folosită deja de altă acțiune Backpack.</value></data>
+  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Folosită deja de altă acțiune Space.tools.</value></data>
   <data name="Hotkeys.Status.Failed" xml:space="preserve"><value>Windows nu a înregistrat combinația.</value></data>
   <data name="Hotkeys.Status.Invalid" xml:space="preserve"><value>Necesită Ctrl, Alt sau Win plus o altă tastă.</value></data>
   <data name="Hotkeys.Status.NotSet" xml:space="preserve"><value>Nesetat.</value></data>
@@ -372,7 +372,7 @@ Pentru compare: aceiași pași; comparați EventsTotal și Comparator pe clase. 
   <data name="Keys.Chords" xml:space="preserve"><value>Unirea tastelor</value></data>
   <data name="Keys.Chords.AnyHeld" xml:space="preserve"><value>Orice taste ținute împreună</value></data>
   <data name="Keys.Chords.Hint" xml:space="preserve"><value>Independent de „Toate tastele / Doar combinații”.</value></data>
-  <data name="Keys.Chords.Limits" xml:space="preserve"><value>Backpack arată ce raportează tastatura și Windows. Unele combinații sunt preluate mai întâi de Windows sau de alte aplicații, iar unele tastaturi nu le pot raporta.</value></data>
+  <data name="Keys.Chords.Limits" xml:space="preserve"><value>Space.tools arată ce raportează tastatura și Windows. Unele combinații sunt preluate mai întâi de Windows sau de alte aplicații, iar unele tastaturi nu le pot raporta.</value></data>
   <data name="Keys.Chords.Modifiers" xml:space="preserve"><value>Cu Ctrl, Alt, Shift, Win</value></data>
   <data name="Keys.Chords.Note" xml:space="preserve"><value>Tastele formează un grup doar dacă sunt ținute cu adevărat împreună mai mult decât pragul; apăsările suprapuse la tastarea rapidă rămân separate.</value></data>
   <data name="Keys.Chords.Title" xml:space="preserve"><value>Ce formează o combinație</value></data>
@@ -456,7 +456,7 @@ Pentru compare: aceiași pași; comparați EventsTotal și Comparator pe clase. 
   <data name="Mouse.SideButtons" xml:space="preserve"><value>Butoane laterale</value></data>
   <data name="Mouse.SideButtons.Hidden" xml:space="preserve"><value>Ascunse</value></data>
   <data name="Mouse.SideButtons.Left" xml:space="preserve"><value>Stânga</value></data>
-  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Afișate: X1 (înapoi) și X2 (înainte). Butoanele reatribuite de driverul mouse-ului nu ajung la Backpack ca butoane separate.</value></data>
+  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Afișate: X1 (înapoi) și X2 (înainte). Butoanele reatribuite de driverul mouse-ului nu ajung la Space.tools ca butoane separate.</value></data>
   <data name="Mouse.SideButtons.One" xml:space="preserve"><value>Unul</value></data>
   <data name="Mouse.SideButtons.Right" xml:space="preserve"><value>Dreapta</value></data>
   <data name="Mouse.SideButtons.Side" xml:space="preserve"><value>Latură</value></data>
@@ -481,7 +481,7 @@ Pentru compare: aceiași pași; comparați EventsTotal și Comparator pe clase. 
   <data name="Outcome.Baseline" xml:space="preserve"><value>valoarea inițială reținută</value></data>
   <data name="Outcome.NoForeground" xml:space="preserve"><value>nicio fereastră activă</value></data>
   <data name="Outcome.NotStarted" xml:space="preserve"><value>încă niciuna</value></data>
-  <data name="Outcome.OwnWindow" xml:space="preserve"><value>o fereastră Backpack (nu se ia în calcul)</value></data>
+  <data name="Outcome.OwnWindow" xml:space="preserve"><value>o fereastră Space.tools (nu se ia în calcul)</value></data>
   <data name="Outcome.ShownInWindow" xml:space="preserve"><value>afișat: modificare în fereastră</value></data>
   <data name="Outcome.ShownWindowSwitch" xml:space="preserve"><value>afișat: trecere la o fereastră cu altă limbă</value></data>
   <data name="Outcome.SuppressedWindowSwitch" xml:space="preserve"><value>neafișat: comutare între ferestre (dezactivat în setări)</value></data>
@@ -504,7 +504,7 @@ Pentru compare: aceiași pași; comparați EventsTotal și Comparator pe clase. 
   <data name="Profile.Error.Name" xml:space="preserve"><value>Numele profilului lipsește sau depășește 64 de caractere.</value></data>
   <data name="Profile.Error.Newer" xml:space="preserve"><value>Profilul a fost creat de o versiune mai nouă (formatul {0}).</value></data>
   <data name="Profile.Error.NoSettings" xml:space="preserve"><value>Profilul nu are o secțiune de setări.</value></data>
-  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Acesta nu este un fișier de profil Backpack.</value></data>
+  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Acesta nu este un fișier de profil Space.tools.</value></data>
   <data name="Profile.Error.NoVersion" xml:space="preserve"><value>Lipsește versiunea formatului profilului.</value></data>
   <data name="Profile.Error.ReadFailed" xml:space="preserve"><value>Fișierul profilului nu a putut fi citit ({0}).</value></data>
   <data name="Profile.Error.Styles" xml:space="preserve"><value>Lista „styles” este deteriorată sau prea lungă (cel mult 16 stiluri).</value></data>
@@ -523,8 +523,8 @@ Pentru compare: aceiași pași; comparați EventsTotal și Comparator pe clase. 
   <data name="Profiles.Duplicate" xml:space="preserve"><value>Duplicare</value></data>
   <data name="Profiles.Error.Name" xml:space="preserve"><value>Introduceți un nume de 1–64 de caractere.</value></data>
   <data name="Profiles.Export" xml:space="preserve"><value>Export…</value></data>
-  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>Dialogurile de fișiere Windows urmează tema și limba Windows, nu setările Backpack.</value></data>
-  <data name="Profiles.FileFilter" xml:space="preserve"><value>Profil Backpack</value></data>
+  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>Dialogurile de fișiere Windows urmează tema și limba Windows, nu setările Space.tools.</value></data>
+  <data name="Profiles.FileFilter" xml:space="preserve"><value>Profil Space.tools</value></data>
   <data name="Profiles.Import" xml:space="preserve"><value>Import…</value></data>
   <data name="Profiles.Imported.Later" xml:space="preserve"><value>Mai târziu</value></data>
   <data name="Profiles.Imported.Message" xml:space="preserve"><value>Profilul „{0}” a fost adăugat în listă. Îl încărcați acum?</value></data>
@@ -569,7 +569,7 @@ Pentru compare: aceiași pași; comparați EventsTotal și Comparator pe clase. 
   <data name="Settings.Problem.Enum" xml:space="preserve"><value>{0}: „{1}” nu este unul dintre {2}; se folosește valoarea implicită.</value></data>
   <data name="Settings.Problem.Integer" xml:space="preserve"><value>{0}: se așteaptă un număr întreg; se folosește {1}.</value></data>
   <data name="Settings.Problem.Newer" xml:space="preserve"><value>Setările au fost salvate de o versiune mai nouă (formatul {0}); se folosesc setările implicite, iar fișierul nu este suprascris.</value></data>
-  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>Fișierul nu este un fișier de setări Backpack; se folosesc setările implicite.</value></data>
+  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>Fișierul nu este un fișier de setări Space.tools; se folosesc setările implicite.</value></data>
   <data name="Settings.Problem.NotObject" xml:space="preserve"><value>Fișierul de setări nu conține un obiect JSON; se folosesc setările implicite.</value></data>
   <data name="Settings.Problem.NotSection" xml:space="preserve"><value>„{0}” trebuie să fie un obiect; pentru el se folosesc valorile implicite.</value></data>
   <data name="Settings.Problem.NoVersion" xml:space="preserve"><value>Lipsește versiunea formatului de setări; se folosesc setările implicite.</value></data>
@@ -582,13 +582,13 @@ Pentru compare: aceiași pași; comparați EventsTotal și Comparator pe clase. 
   <data name="Settings.Problem.Unsupported" xml:space="preserve"><value>Versiune de format al setărilor neacceptată: {0}; se folosesc setările implicite.</value></data>
   <data name="Settings.ResetSection" xml:space="preserve"><value>Resetare secțiune</value></data>
   <data name="Settings.ToTray" xml:space="preserve"><value>Minimizare în zona de notificare</value></data>
-  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Ascunde toate ferestrele Backpack; afișarea continuă să funcționeze. Readuceți-le cu pictograma din zona de notificare.</value></data>
-  <data name="Settings.WindowTitle" xml:space="preserve"><value>Backpack</value></data>
+  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Ascunde toate ferestrele Space.tools; afișarea continuă să funcționeze. Readuceți-le cu pictograma din zona de notificare.</value></data>
+  <data name="Settings.WindowTitle" xml:space="preserve"><value>Space.tools</value></data>
   <data name="Style.Error.Id" xml:space="preserve"><value>Identificatorul stilului nu este valid.</value></data>
   <data name="Style.Error.Kind" xml:space="preserve"><value>Tip de stil necunoscut (se așteaptă keycap, indicator sau mouse).</value></data>
-  <data name="Style.Error.Newer" xml:space="preserve"><value>Stilul a fost creat de un Backpack mai nou (formatul {0}). Actualizați Backpack pentru a-l folosi.</value></data>
+  <data name="Style.Error.Newer" xml:space="preserve"><value>Stilul a fost creat de un Space.tools mai nou (formatul {0}). Actualizați Space.tools pentru a-l folosi.</value></data>
   <data name="Style.Error.NoLook" xml:space="preserve"><value>Stilul nu are secțiunea „look”.</value></data>
-  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Acesta nu este un fișier de stil Backpack.</value></data>
+  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Acesta nu este un fișier de stil Space.tools.</value></data>
   <data name="Style.Error.TooLarge" xml:space="preserve"><value>Fișierul de stil este prea mare (peste 64 KB).</value></data>
   <data name="Style.ImportedName" xml:space="preserve"><value>{0} (importat)</value></data>
   <data name="Style.IndicatorAccent" xml:space="preserve"><value>Accent</value></data>
@@ -621,7 +621,7 @@ Pentru compare: aceiași pași; comparați EventsTotal și Comparator pe clase. 
   <data name="Styles.Delete.Message" xml:space="preserve"><value>Ștergeți stilul „{0}”? Profilurile care îl folosesc își păstrează aspectul: parametrii sunt stocați în profil.</value></data>
   <data name="Styles.Delete.Title" xml:space="preserve"><value>Ștergere stil</value></data>
   <data name="Styles.Duplicate" xml:space="preserve"><value>Duplicare</value></data>
-  <data name="Styles.FileFilter" xml:space="preserve"><value>Stil Backpack</value></data>
+  <data name="Styles.FileFilter" xml:space="preserve"><value>Stil Space.tools</value></data>
   <data name="Styles.FolderFailed" xml:space="preserve"><value>Dosarul {0} nu a putut fi deschis.</value></data>
   <data name="Styles.Imported.Added" xml:space="preserve"><value>Stilul „{0}” a fost adăugat în catalog.</value></data>
   <data name="Styles.Imported.OtherKind" xml:space="preserve"><value>Stilul „{0}” a fost adăugat în catalogul altui element (taste, indicator sau mouse).</value></data>
@@ -650,28 +650,28 @@ Pentru compare: aceiași pași; comparați EventsTotal și Comparator pe clase. 
   <data name="Styles.Status.Modified" xml:space="preserve"><value>Bazat pe {0} • modificat. Salvați-l ca stil propriu sau restabiliți originalul.</value></data>
   <data name="Styles.Status.Selected" xml:space="preserve"><value>Selectat: {0}.</value></data>
   <data name="Tray.CombosOnly" xml:space="preserve"><value>Doar combinații</value></data>
-  <data name="Tray.Exit" xml:space="preserve"><value>Ieșire din Backpack</value></data>
+  <data name="Tray.Exit" xml:space="preserve"><value>Ieșire din Space.tools</value></data>
   <data name="Tray.FirstHide.Exit" xml:space="preserve"><value>Ieșire în schimb</value></data>
   <data name="Tray.FirstHide.Message" xml:space="preserve"><value>Fereastra este ascunsă; afișarea continuă să funcționeze.
 
-Pictograma Backpack se află în zona de notificare a barei de activități. Windows o poate pune printre pictogramele ascunse (săgeata ^).
+Pictograma Space.tools se află în zona de notificare a barei de activități. Windows o poate pune printre pictogramele ascunse (săgeata ^).
 
-Faceți clic pe pictogramă pentru a readuce ferestrele. Clic dreapta pentru comutări rapide și „Ieșire din Backpack”.
+Faceți clic pe pictogramă pentru a readuce ferestrele. Clic dreapta pentru comutări rapide și „Ieșire din Space.tools”.
 
 Puteți face ca × să închidă aplicația în Setări → Aplicație.</value></data>
   <data name="Tray.FirstHide.Ok" xml:space="preserve"><value>Am înțeles</value></data>
-  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>Backpack rulează în continuare</value></data>
+  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>Space.tools rulează în continuare</value></data>
   <data name="Tray.Help" xml:space="preserve"><value>Ajutor</value></data>
   <data name="Tray.LayoutIndicator" xml:space="preserve"><value>Indicator de aspect</value></data>
   <data name="Tray.MouseCircle" xml:space="preserve"><value>Cerc de clic la indicator</value></data>
   <data name="Tray.MouseIcon" xml:space="preserve"><value>Pictograma mouse-ului la indicator</value></data>
   <data name="Tray.MouseInRow" xml:space="preserve"><value>Butoanele mouse-ului în rând</value></data>
-  <data name="Tray.OpenSettings" xml:space="preserve"><value>Deschidere Backpack</value></data>
+  <data name="Tray.OpenSettings" xml:space="preserve"><value>Deschidere Space.tools</value></data>
   <data name="Tray.Profile" xml:space="preserve"><value>Profil: {0}</value></data>
   <data name="Tray.ShowOverlay" xml:space="preserve"><value>Afișare</value></data>
-  <data name="Tray.ShowWindows" xml:space="preserve"><value>Afișare ferestre Backpack</value></data>
-  <data name="Tray.Tooltip" xml:space="preserve"><value>Backpack</value></data>
-  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Backpack — afișare ascunsă</value></data>
+  <data name="Tray.ShowWindows" xml:space="preserve"><value>Afișare ferestre Space.tools</value></data>
+  <data name="Tray.Tooltip" xml:space="preserve"><value>Space.tools</value></data>
+  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Space.tools — afișare ascunsă</value></data>
   <data name="Unit.Ms" xml:space="preserve"><value>ms</value></data>
   <data name="Unit.Sec" xml:space="preserve"><value>s</value></data>
   <data name="Update.Available" xml:space="preserve"><value>Versiunea {0} este disponibilă.</value></data>
@@ -683,7 +683,7 @@ Puteți face ca × să închidă aplicația în Setări → Aplicație.</value><
   <data name="Update.RateLimited" xml:space="preserve"><value>GitHub a limitat numărul de cereri. Încercați din nou mai târziu.</value></data>
   <data name="Update.Timeout" xml:space="preserve"><value>GitHub nu a răspuns la timp.</value></data>
   <data name="Update.UpToDate" xml:space="preserve"><value>Aveți cea mai recentă versiune pentru acest canal.</value></data>
-  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Tema ferestrelor este acum Backpack Emerald. Pentru a reveni la aspectul anterior: Setările aplicației → Temă de culori → Clasic.</value></data>
+  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Tema ferestrelor este acum Safir. Pentru a reveni la aspectul anterior: Setările aplicației → Temă de culori → Clasic.</value></data>
   <data name="Note.PrivacyFailed" xml:space="preserve"><value>Confidențialitatea dinamică nu a putut urmări focalizarea intrării ({0}, eroarea {1}); afișarea tastelor rămâne ascunsă cât timp confidențialitatea este activă.</value></data>
   <data name="Privacy.Status.Password" xml:space="preserve"><value>Câmp protejat</value></data>
   <data name="Privacy.Status.BlockedApp" xml:space="preserve"><value>Ascuns pentru această aplicație</value></data>
@@ -727,7 +727,7 @@ Puteți face ca × să închidă aplicația în Setări → Aplicație.</value><
   <data name="Draw.Markers.Size" xml:space="preserve"><value>Dimensiunea marcajului</value></data>
   <data name="Draw.Markers.Note" xml:space="preserve"><value>Faceți clic pentru a plasa următorul număr, trageți pentru a-l muta. Anularea păstrează numerotarea coerentă.</value></data>
   <data name="App.Palette.Title" xml:space="preserve"><value>Temă de culori</value></data>
-  <data name="App.Palette.Hint" xml:space="preserve"><value>Culorile ferestrelor Backpack. Independent de modul luminos sau întunecat și de stilurile instrumentelor (taste, cadrul Focalizare).</value></data>
+  <data name="App.Palette.Hint" xml:space="preserve"><value>Culorile ferestrelor Space.tools. Independent de modul luminos sau întunecat și de stilurile instrumentelor (taste, cadrul Focalizare).</value></data>
   <data name="App.Palette" xml:space="preserve"><value>Culori</value></data>
   <data name="App.ReducedMotion" xml:space="preserve"><value>Reducere mișcare</value></data>
   <data name="App.ReducedMotionHint" xml:space="preserve"><value>Demonstrația de pe Acasă nu pornește singură.</value></data>
@@ -754,23 +754,23 @@ Puteți face ca × să închidă aplicația în Setări → Aplicație.</value><
   <data name="Commands.Category.Drawing" xml:space="preserve"><value>Desen</value></data>
   <data name="Commands.Category.Settings" xml:space="preserve"><value>Deschidere setări</value></data>
   <data name="Commands.Category.Plugins" xml:space="preserve"><value>Pluginuri</value></data>
-  <data name="Commands.AppOpen" xml:space="preserve"><value>Deschidere Backpack</value></data>
+  <data name="Commands.AppOpen" xml:space="preserve"><value>Deschidere Space.tools</value></data>
   <data name="Commands.ProfileNext" xml:space="preserve"><value>Încărcare profil următor</value></data>
   <data name="Commands.Drawing" xml:space="preserve"><value>Desen</value></data>
   <data name="Commands.MarkersReset" xml:space="preserve"><value>Resetare numerotare</value></data>
   <data name="Commands.Scope.Global" xml:space="preserve"><value>global</value></data>
-  <data name="Commands.Scope.Local" xml:space="preserve"><value>în ferestrele Backpack</value></data>
+  <data name="Commands.Scope.Local" xml:space="preserve"><value>în ferestrele Space.tools</value></data>
   <data name="Commands.Scope.Tool" xml:space="preserve"><value>doar în instrument</value></data>
   <data name="Commands.LocalOnly" xml:space="preserve"><value>fix</value></data>
   <data name="Commands.Rules.Title" xml:space="preserve"><value>Reguli</value></data>
   <data name="Commands.Rules" xml:space="preserve"><value>Comenzile rapide globale necesită Ctrl, Alt sau Win. Comenzile rapide ale instrumentelor funcționează doar cât timp instrumentul este activ (acolo sunt permise F2–F24 singure). Ținerea unei taste nu repetă o comandă; o comandă rapidă nu sare niciodată peste o confirmare.</value></data>
   <data name="Plugins.BuiltIn.Title" xml:space="preserve"><value>Instrumente integrate</value></data>
-  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>Tastele și mouse-ul de lângă indicator fac parte din Backpack; restul sunt pluginuri.</value></data>
+  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>Tastele și mouse-ul de lângă indicator fac parte din Space.tools; restul sunt pluginuri.</value></data>
   <data name="Plugins.On" xml:space="preserve"><value>activat</value></data>
   <data name="Plugins.Off" xml:space="preserve"><value>dezactivat</value></data>
   <data name="Plugins.External.Title" xml:space="preserve"><value>Pluginuri externe</value></data>
   <data name="Plugins.External.Hint" xml:space="preserve"><value>Steaua afișează un plugin în meniul lateral. Nu îl activează și nu îl elimină.</value></data>
-  <data name="Plugins.TrustNote" xml:space="preserve"><value>Un plugin este un program care rulează cu drepturile dvs. de utilizator, în propriul proces. Backpack limitează ce îi transmite (fără intrare ascunsă, fără conținutul câmpurilor, fără ecran), dar nu vă poate proteja de cod dăunător. Activați doar pluginuri dintr-o sursă de încredere.</value></data>
+  <data name="Plugins.TrustNote" xml:space="preserve"><value>Un plugin este un program care rulează cu drepturile dvs. de utilizator, în propriul proces. Space.tools limitează ce îi transmite (fără intrare ascunsă, fără conținutul câmpurilor, fără ecran), dar nu vă poate proteja de cod dăunător. Activați doar pluginuri dintr-o sursă de încredere.</value></data>
   <data name="Plugins.SafeMode" xml:space="preserve"><value>Pornire sigură: pluginurile nu sunt pornite în această sesiune (--no-plugins).</value></data>
   <data name="Plugins.Favorite" xml:space="preserve"><value>În meniu</value></data>
   <data name="Plugins.Details" xml:space="preserve"><value>Detalii</value></data>
@@ -779,12 +779,12 @@ Puteți face ca × să închidă aplicația în Setări → Aplicație.</value><
   <data name="Plugins.Remove" xml:space="preserve"><value>Eliminare</value></data>
   <data name="Plugins.Update" xml:space="preserve"><value>Actualizare dintr-un fișier</value></data>
   <data name="Plugins.Import" xml:space="preserve"><value>Import plugin</value></data>
-  <data name="Plugins.FileFilter" xml:space="preserve"><value>Plugin Backpack</value></data>
+  <data name="Plugins.FileFilter" xml:space="preserve"><value>Plugin Space.tools</value></data>
   <data name="Plugins.Imported" xml:space="preserve"><value>„{0}” este instalat și dezactivat. Deschideți-l pentru a verifica detaliile și a-l activa.</value></data>
   <data name="Plugins.Updated" xml:space="preserve"><value>„{0}” a fost actualizat de la {1} la {2} și rămâne dezactivat până când îl reactivați.</value></data>
   <data name="Plugins.ImportFailed" xml:space="preserve"><value>Pachetul nu a fost instalat:</value></data>
   <data name="Plugins.Trust.Title" xml:space="preserve"><value>Activare plugin</value></data>
-  <data name="Plugins.Trust.Message" xml:space="preserve"><value>„{0}” de la {1} este un program. Va rula în propriul proces cu drepturile dvs. de utilizator. Backpack nu vă poate proteja de cod dăunător dintr-un plugin. Activați-l doar dacă aveți încredere în sursa lui.</value></data>
+  <data name="Plugins.Trust.Message" xml:space="preserve"><value>„{0}” de la {1} este un program. Va rula în propriul proces cu drepturile dvs. de utilizator. Space.tools nu vă poate proteja de cod dăunător dintr-un plugin. Activați-l doar dacă aveți încredere în sursa lui.</value></data>
   <data name="Plugins.Trust.Yes" xml:space="preserve"><value>Am încredere, activez</value></data>
   <data name="Plugins.Remove.Title" xml:space="preserve"><value>Eliminare plugin</value></data>
   <data name="Plugins.Remove.Message" xml:space="preserve"><value>Eliminați „{0}” și setările lui?</value></data>
@@ -826,7 +826,7 @@ Puteți face ca × să închidă aplicația în Setări → Aplicație.</value><
   <data name="App.More.Title" xml:space="preserve"><value>Mai multe în această secțiune</value></data>
   <data name="App.More.Hint" xml:space="preserve"><value>Aceste pagini sunt și în meniul din stânga, la Setările aplicației.</value></data>
   <data name="Material.Title" xml:space="preserve"><value>Materialul ferestrei</value></data>
-  <data name="Material.Hint" xml:space="preserve"><value>Se aplică fiecărei ferestre Backpack: fereastra însăși, panoul lateral, cardurile, meniurile și dialogurile. Textul și controalele rămân întotdeauna opace.</value></data>
+  <data name="Material.Hint" xml:space="preserve"><value>Se aplică fiecărei ferestre Space.tools: fereastra însăși, panoul lateral, cardurile, meniurile și dialogurile. Textul și controalele rămân întotdeauna opace.</value></data>
   <data name="Material.Kind" xml:space="preserve"><value>Material</value></data>
   <data name="Material.Opaque" xml:space="preserve"><value>Opac</value></data>
   <data name="Material.Mica" xml:space="preserve"><value>Mica</value></data>
@@ -839,7 +839,7 @@ Puteți face ca × să închidă aplicația în Setări → Aplicație.</value><
   <data name="Material.Active" xml:space="preserve"><value>În uz acum: {0}.</value></data>
   <data name="Material.Fallback.NotSupported" xml:space="preserve"><value>Mica și Acrilic necesită Windows 11 versiunea 22H2 sau mai nouă. Pe acest computer se folosește aspectul opac.</value></data>
   <data name="Material.Fallback.TransparencyOff" xml:space="preserve"><value>Efectele de transparență sunt dezactivate în Windows (Personalizare → Culori). Se folosește aspectul opac până le activați.</value></data>
-  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>Contrastul ridicat este activ: Backpack folosește suprafețe opace și fără strălucire.</value></data>
+  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>Contrastul ridicat este activ: Space.tools folosește suprafețe opace și fără strălucire.</value></data>
   <data name="Material.Note" xml:space="preserve"><value>Meniurile și sfaturile ecran sunt ferestre pop-up separate; Windows nu le dă materialul de sistem, așa că folosesc o umplere densă.</value></data>
   <data name="Glow.Title" xml:space="preserve"><value>Strălucire de accent</value></data>
   <data name="Glow.Enable" xml:space="preserve"><value>Strălucirea elementelor de accent</value></data>
@@ -848,7 +848,7 @@ Puteți face ca × să închidă aplicația în Setări → Aplicație.</value><
   <data name="Glow.Intensity" xml:space="preserve"><value>Intensitatea strălucirii</value></data>
   <data name="Fonts.Ui.Title" xml:space="preserve"><value>Fontul titlurilor</value></data>
   <data name="Fonts.Ui" xml:space="preserve"><value>Titlurile și numele programului</value></data>
-  <data name="Fonts.UiHint" xml:space="preserve"><value>Titlurile paginilor și cardurilor și numele „Backpack”. Restul textului rămâne în fontul standard, pentru lizibilitate. Se salvează în profil.</value></data>
+  <data name="Fonts.UiHint" xml:space="preserve"><value>Titlurile paginilor și cardurilor și numele „Space.tools”. Restul textului rămâne în fontul standard, pentru lizibilitate. Se salvează în profil.</value></data>
   <data name="Fonts.UiNote" xml:space="preserve"><value>Ambele fonturi sunt integrate și nu sunt instalate în Windows.</value></data>
   <data name="Fonts.Keycap.Title" xml:space="preserve"><value>Fontul tastelor</value></data>
   <data name="Fonts.Keycap" xml:space="preserve"><value>Fontul etichetelor tastelor</value></data>
@@ -936,7 +936,7 @@ Puteți face ca × să închidă aplicația în Setări → Aplicație.</value><
   <data name="Plugins.Command.Hold" xml:space="preserve"><value>Funcționează cât timp e ținută</value></data>
   <data name="Plugins.Command.Off" xml:space="preserve"><value>Disponibil după activarea pluginului.</value></data>
   <data name="Plugins.Bundled.Title" xml:space="preserve"><value>Pluginuri de la creator neinstalate</value></data>
-  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>Vin împreună cu Backpack. Un plugin eliminat nu este readăugat de la sine; adăugați-l aici. Setările și comenzile rapide ale fostelor instrumente integrate se transferă. Apoi activați-le pe fiecare — Backpack vă cere mai întâi să confirmați încrederea.</value></data>
+  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>Vin împreună cu Space.tools. Un plugin eliminat nu este readăugat de la sine; adăugați-l aici. Setările și comenzile rapide ale fostelor instrumente integrate se transferă. Apoi activați-le pe fiecare — Space.tools vă cere mai întâi să confirmați încrederea.</value></data>
   <data name="Plugins.Bundled.Import" xml:space="preserve"><value>Readăugare</value></data>
   <data name="Plugins.Bundled.Done" xml:space="preserve"><value>Adăugat: {0}. Activați pluginurile în cardurile lor.</value></data>
   <data name="Draw.OpacityValue" xml:space="preserve"><value>Opacitate: {0} %</value></data>
@@ -953,8 +953,8 @@ Puteți face ca × să închidă aplicația în Setări → Aplicație.</value><
   <data name="Labels.SizeHint" xml:space="preserve"><value>Proporție din dimensiunea standard a etichetei.</value></data>
   <data name="Labels.OffsetX" xml:space="preserve"><value>Decalaj orizontal</value></data>
   <data name="Labels.OffsetY" xml:space="preserve"><value>Decalaj vertical</value></data>
-  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>lupă desenată de Backpack (pluginului nu i se transmite nicio imagine a ecranului)</value></data>
-  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>întunecare în jurul unei zone, desenată de Backpack</value></data>
+  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>lupă desenată de Space.tools (pluginului nu i se transmite nicio imagine a ecranului)</value></data>
+  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>întunecare în jurul unei zone, desenată de Space.tools</value></data>
   <data name="Labels.MainSize" xml:space="preserve"><value>Dimensiunea etichetei principale</value></data>
   <data name="Labels.MainSizeHint" xml:space="preserve"><value>Proporție din dimensiunea standard a etichetei; în modul cu două etichete litera principală este puțin mai mică.</value></data>
   <data name="Labels.OffsetHint" xml:space="preserve"><value>De la punctul sigur din colțul ales; valorile pozitive deplasează spre centrul feței tastei.</value></data>
@@ -968,7 +968,7 @@ Puteți face ca × să închidă aplicația în Setări → Aplicație.</value><
   <data name="Surface.LiquidGlass" xml:space="preserve"><value>Liquid Glass</value></data>
   <data name="Surface.Neon" xml:space="preserve"><value>Backpack Neon</value></data>
   <data name="Surface.Standard.Hint" xml:space="preserve"><value>Carduri calme cu margini neutre discrete.</value></data>
-  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Carduri de sticlă cu un reflex și margini cu gradient deschis. Este aspectul Backpack, nu un efect de sistem Windows; cu Mica sau Acrilic materialul se vede prin el.</value></data>
+  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Carduri de sticlă cu un reflex și margini cu gradient deschis. Este aspectul Space.tools, nu un efect de sistem Windows; cu Mica sau Acrilic materialul se vede prin el.</value></data>
   <data name="Surface.Neon.Hint" xml:space="preserve"><value>Baza cea mai întunecată, margini subțiri în culoarea de strălucire a temei și o strălucire discretă pe elementele active. Cardurile rămân calme, câmpurile sunt mai clare, selecția este cea mai luminoasă. Textul nu strălucește.</value></data>
   <data name="Surface.HighContrast" xml:space="preserve"><value>Contrastul ridicat este activ: se folosește stilul standard până când este dezactivat.</value></data>
   <data name="Backdrop.Kind" xml:space="preserve"><value>Material</value></data>
@@ -990,10 +990,10 @@ Puteți face ca × să închidă aplicația în Setări → Aplicație.</value><
   <data name="IndicatorStyle.Hint" xml:space="preserve"><value>Aspectul pe care îl folosește pluginul Indicator de aspect când Aspectul său este setat la „Stilul indicatorului”. Când și unde apare se setează pe pagina pluginului.</value></data>
   <data name="App.Shot.Hint" xml:space="preserve"><value>Capturile de ecran făcute pe pânza de desen se salvează aici.</value></data>
   <data name="Plugins.Creator" xml:space="preserve"><value>De la creator</value></data>
-  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Livrat cu această versiune Backpack: pachetul instalat corespunde indexului de livrare prin suma de control SHA-256. Aceasta nu este o semnătură criptografică a editorului.</value></data>
+  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Livrat cu această versiune Space.tools: pachetul instalat corespunde indexului de livrare prin suma de control SHA-256. Aceasta nu este o semnătură criptografică a editorului.</value></data>
   <data name="Note.ToolsArePlugins" xml:space="preserve"><value>Desenul și indicatorul de aspect sunt acum pluginuri: {0}. Setările și comenzile dvs. rapide au fost transferate. Rămân dezactivate până când le activați în Pluginuri.</value></data>
-  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>pânză de desen desenată de Backpack (pluginul nu primește nici desene, nici imagini ale ecranului)</value></data>
-  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>indicator peste ecran desenat de Backpack</value></data>
+  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>pânză de desen desenată de Space.tools (pluginul nu primește nici desene, nici imagini ale ecranului)</value></data>
+  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>indicator peste ecran desenat de Space.tools</value></data>
   <data name="Plugins.Cap.input.layout" xml:space="preserve"><value>schimbări ale aspectului tastaturii (fără apăsări de taste)</value></data>
   <data name="Plugins.Display.Title" xml:space="preserve"><value>Afișare</value></data>
   <data name="Plugins.Symbol" xml:space="preserve"><value>Pictogramă</value></data>
@@ -1025,5 +1025,5 @@ Puteți face ca × să închidă aplicația în Setări → Aplicație.</value><
   <data name="Snapshot.Button.Replace" xml:space="preserve"><value>Înlocuire: capturați o zonă nouă</value></data>
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Ascundere (captura rămâne în memorie)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Ștergere captură</value></data>
-  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>captură a unei zone de ecran desenată de Backpack (pluginul nu primește imaginea)</value></data>
+  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>captură a unei zone de ecran desenată de Space.tools (pluginul nu primește imaginea)</value></data>
 </root>

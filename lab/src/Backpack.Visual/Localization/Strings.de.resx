@@ -7,14 +7,14 @@
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <data name="About.Author" xml:space="preserve"><value>Autor</value></data>
   <data name="About.AutoCheck" xml:space="preserve"><value>Automatisch prüfen</value></data>
-  <data name="About.AutoCheckHint" xml:space="preserve"><value>Einmal täglich, solange Backpack läuft. Nur eine Anfrage an GitHub; Einstellungen und Eingaben werden nie gesendet.</value></data>
+  <data name="About.AutoCheckHint" xml:space="preserve"><value>Einmal täglich, solange Space.tools läuft. Nur eine Anfrage an GitHub; Einstellungen und Eingaben werden nie gesendet.</value></data>
   <data name="About.Channel" xml:space="preserve"><value>Kanal</value></data>
   <data name="About.ChannelHint" xml:space="preserve"><value>Stabil bietet nie Vorabversionen an.</value></data>
   <data name="About.Check" xml:space="preserve"><value>Prüfen</value></data>
   <data name="About.Checking" xml:space="preserve"><value>Wird geprüft…</value></data>
   <data name="About.CheckNow" xml:space="preserve"><value>Jetzt prüfen</value></data>
   <data name="About.License" xml:space="preserve"><value>Lizenz</value></data>
-  <data name="About.LicenseHint" xml:space="preserve"><value>Backpack-Kern. Volltext: die Datei LICENSE neben dem Programm und im Quell-Repository; der Urheberrechtshinweis steht in NOTICE. Das Plugin-SDK und die Plugins des Entwicklers haben eigene Bedingungen (LICENSE-STATUS.md). Die Schaltfläche öffnet die offizielle Seite.</value></data>
+  <data name="About.LicenseHint" xml:space="preserve"><value>Space.tools-Kern. Volltext: die Datei LICENSE neben dem Programm und im Quell-Repository; der Urheberrechtshinweis steht in NOTICE. Das Plugin-SDK und die Plugins des Entwicklers haben eigene Bedingungen (LICENSE-STATUS.md). Die Schaltfläche öffnet die offizielle Seite.</value></data>
   <data name="About.LicenseNone" xml:space="preserve"><value>Der Autor hat die Projektlizenz noch nicht gewählt.</value></data>
   <data name="About.LicenseNotChosen" xml:space="preserve"><value>noch nicht gewählt</value></data>
   <data name="About.NotConfigured" xml:space="preserve"><value>nicht eingerichtet</value></data>
@@ -28,8 +28,8 @@
   <data name="About.ThirdParty" xml:space="preserve"><value>Komponenten von Drittanbietern</value></data>
   <data name="About.ThirdPartyLine" xml:space="preserve"><value>{0} · {1}</value></data>
   <data name="About.ThirdPartyNote" xml:space="preserve"><value>Die Lizenztexte liegen im Ordner Licenses neben dem Programm.</value></data>
-  <data name="About.Title" xml:space="preserve"><value>Backpack</value></data>
-  <data name="About.UpdateNote" xml:space="preserve"><value>Backpack lädt Updates nie selbst herunter und führt sie nie selbst aus: Die Download-Seite öffnet sich im Browser.</value></data>
+  <data name="About.Title" xml:space="preserve"><value>Space.tools (Backpack)</value></data>
+  <data name="About.UpdateNote" xml:space="preserve"><value>Space.tools lädt Updates nie selbst herunter und führt sie nie selbst aus: Die Download-Seite öffnet sich im Browser.</value></data>
   <data name="About.Updates" xml:space="preserve"><value>Updates</value></data>
   <data name="About.UpdateSource" xml:space="preserve"><value>Quelle der Versionen</value></data>
   <data name="About.UpdateSourceNone" xml:space="preserve"><value>In diesem Build ist kein Repository mit Versionen festgelegt, daher können Updates nicht geprüft werden.</value></data>
@@ -53,7 +53,7 @@
   <data name="App.Language.Title" xml:space="preserve"><value>Sprache</value></data>
   <data name="App.Theme" xml:space="preserve"><value>Hell oder dunkel</value></data>
   <data name="App.Theme.Dark" xml:space="preserve"><value>Dunkel</value></data>
-  <data name="App.Theme.Hint" xml:space="preserve"><value>Helle oder dunkle Fenster von Backpack. Tastenkappen, Anzeige und Maus behalten ihre eigenen Farben.</value></data>
+  <data name="App.Theme.Hint" xml:space="preserve"><value>Helle oder dunkle Fenster von Space.tools. Tastenkappen, Anzeige und Maus behalten ihre eigenen Farben.</value></data>
   <data name="App.Theme.Light" xml:space="preserve"><value>Hell</value></data>
   <data name="App.Theme.System" xml:space="preserve"><value>System</value></data>
   <data name="App.Tray.Close" xml:space="preserve"><value>Schließen des Hauptfensters</value></data>
@@ -64,7 +64,7 @@
   <data name="App.Tray.Note" xml:space="preserve"><value>Windows entscheidet, ob das Symbol in der Taskleiste oder unter dem Pfeil ^ liegt.</value></data>
   <data name="App.Autostart.Title" xml:space="preserve"><value>Autostart</value></data>
   <data name="App.Autostart" xml:space="preserve"><value>Mit Windows starten</value></data>
-  <data name="App.Autostart.Hint" xml:space="preserve"><value>Backpack startet beim Anmelden bei Windows im Infobereich. Administratorrechte sind nicht nötig.</value></data>
+  <data name="App.Autostart.Hint" xml:space="preserve"><value>Space.tools startet beim Anmelden bei Windows im Infobereich. Administratorrechte sind nicht nötig.</value></data>
   <data name="App.Autostart.OtherCopy" xml:space="preserve"><value>Der Autostart ist für eine andere Kopie eingerichtet: {0}. Einschalten, um stattdessen diese Kopie zu starten.</value></data>
   <data name="App.Autostart.Missing" xml:space="preserve"><value>Der Autostart verweist auf eine Datei, die nicht mehr existiert: {0}. Einschalten, um diese Kopie zu starten.</value></data>
   <data name="App.Autostart.Disabled" xml:space="preserve"><value>In der Windows-Liste der Autostart-Apps deaktiviert. Hier einschalten, um ihn wieder zu erlauben.</value></data>
@@ -143,7 +143,7 @@
   <data name="Demo.TrailFade.Title" xml:space="preserve"><value>Verblassende Spur</value></data>
   <data name="Demo.TrailNone.Text" xml:space="preserve"><value>Jeder neue Buchstabe ersetzt den vorherigen; nur die aktuelle Taste ist zu sehen.</value></data>
   <data name="Demo.TrailNone.Title" xml:space="preserve"><value>Ruhiges Tippen</value></data>
-  <data name="Demo.WindowTitle" xml:space="preserve"><value>Backpack — Beispiel</value></data>
+  <data name="Demo.WindowTitle" xml:space="preserve"><value>Space.tools — Beispiel</value></data>
   <data name="Diag.BuildError" xml:space="preserve"><value>Die Diagnose konnte nicht erstellt werden: {0}</value></data>
   <data name="Diag.Checklist" xml:space="preserve"><value>1. Die Überlagerung unten am Bildschirm nimmt keinen Fokus: Tippen Sie im Editor — der Cursor bleibt im Editor.
 2. Klicken Sie auf eine Tastenkappe der Überlagerung — der Klick erreicht das Fenster darunter.
@@ -183,7 +183,7 @@ Für compare: dieselben Schritte; EventsTotal und Comparator nach Klasse verglei
   <data name="Diag.Layout.NotStarted" xml:space="preserve"><value>nicht gestartet</value></data>
   <data name="Diag.Layout.Off" xml:space="preserve"><value>aus</value></data>
   <data name="Diag.Layout.Polling" xml:space="preserve"><value>beobachtet</value></data>
-  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   Abfragen {0}: kein Fenster {1}, kein HKL {2}, Backpack-Fenster {3}; Ausgangswerte {4}; im Fenster angezeigt {5}, beim Wechsel {6}, durch die Einstellung ausgeblendet {7}</value></data>
+  <data name="Diag.Layout.Samples" xml:space="preserve"><value>   Abfragen {0}: kein Fenster {1}, kein HKL {2}, Space.tools-Fenster {3}; Ausgangswerte {4}; im Fenster angezeigt {5}, beim Wechsel {6}, durch die Einstellung ausgeblendet {7}</value></data>
   <data name="Diag.Layout.Source" xml:space="preserve"><value>   HKL-Quelle: Thread des Fokusfensters {0}, aktives Fenster {1}, Fensterbesitzer {2}; Fokusthread ≠ Fensterthread: {3}; Fokus-HKL ≠ Besitzer-HKL: {4}</value></data>
   <data name="Diag.ModeFromSettings" xml:space="preserve"><value>Modus: {0}, Hauptquelle: {1}, Haltezeit: {2} ms (aus den Einstellungen)</value></data>
   <data name="Diag.ModeOverride" xml:space="preserve"><value>Modus: {0}, Hauptquelle: {1}, Haltezeit: {2} ms (--linger-ms)</value></data>
@@ -212,7 +212,7 @@ Für compare: dieselben Schritte; EventsTotal und Comparator nach Klasse verglei
   <data name="Diag.UpToUs" xml:space="preserve"><value>≤{0} µs</value></data>
   <data name="Diag.Us" xml:space="preserve"><value>{0} µs</value></data>
   <data name="Diag.Visible" xml:space="preserve"><value>sichtbar</value></data>
-  <data name="Diag.WindowTitle" xml:space="preserve"><value>Backpack — Diagnose</value></data>
+  <data name="Diag.WindowTitle" xml:space="preserve"><value>Space.tools — Diagnose</value></data>
   <data name="Dialog.Cancel" xml:space="preserve"><value>Abbrechen</value></data>
   <data name="Dialog.Ok" xml:space="preserve"><value>OK</value></data>
   <data name="Draw.Clear" xml:space="preserve"><value>Alles löschen</value></data>
@@ -299,7 +299,7 @@ Für compare: dieselben Schritte; EventsTotal und Comparator nach Klasse verglei
   <data name="Help.ImageZoomHint" xml:space="preserve"><value>Zum Vergrößern klicken</value></data>
   <data name="Help.NothingFound" xml:space="preserve"><value>Nichts gefunden</value></data>
   <data name="Help.Search" xml:space="preserve"><value>Hilfe durchsuchen</value></data>
-  <data name="Help.WindowTitle" xml:space="preserve"><value>Backpack-Hilfe — {0}</value></data>
+  <data name="Help.WindowTitle" xml:space="preserve"><value>Space.tools-Hilfe — {0}</value></data>
   <data name="Help.ZoomIn" xml:space="preserve"><value>Größerer Text</value></data>
   <data name="Help.ZoomOut" xml:space="preserve"><value>Kleinerer Text</value></data>
   <data name="HelpSection.Diag.Title" xml:space="preserve"><value>Prüfungen</value></data>
@@ -348,7 +348,7 @@ Für compare: dieselben Schritte; EventsTotal und Comparator nach Klasse verglei
   <data name="Hotkeys.Hide.Title" xml:space="preserve"><value>Was „Anzeige ausblenden“ ausblendet</value></data>
   <data name="Hotkeys.Hint" xml:space="preserve"><value>Einstellungen dieses Computers: Das Importieren eines Profils ändert sie nicht. Klicken Sie in ein Feld und drücken Sie die Kombination.</value></data>
   <data name="Hotkeys.Lens" xml:space="preserve"><value>Live-Lupe</value></data>
-  <data name="Hotkeys.Note" xml:space="preserve"><value>F1 bleibt auf die Backpack-Fenster beschränkt. Ein globales Tastenkürzel fängt nur seine eigene Kombination ab; andere Eingaben werden nicht unterdrückt. Gedrückthalten wiederholt die Aktion nicht.</value></data>
+  <data name="Hotkeys.Note" xml:space="preserve"><value>F1 bleibt auf die Space.tools-Fenster beschränkt. Ein globales Tastenkürzel fängt nur seine eigene Kombination ab; andere Eingaben werden nicht unterdrückt. Gedrückthalten wiederholt die Aktion nicht.</value></data>
   <data name="Hotkeys.NotSet" xml:space="preserve"><value>nicht festgelegt</value></data>
   <data name="Hotkeys.PressKeys" xml:space="preserve"><value>Kombination drücken…</value></data>
   <data name="Hotkeys.Radial" xml:space="preserve"><value>Radialmenü (im Zeichenmodus)</value></data>
@@ -356,7 +356,7 @@ Für compare: dieselben Schritte; EventsTotal und Comparator nach Klasse verglei
   <data name="Hotkeys.Screenshot" xml:space="preserve"><value>Bildschirmfoto (im Zeichenmodus)</value></data>
   <data name="Hotkeys.ScreenshotNote" xml:space="preserve"><value>Die Bildschirmfoto-Taste funktioniert nur im Zeichenmodus, daher ist dafür eine einzelne Taste wie F2 erlaubt.</value></data>
   <data name="Hotkeys.Status.Busy" xml:space="preserve"><value>Von einem anderen Programm belegt. Wählen Sie eine andere Kombination.</value></data>
-  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Bereits von einer anderen Backpack-Aktion verwendet.</value></data>
+  <data name="Hotkeys.Status.Conflict" xml:space="preserve"><value>Bereits von einer anderen Space.tools-Aktion verwendet.</value></data>
   <data name="Hotkeys.Status.Failed" xml:space="preserve"><value>Windows hat die Kombination nicht registriert.</value></data>
   <data name="Hotkeys.Status.Invalid" xml:space="preserve"><value>Benötigt Strg, Alt oder Win plus eine weitere Taste.</value></data>
   <data name="Hotkeys.Status.NotSet" xml:space="preserve"><value>Nicht festgelegt.</value></data>
@@ -372,7 +372,7 @@ Für compare: dieselben Schritte; EventsTotal und Comparator nach Klasse verglei
   <data name="Keys.Chords" xml:space="preserve"><value>Tasten verbinden</value></data>
   <data name="Keys.Chords.AnyHeld" xml:space="preserve"><value>Beliebige gleichzeitig gehaltene Tasten</value></data>
   <data name="Keys.Chords.Hint" xml:space="preserve"><value>Unabhängig von „Alle Tasten / Nur Kombinationen“.</value></data>
-  <data name="Keys.Chords.Limits" xml:space="preserve"><value>Backpack zeigt, was Tastatur und Windows melden. Manche Kombinationen fangen Windows oder andere Programme zuerst ab, und manche Tastaturen können sie nicht melden.</value></data>
+  <data name="Keys.Chords.Limits" xml:space="preserve"><value>Space.tools zeigt, was Tastatur und Windows melden. Manche Kombinationen fangen Windows oder andere Programme zuerst ab, und manche Tastaturen können sie nicht melden.</value></data>
   <data name="Keys.Chords.Modifiers" xml:space="preserve"><value>Mit Strg, Alt, Umschalt, Win</value></data>
   <data name="Keys.Chords.Note" xml:space="preserve"><value>Tasten kommen nur dann in eine Gruppe, wenn sie wirklich länger als die Schwelle zusammen gehalten werden; überlappende Anschläge beim schnellen Tippen bleiben getrennt.</value></data>
   <data name="Keys.Chords.Title" xml:space="preserve"><value>Was eine Kombination bildet</value></data>
@@ -456,7 +456,7 @@ Für compare: dieselben Schritte; EventsTotal und Comparator nach Klasse verglei
   <data name="Mouse.SideButtons" xml:space="preserve"><value>Seitentasten</value></data>
   <data name="Mouse.SideButtons.Hidden" xml:space="preserve"><value>Ausgeblendet</value></data>
   <data name="Mouse.SideButtons.Left" xml:space="preserve"><value>Links</value></data>
-  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Angezeigt: X1 (zurück) und X2 (vor). Vom Maustreiber umbelegte Tasten erreichen Backpack nicht als eigene Tasten.</value></data>
+  <data name="Mouse.SideButtons.Note" xml:space="preserve"><value>Angezeigt: X1 (zurück) und X2 (vor). Vom Maustreiber umbelegte Tasten erreichen Space.tools nicht als eigene Tasten.</value></data>
   <data name="Mouse.SideButtons.One" xml:space="preserve"><value>Eine</value></data>
   <data name="Mouse.SideButtons.Right" xml:space="preserve"><value>Rechts</value></data>
   <data name="Mouse.SideButtons.Side" xml:space="preserve"><value>Seite</value></data>
@@ -481,7 +481,7 @@ Für compare: dieselben Schritte; EventsTotal und Comparator nach Klasse verglei
   <data name="Outcome.Baseline" xml:space="preserve"><value>Ausgangswert gemerkt</value></data>
   <data name="Outcome.NoForeground" xml:space="preserve"><value>kein aktives Fenster</value></data>
   <data name="Outcome.NotStarted" xml:space="preserve"><value>noch keine</value></data>
-  <data name="Outcome.OwnWindow" xml:space="preserve"><value>ein Backpack-Fenster (nicht gezählt)</value></data>
+  <data name="Outcome.OwnWindow" xml:space="preserve"><value>ein Space.tools-Fenster (nicht gezählt)</value></data>
   <data name="Outcome.ShownInWindow" xml:space="preserve"><value>angezeigt: Änderung im Fenster</value></data>
   <data name="Outcome.ShownWindowSwitch" xml:space="preserve"><value>angezeigt: Wechsel zu einem Fenster mit anderer Sprache</value></data>
   <data name="Outcome.SuppressedWindowSwitch" xml:space="preserve"><value>nicht angezeigt: Wechsel zwischen Fenstern (in den Einstellungen aus)</value></data>
@@ -504,7 +504,7 @@ Für compare: dieselben Schritte; EventsTotal und Comparator nach Klasse verglei
   <data name="Profile.Error.Name" xml:space="preserve"><value>Der Profilname fehlt oder ist länger als 64 Zeichen.</value></data>
   <data name="Profile.Error.Newer" xml:space="preserve"><value>Das Profil wurde mit einer neueren Version erstellt (Format {0}).</value></data>
   <data name="Profile.Error.NoSettings" xml:space="preserve"><value>Das Profil hat keinen Einstellungsabschnitt.</value></data>
-  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Dies ist keine Backpack-Profildatei.</value></data>
+  <data name="Profile.Error.NotProfile" xml:space="preserve"><value>Dies ist keine Space.tools-Profildatei.</value></data>
   <data name="Profile.Error.NoVersion" xml:space="preserve"><value>Die Formatversion des Profils fehlt.</value></data>
   <data name="Profile.Error.ReadFailed" xml:space="preserve"><value>Die Profildatei konnte nicht gelesen werden ({0}).</value></data>
   <data name="Profile.Error.Styles" xml:space="preserve"><value>Die Liste „styles“ ist beschädigt oder zu lang (höchstens 16 Stile).</value></data>
@@ -523,8 +523,8 @@ Für compare: dieselben Schritte; EventsTotal und Comparator nach Klasse verglei
   <data name="Profiles.Duplicate" xml:space="preserve"><value>Duplizieren</value></data>
   <data name="Profiles.Error.Name" xml:space="preserve"><value>Geben Sie einen Namen mit 1 bis 64 Zeichen ein.</value></data>
   <data name="Profiles.Export" xml:space="preserve"><value>Exportieren…</value></data>
-  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>Windows-Dateidialoge folgen dem Design und der Sprache von Windows, nicht den Backpack-Einstellungen.</value></data>
-  <data name="Profiles.FileFilter" xml:space="preserve"><value>Backpack-Profil</value></data>
+  <data name="Profiles.FileDialogNote" xml:space="preserve"><value>Windows-Dateidialoge folgen dem Design und der Sprache von Windows, nicht den Space.tools-Einstellungen.</value></data>
+  <data name="Profiles.FileFilter" xml:space="preserve"><value>Space.tools-Profil</value></data>
   <data name="Profiles.Import" xml:space="preserve"><value>Importieren…</value></data>
   <data name="Profiles.Imported.Later" xml:space="preserve"><value>Später</value></data>
   <data name="Profiles.Imported.Message" xml:space="preserve"><value>Das Profil „{0}“ wurde zur Liste hinzugefügt. Jetzt laden?</value></data>
@@ -569,7 +569,7 @@ Für compare: dieselben Schritte; EventsTotal und Comparator nach Klasse verglei
   <data name="Settings.Problem.Enum" xml:space="preserve"><value>{0}: „{1}“ ist keiner von {2}; der Standardwert wird verwendet.</value></data>
   <data name="Settings.Problem.Integer" xml:space="preserve"><value>{0}: eine ganze Zahl wird erwartet; {1} wird verwendet.</value></data>
   <data name="Settings.Problem.Newer" xml:space="preserve"><value>Die Einstellungen wurden von einer neueren Version gespeichert (Format {0}); es gelten die Standardeinstellungen, die Datei wird nicht überschrieben.</value></data>
-  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>Die Datei ist keine Backpack-Einstellungsdatei; es gelten die Standardeinstellungen.</value></data>
+  <data name="Settings.Problem.NoFormat" xml:space="preserve"><value>Die Datei ist keine Space.tools-Einstellungsdatei; es gelten die Standardeinstellungen.</value></data>
   <data name="Settings.Problem.NotObject" xml:space="preserve"><value>Die Einstellungsdatei enthält kein JSON-Objekt; es gelten die Standardeinstellungen.</value></data>
   <data name="Settings.Problem.NotSection" xml:space="preserve"><value>„{0}“ muss ein Objekt sein; dafür gelten die Standardwerte.</value></data>
   <data name="Settings.Problem.NoVersion" xml:space="preserve"><value>Die Formatversion der Einstellungen fehlt; es gelten die Standardeinstellungen.</value></data>
@@ -582,13 +582,13 @@ Für compare: dieselben Schritte; EventsTotal und Comparator nach Klasse verglei
   <data name="Settings.Problem.Unsupported" xml:space="preserve"><value>Nicht unterstützte Formatversion der Einstellungen: {0}; es gelten die Standardeinstellungen.</value></data>
   <data name="Settings.ResetSection" xml:space="preserve"><value>Abschnitt zurücksetzen</value></data>
   <data name="Settings.ToTray" xml:space="preserve"><value>In den Infobereich minimieren</value></data>
-  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Blendet alle Backpack-Fenster aus; die Anzeige arbeitet weiter. Über das Symbol im Infobereich holen Sie sie zurück.</value></data>
-  <data name="Settings.WindowTitle" xml:space="preserve"><value>Backpack</value></data>
+  <data name="Settings.ToTrayHint" xml:space="preserve"><value>Blendet alle Space.tools-Fenster aus; die Anzeige arbeitet weiter. Über das Symbol im Infobereich holen Sie sie zurück.</value></data>
+  <data name="Settings.WindowTitle" xml:space="preserve"><value>Space.tools</value></data>
   <data name="Style.Error.Id" xml:space="preserve"><value>Die Stil-ID ist ungültig.</value></data>
   <data name="Style.Error.Kind" xml:space="preserve"><value>Unbekannte Stilart (erwartet: keycap, indicator oder mouse).</value></data>
-  <data name="Style.Error.Newer" xml:space="preserve"><value>Der Stil wurde mit einem neueren Backpack erstellt (Format {0}). Aktualisieren Sie Backpack, um ihn zu verwenden.</value></data>
+  <data name="Style.Error.Newer" xml:space="preserve"><value>Der Stil wurde mit einem neueren Space.tools erstellt (Format {0}). Aktualisieren Sie Space.tools, um ihn zu verwenden.</value></data>
   <data name="Style.Error.NoLook" xml:space="preserve"><value>Der Stil hat keinen Abschnitt „look“.</value></data>
-  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Dies ist keine Backpack-Stildatei.</value></data>
+  <data name="Style.Error.NotStyle" xml:space="preserve"><value>Dies ist keine Space.tools-Stildatei.</value></data>
   <data name="Style.Error.TooLarge" xml:space="preserve"><value>Die Stildatei ist zu groß (mehr als 64 KB).</value></data>
   <data name="Style.ImportedName" xml:space="preserve"><value>{0} (importiert)</value></data>
   <data name="Style.IndicatorAccent" xml:space="preserve"><value>Akzent</value></data>
@@ -621,7 +621,7 @@ Für compare: dieselben Schritte; EventsTotal und Comparator nach Klasse verglei
   <data name="Styles.Delete.Message" xml:space="preserve"><value>Den Stil „{0}“ löschen? Profile, die ihn verwenden, behalten ihr Aussehen: Die Parameter sind im Profil gespeichert.</value></data>
   <data name="Styles.Delete.Title" xml:space="preserve"><value>Stil löschen</value></data>
   <data name="Styles.Duplicate" xml:space="preserve"><value>Duplizieren</value></data>
-  <data name="Styles.FileFilter" xml:space="preserve"><value>Backpack-Stil</value></data>
+  <data name="Styles.FileFilter" xml:space="preserve"><value>Space.tools-Stil</value></data>
   <data name="Styles.FolderFailed" xml:space="preserve"><value>Der Ordner {0} konnte nicht geöffnet werden.</value></data>
   <data name="Styles.Imported.Added" xml:space="preserve"><value>Der Stil „{0}“ wurde zum Katalog hinzugefügt.</value></data>
   <data name="Styles.Imported.OtherKind" xml:space="preserve"><value>Der Stil „{0}“ wurde zum Katalog eines anderen Elements hinzugefügt (Tasten, Anzeige oder Maus).</value></data>
@@ -650,28 +650,28 @@ Für compare: dieselben Schritte; EventsTotal und Comparator nach Klasse verglei
   <data name="Styles.Status.Modified" xml:space="preserve"><value>Basiert auf {0} • geändert. Speichern Sie ihn als eigenen Stil oder stellen Sie das Original wieder her.</value></data>
   <data name="Styles.Status.Selected" xml:space="preserve"><value>Ausgewählt: {0}.</value></data>
   <data name="Tray.CombosOnly" xml:space="preserve"><value>Nur Kombinationen</value></data>
-  <data name="Tray.Exit" xml:space="preserve"><value>Backpack beenden</value></data>
+  <data name="Tray.Exit" xml:space="preserve"><value>Space.tools beenden</value></data>
   <data name="Tray.FirstHide.Exit" xml:space="preserve"><value>Stattdessen beenden</value></data>
   <data name="Tray.FirstHide.Message" xml:space="preserve"><value>Das Fenster ist ausgeblendet; die Anzeige arbeitet weiter.
 
-Das Backpack-Symbol befindet sich im Infobereich der Taskleiste. Windows legt es eventuell unter die ausgeblendeten Symbole (Pfeil ^).
+Das Space.tools-Symbol befindet sich im Infobereich der Taskleiste. Windows legt es eventuell unter die ausgeblendeten Symbole (Pfeil ^).
 
-Klicken Sie auf das Symbol, um die Fenster zurückzuholen. Ein Rechtsklick öffnet schnelle Schalter und „Backpack beenden“.
+Klicken Sie auf das Symbol, um die Fenster zurückzuholen. Ein Rechtsklick öffnet schnelle Schalter und „Space.tools beenden“.
 
 Unter Einstellungen → Anwendung können Sie festlegen, dass × stattdessen beendet.</value></data>
   <data name="Tray.FirstHide.Ok" xml:space="preserve"><value>Verstanden</value></data>
-  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>Backpack läuft weiter</value></data>
+  <data name="Tray.FirstHide.Title" xml:space="preserve"><value>Space.tools läuft weiter</value></data>
   <data name="Tray.Help" xml:space="preserve"><value>Hilfe</value></data>
   <data name="Tray.LayoutIndicator" xml:space="preserve"><value>Layoutanzeige</value></data>
   <data name="Tray.MouseCircle" xml:space="preserve"><value>Klickkreis am Zeiger</value></data>
   <data name="Tray.MouseIcon" xml:space="preserve"><value>Maussymbol am Zeiger</value></data>
   <data name="Tray.MouseInRow" xml:space="preserve"><value>Maustasten in der Reihe</value></data>
-  <data name="Tray.OpenSettings" xml:space="preserve"><value>Backpack öffnen</value></data>
+  <data name="Tray.OpenSettings" xml:space="preserve"><value>Space.tools öffnen</value></data>
   <data name="Tray.Profile" xml:space="preserve"><value>Profil: {0}</value></data>
   <data name="Tray.ShowOverlay" xml:space="preserve"><value>Anzeige einblenden</value></data>
-  <data name="Tray.ShowWindows" xml:space="preserve"><value>Backpack-Fenster anzeigen</value></data>
-  <data name="Tray.Tooltip" xml:space="preserve"><value>Backpack</value></data>
-  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Backpack — Anzeige ausgeblendet</value></data>
+  <data name="Tray.ShowWindows" xml:space="preserve"><value>Space.tools-Fenster anzeigen</value></data>
+  <data name="Tray.Tooltip" xml:space="preserve"><value>Space.tools</value></data>
+  <data name="Tray.TooltipHidden" xml:space="preserve"><value>Space.tools — Anzeige ausgeblendet</value></data>
   <data name="Unit.Ms" xml:space="preserve"><value>ms</value></data>
   <data name="Unit.Sec" xml:space="preserve"><value>s</value></data>
   <data name="Update.Available" xml:space="preserve"><value>Version {0} ist verfügbar.</value></data>
@@ -683,7 +683,7 @@ Unter Einstellungen → Anwendung können Sie festlegen, dass × stattdessen bee
   <data name="Update.RateLimited" xml:space="preserve"><value>GitHub hat die Anzahl der Anfragen begrenzt. Versuchen Sie es später erneut.</value></data>
   <data name="Update.Timeout" xml:space="preserve"><value>GitHub hat nicht rechtzeitig geantwortet.</value></data>
   <data name="Update.UpToDate" xml:space="preserve"><value>Sie haben die neueste Version für diesen Kanal.</value></data>
-  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Das Fensterdesign ist jetzt Backpack Emerald. Zurück zum vorherigen Aussehen: App-Einstellungen → Farbschema → Klassisch.</value></data>
+  <data name="Note.ThemeMigrated" xml:space="preserve"><value>Das Fensterdesign ist jetzt Saphir. Zurück zum vorherigen Aussehen: App-Einstellungen → Farbschema → Klassisch.</value></data>
   <data name="Note.PrivacyFailed" xml:space="preserve"><value>Der dynamische Datenschutz konnte den Eingabefokus nicht überwachen ({0}, Fehler {1}); die Tastenanzeige bleibt verborgen, solange der Datenschutz aktiv ist.</value></data>
   <data name="Privacy.Status.Password" xml:space="preserve"><value>Geschütztes Feld</value></data>
   <data name="Privacy.Status.BlockedApp" xml:space="preserve"><value>Für diese App ausgeblendet</value></data>
@@ -727,7 +727,7 @@ Unter Einstellungen → Anwendung können Sie festlegen, dass × stattdessen bee
   <data name="Draw.Markers.Size" xml:space="preserve"><value>Markengröße</value></data>
   <data name="Draw.Markers.Note" xml:space="preserve"><value>Klicken setzt die nächste Nummer, Ziehen verschiebt sie. Rückgängig hält die Nummerierung stimmig.</value></data>
   <data name="App.Palette.Title" xml:space="preserve"><value>Farbschema</value></data>
-  <data name="App.Palette.Hint" xml:space="preserve"><value>Farben der Backpack-Fenster. Unabhängig vom hellen oder dunklen Modus und von Werkzeugstilen (Tasten, Fokusrahmen).</value></data>
+  <data name="App.Palette.Hint" xml:space="preserve"><value>Farben der Space.tools-Fenster. Unabhängig vom hellen oder dunklen Modus und von Werkzeugstilen (Tasten, Fokusrahmen).</value></data>
   <data name="App.Palette" xml:space="preserve"><value>Farben</value></data>
   <data name="App.ReducedMotion" xml:space="preserve"><value>Bewegung reduzieren</value></data>
   <data name="App.ReducedMotionHint" xml:space="preserve"><value>Die Demo auf der Startseite läuft nicht von selbst.</value></data>
@@ -754,23 +754,23 @@ Unter Einstellungen → Anwendung können Sie festlegen, dass × stattdessen bee
   <data name="Commands.Category.Drawing" xml:space="preserve"><value>Zeichnen</value></data>
   <data name="Commands.Category.Settings" xml:space="preserve"><value>Einstellungen öffnen</value></data>
   <data name="Commands.Category.Plugins" xml:space="preserve"><value>Plugins</value></data>
-  <data name="Commands.AppOpen" xml:space="preserve"><value>Backpack öffnen</value></data>
+  <data name="Commands.AppOpen" xml:space="preserve"><value>Space.tools öffnen</value></data>
   <data name="Commands.ProfileNext" xml:space="preserve"><value>Nächstes Profil laden</value></data>
   <data name="Commands.Drawing" xml:space="preserve"><value>Zeichnen</value></data>
   <data name="Commands.MarkersReset" xml:space="preserve"><value>Nummerierung zurücksetzen</value></data>
   <data name="Commands.Scope.Global" xml:space="preserve"><value>global</value></data>
-  <data name="Commands.Scope.Local" xml:space="preserve"><value>in Backpack-Fenstern</value></data>
+  <data name="Commands.Scope.Local" xml:space="preserve"><value>in Space.tools-Fenstern</value></data>
   <data name="Commands.Scope.Tool" xml:space="preserve"><value>nur im Werkzeug</value></data>
   <data name="Commands.LocalOnly" xml:space="preserve"><value>fest</value></data>
   <data name="Commands.Rules.Title" xml:space="preserve"><value>Regeln</value></data>
   <data name="Commands.Rules" xml:space="preserve"><value>Globale Tastenkürzel brauchen Strg, Alt oder Win. Werkzeug-Tastenkürzel wirken nur, solange das Werkzeug aktiv ist (dort sind F2–F24 allein erlaubt). Halten einer Taste wiederholt keinen Befehl; ein Tastenkürzel überspringt nie eine Bestätigung.</value></data>
   <data name="Plugins.BuiltIn.Title" xml:space="preserve"><value>Integrierte Werkzeuge</value></data>
-  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>Tasten und die Maus am Zeiger gehören zu Backpack; alles andere ist ein Plugin.</value></data>
+  <data name="Plugins.BuiltIn.Hint" xml:space="preserve"><value>Tasten und die Maus am Zeiger gehören zu Space.tools; alles andere ist ein Plugin.</value></data>
   <data name="Plugins.On" xml:space="preserve"><value>an</value></data>
   <data name="Plugins.Off" xml:space="preserve"><value>aus</value></data>
   <data name="Plugins.External.Title" xml:space="preserve"><value>Externe Plugins</value></data>
   <data name="Plugins.External.Hint" xml:space="preserve"><value>Der Stern zeigt ein Plugin im Seitenmenü. Er schaltet das Plugin weder ein noch entfernt er es.</value></data>
-  <data name="Plugins.TrustNote" xml:space="preserve"><value>Ein Plugin ist ein Programm, das mit Ihren Benutzerrechten in einem eigenen Prozess läuft. Backpack begrenzt, was es dem Plugin übergibt (keine verborgenen Eingaben, keine Feldinhalte, kein Bildschirm), kann Sie aber nicht vor schädlichem Code schützen. Aktivieren Sie nur Plugins aus einer Quelle, der Sie vertrauen.</value></data>
+  <data name="Plugins.TrustNote" xml:space="preserve"><value>Ein Plugin ist ein Programm, das mit Ihren Benutzerrechten in einem eigenen Prozess läuft. Space.tools begrenzt, was es dem Plugin übergibt (keine verborgenen Eingaben, keine Feldinhalte, kein Bildschirm), kann Sie aber nicht vor schädlichem Code schützen. Aktivieren Sie nur Plugins aus einer Quelle, der Sie vertrauen.</value></data>
   <data name="Plugins.SafeMode" xml:space="preserve"><value>Sicherer Start: Plugins werden in dieser Sitzung nicht gestartet (--no-plugins).</value></data>
   <data name="Plugins.Favorite" xml:space="preserve"><value>Im Menü</value></data>
   <data name="Plugins.Details" xml:space="preserve"><value>Details</value></data>
@@ -779,12 +779,12 @@ Unter Einstellungen → Anwendung können Sie festlegen, dass × stattdessen bee
   <data name="Plugins.Remove" xml:space="preserve"><value>Entfernen</value></data>
   <data name="Plugins.Update" xml:space="preserve"><value>Aus einer Datei aktualisieren</value></data>
   <data name="Plugins.Import" xml:space="preserve"><value>Plugin importieren</value></data>
-  <data name="Plugins.FileFilter" xml:space="preserve"><value>Backpack-Plugin</value></data>
+  <data name="Plugins.FileFilter" xml:space="preserve"><value>Space.tools-Plugin</value></data>
   <data name="Plugins.Imported" xml:space="preserve"><value>„{0}“ ist installiert und ausgeschaltet. Öffnen Sie es, um die Details zu prüfen und es einzuschalten.</value></data>
   <data name="Plugins.Updated" xml:space="preserve"><value>„{0}“ wurde von {1} auf {2} aktualisiert und bleibt ausgeschaltet, bis Sie es wieder einschalten.</value></data>
   <data name="Plugins.ImportFailed" xml:space="preserve"><value>Das Paket wurde nicht installiert:</value></data>
   <data name="Plugins.Trust.Title" xml:space="preserve"><value>Plugin einschalten</value></data>
-  <data name="Plugins.Trust.Message" xml:space="preserve"><value>„{0}“ von {1} ist ein Programm. Es läuft in einem eigenen Prozess mit Ihren Benutzerrechten. Backpack kann Sie nicht vor schädlichem Code in einem Plugin schützen. Schalten Sie es nur ein, wenn Sie seiner Quelle vertrauen.</value></data>
+  <data name="Plugins.Trust.Message" xml:space="preserve"><value>„{0}“ von {1} ist ein Programm. Es läuft in einem eigenen Prozess mit Ihren Benutzerrechten. Space.tools kann Sie nicht vor schädlichem Code in einem Plugin schützen. Schalten Sie es nur ein, wenn Sie seiner Quelle vertrauen.</value></data>
   <data name="Plugins.Trust.Yes" xml:space="preserve"><value>Ich vertraue, einschalten</value></data>
   <data name="Plugins.Remove.Title" xml:space="preserve"><value>Plugin entfernen</value></data>
   <data name="Plugins.Remove.Message" xml:space="preserve"><value>„{0}“ und seine Einstellungen entfernen?</value></data>
@@ -826,7 +826,7 @@ Unter Einstellungen → Anwendung können Sie festlegen, dass × stattdessen bee
   <data name="App.More.Title" xml:space="preserve"><value>Mehr in diesem Bereich</value></data>
   <data name="App.More.Hint" xml:space="preserve"><value>Diese Seiten finden Sie auch im Menü links unter App-Einstellungen.</value></data>
   <data name="Material.Title" xml:space="preserve"><value>Fenstermaterial</value></data>
-  <data name="Material.Hint" xml:space="preserve"><value>Gilt für jedes Backpack-Fenster: das Fenster selbst, die Seitenleiste, Karten, Menüs und Dialoge. Text und Steuerelemente bleiben immer deckend.</value></data>
+  <data name="Material.Hint" xml:space="preserve"><value>Gilt für jedes Space.tools-Fenster: das Fenster selbst, die Seitenleiste, Karten, Menüs und Dialoge. Text und Steuerelemente bleiben immer deckend.</value></data>
   <data name="Material.Kind" xml:space="preserve"><value>Material</value></data>
   <data name="Material.Opaque" xml:space="preserve"><value>Deckend</value></data>
   <data name="Material.Mica" xml:space="preserve"><value>Mica</value></data>
@@ -839,7 +839,7 @@ Unter Einstellungen → Anwendung können Sie festlegen, dass × stattdessen bee
   <data name="Material.Active" xml:space="preserve"><value>Jetzt aktiv: {0}.</value></data>
   <data name="Material.Fallback.NotSupported" xml:space="preserve"><value>Mica und Acryl benötigen Windows 11 Version 22H2 oder neuer. Auf diesem Computer wird das deckende Aussehen verwendet.</value></data>
   <data name="Material.Fallback.TransparencyOff" xml:space="preserve"><value>Transparenzeffekte sind in Windows ausgeschaltet (Personalisierung → Farben). Das deckende Aussehen wird verwendet, bis Sie sie einschalten.</value></data>
-  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>Hoher Kontrast ist aktiv: Backpack verwendet deckende Flächen und kein Leuchten.</value></data>
+  <data name="Material.Fallback.HighContrast" xml:space="preserve"><value>Hoher Kontrast ist aktiv: Space.tools verwendet deckende Flächen und kein Leuchten.</value></data>
   <data name="Material.Note" xml:space="preserve"><value>Menüs und QuickInfos sind eigene Pop-up-Fenster; Windows gibt ihnen kein Systemmaterial, daher haben sie eine dichte Füllung.</value></data>
   <data name="Glow.Title" xml:space="preserve"><value>Akzentleuchten</value></data>
   <data name="Glow.Enable" xml:space="preserve"><value>Leuchten der Akzentelemente</value></data>
@@ -848,7 +848,7 @@ Unter Einstellungen → Anwendung können Sie festlegen, dass × stattdessen bee
   <data name="Glow.Intensity" xml:space="preserve"><value>Leuchtstärke</value></data>
   <data name="Fonts.Ui.Title" xml:space="preserve"><value>Überschriftenschrift</value></data>
   <data name="Fonts.Ui" xml:space="preserve"><value>Überschriften und Programmname</value></data>
-  <data name="Fonts.UiHint" xml:space="preserve"><value>Seiten- und Kartenüberschriften und der Name „Backpack“. Aller andere Text bleibt zur Lesbarkeit in der Standardschrift. Wird im Profil gespeichert.</value></data>
+  <data name="Fonts.UiHint" xml:space="preserve"><value>Seiten- und Kartenüberschriften und der Name „Space.tools“. Aller andere Text bleibt zur Lesbarkeit in der Standardschrift. Wird im Profil gespeichert.</value></data>
   <data name="Fonts.UiNote" xml:space="preserve"><value>Beide Schriften sind integriert und nicht in Windows installiert.</value></data>
   <data name="Fonts.Keycap.Title" xml:space="preserve"><value>Tastenschrift</value></data>
   <data name="Fonts.Keycap" xml:space="preserve"><value>Schrift der Tastenbeschriftungen</value></data>
@@ -936,7 +936,7 @@ Unter Einstellungen → Anwendung können Sie festlegen, dass × stattdessen bee
   <data name="Plugins.Command.Hold" xml:space="preserve"><value>Wirkt, solange gehalten</value></data>
   <data name="Plugins.Command.Off" xml:space="preserve"><value>Verfügbar, nachdem das Plugin eingeschaltet wurde.</value></data>
   <data name="Plugins.Bundled.Title" xml:space="preserve"><value>Nicht installierte Plugins vom Entwickler</value></data>
-  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>Sie werden mit Backpack geliefert. Ein entferntes Plugin wird nicht von selbst wieder hinzugefügt; fügen Sie es hier hinzu. Einstellungen und Tastenkürzel der früheren integrierten Werkzeuge werden übernommen. Schalten Sie danach jedes ein — Backpack bittet Sie zuerst, das Vertrauen zu bestätigen.</value></data>
+  <data name="Plugins.Bundled.Hint" xml:space="preserve"><value>Sie werden mit Space.tools geliefert. Ein entferntes Plugin wird nicht von selbst wieder hinzugefügt; fügen Sie es hier hinzu. Einstellungen und Tastenkürzel der früheren integrierten Werkzeuge werden übernommen. Schalten Sie danach jedes ein — Space.tools bittet Sie zuerst, das Vertrauen zu bestätigen.</value></data>
   <data name="Plugins.Bundled.Import" xml:space="preserve"><value>Wieder hinzufügen</value></data>
   <data name="Plugins.Bundled.Done" xml:space="preserve"><value>Hinzugefügt: {0}. Schalten Sie die Plugins in ihren Karten ein.</value></data>
   <data name="Draw.OpacityValue" xml:space="preserve"><value>Deckkraft: {0} %</value></data>
@@ -953,8 +953,8 @@ Unter Einstellungen → Anwendung können Sie festlegen, dass × stattdessen bee
   <data name="Labels.SizeHint" xml:space="preserve"><value>Anteil an der Standardgröße der Beschriftung.</value></data>
   <data name="Labels.OffsetX" xml:space="preserve"><value>Horizontaler Versatz</value></data>
   <data name="Labels.OffsetY" xml:space="preserve"><value>Vertikaler Versatz</value></data>
-  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>von Backpack gezeichnete Lupe (dem Plugin wird kein Bildschirmbild übergeben)</value></data>
-  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>von Backpack gezeichnete Abdunklung um einen Bereich</value></data>
+  <data name="Plugins.Cap.overlay.magnifier" xml:space="preserve"><value>von Space.tools gezeichnete Lupe (dem Plugin wird kein Bildschirmbild übergeben)</value></data>
+  <data name="Plugins.Cap.overlay.dim" xml:space="preserve"><value>von Space.tools gezeichnete Abdunklung um einen Bereich</value></data>
   <data name="Labels.MainSize" xml:space="preserve"><value>Größe der Hauptbeschriftung</value></data>
   <data name="Labels.MainSizeHint" xml:space="preserve"><value>Anteil an der Standardgröße der Beschriftung; im Zwei-Beschriftungs-Modus ist der Hauptbuchstabe etwas kleiner.</value></data>
   <data name="Labels.OffsetHint" xml:space="preserve"><value>Vom sicheren Punkt in der gewählten Ecke; positive Werte verschieben zur Mitte der Tastenfläche.</value></data>
@@ -968,7 +968,7 @@ Unter Einstellungen → Anwendung können Sie festlegen, dass × stattdessen bee
   <data name="Surface.LiquidGlass" xml:space="preserve"><value>Liquid Glass</value></data>
   <data name="Surface.Neon" xml:space="preserve"><value>Backpack Neon</value></data>
   <data name="Surface.Standard.Hint" xml:space="preserve"><value>Ruhige Karten mit weichen neutralen Rahmen.</value></data>
-  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Glaskarten mit Glanzlicht und hellen Verlaufsrahmen. Das ist der Backpack-Look, kein Windows-Systemeffekt; mit Mica oder Acryl scheint das Material durch.</value></data>
+  <data name="Surface.LiquidGlass.Hint" xml:space="preserve"><value>Glaskarten mit Glanzlicht und hellen Verlaufsrahmen. Das ist der Space.tools-Look, kein Windows-Systemeffekt; mit Mica oder Acryl scheint das Material durch.</value></data>
   <data name="Surface.Neon.Hint" xml:space="preserve"><value>Die dunkelste Basis, dünne Rahmen in der Leuchtfarbe des Designs und ein weiches Leuchten auf aktiven Elementen. Karten bleiben ruhig, Felder sind klarer, die Auswahl ist am hellsten. Text leuchtet nicht.</value></data>
   <data name="Surface.HighContrast" xml:space="preserve"><value>Hoher Kontrast ist aktiv: Der Standardstil wird verwendet, bis er ausgeschaltet wird.</value></data>
   <data name="Backdrop.Kind" xml:space="preserve"><value>Material</value></data>
@@ -990,10 +990,10 @@ Unter Einstellungen → Anwendung können Sie festlegen, dass × stattdessen bee
   <data name="IndicatorStyle.Hint" xml:space="preserve"><value>Das Aussehen, das das Plugin Layoutanzeige verwendet, wenn sein Aussehen auf „Anzeigestil“ gesetzt ist. Wann und wo sie erscheint, wird auf der Plugin-Seite festgelegt.</value></data>
   <data name="App.Shot.Hint" xml:space="preserve"><value>Auf der Zeichenfläche aufgenommene Bildschirmfotos werden hier gespeichert.</value></data>
   <data name="Plugins.Creator" xml:space="preserve"><value>Vom Entwickler</value></data>
-  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Mit dieser Backpack-Version geliefert: Das installierte Paket stimmt per SHA-256-Prüfsumme mit dem Lieferindex überein. Das ist keine kryptografische Herausgebersignatur.</value></data>
+  <data name="Plugins.Creator.Hint" xml:space="preserve"><value>Mit dieser Space.tools-Version geliefert: Das installierte Paket stimmt per SHA-256-Prüfsumme mit dem Lieferindex überein. Das ist keine kryptografische Herausgebersignatur.</value></data>
   <data name="Note.ToolsArePlugins" xml:space="preserve"><value>Zeichnen und die Layoutanzeige sind jetzt Plugins: {0}. Ihre Einstellungen und Tastenkürzel wurden übernommen. Sie bleiben aus, bis Sie sie unter Plugins einschalten.</value></data>
-  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>von Backpack gezeichnete Zeichenfläche (das Plugin erhält weder Zeichnungen noch Bildschirmbilder)</value></data>
-  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>von Backpack gezeichnete Anzeige über dem Bildschirm</value></data>
+  <data name="Plugins.Cap.overlay.draw" xml:space="preserve"><value>von Space.tools gezeichnete Zeichenfläche (das Plugin erhält weder Zeichnungen noch Bildschirmbilder)</value></data>
+  <data name="Plugins.Cap.overlay.indicator" xml:space="preserve"><value>von Space.tools gezeichnete Anzeige über dem Bildschirm</value></data>
   <data name="Plugins.Cap.input.layout" xml:space="preserve"><value>Änderungen des Tastaturlayouts (keine Tastendrücke)</value></data>
   <data name="Plugins.Display.Title" xml:space="preserve"><value>Anzeige</value></data>
   <data name="Plugins.Symbol" xml:space="preserve"><value>Symbol</value></data>
@@ -1025,5 +1025,5 @@ Unter Einstellungen → Anwendung können Sie festlegen, dass × stattdessen bee
   <data name="Snapshot.Button.Replace" xml:space="preserve"><value>Ersetzen: neuen Bereich aufnehmen</value></data>
   <data name="Snapshot.Button.Hide" xml:space="preserve"><value>Ausblenden (die Aufnahme bleibt im Speicher)</value></data>
   <data name="Snapshot.Button.Clear" xml:space="preserve"><value>Aufnahme löschen</value></data>
-  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>von Backpack gezeichnete Aufnahme eines Bildschirmbereichs (das Plugin erhält kein Bild)</value></data>
+  <data name="Plugins.Cap.overlay.snapshot" xml:space="preserve"><value>von Space.tools gezeichnete Aufnahme eines Bildschirmbereichs (das Plugin erhält kein Bild)</value></data>
 </root>

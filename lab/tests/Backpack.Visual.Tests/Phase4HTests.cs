@@ -176,7 +176,7 @@ public class Phase4HTests
         Sta.Run(() =>
         {
             var w = Wordmark.Create(30, FontWeights.SemiBold);
-            Assert.Equal("Backpack", System.Windows.Automation.AutomationProperties.GetName(w));
+            Assert.Equal("Space.tools", System.Windows.Automation.AutomationProperties.GetName(w));
             var dot = Wordmark.Dot(w);
             Assert.NotNull(dot);
             Assert.Equal(30 * Wordmark.DotSize, dot!.Width, 1);

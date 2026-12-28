@@ -86,7 +86,7 @@ public static class AtomicFile
 }
 
 /// <summary>
-/// Файл <c>app.json</c> (<c>backpack-app</c>, версия 4; версии 1–3 читаются — новые поля получают значения по умолчанию,
+/// Файл <c>app.json</c> (<c>backpack-app</c>, версия 6; до v6 нетронутое прежнее оформление по умолчанию заменяется видом семьи Space; версии 1–3 читаются — новые поля получают значения по умолчанию,
 /// тема окон до v3 становится Backpack Emerald с сообщением о том, как вернуть прежнее оформление, а прежние пять сочетаний
 /// переносятся в команды (<see cref="LegacyMap"/>)). Повреждённый файл не мешает запуску. Неверное отдельное поле заменяется
 /// значением по умолчанию.
@@ -155,7 +155,7 @@ public sealed class AppPreferencesStore
     {
         try
         {
-            if (JsonNode.Parse(json) is not JsonObject o || (string?)o["format"] != Format || (int?)o["formatVersion"] is not (1 or 2 or 3 or 4 or 5) || (int?)o["formatVersion"] is not int version)
+            if (JsonNode.Parse(json) is not JsonObject o || (string?)o["format"] != Format || (int?)o["formatVersion"] is not (1 or 2 or 3 or 4 or 5 or 6) || (int?)o["formatVersion"] is not int version)
             {
                 return null;
             }
@@ -167,7 +167,7 @@ public sealed class AppPreferencesStore
                 bindings = MigrateLegacyHotkeys(legacy, bindings ?? CommandBindings.Empty);
             }
 
-            return new AppPreferences(
+            var read = new AppPreferences(
                 Enum.TryParse<UiLanguage>((string?)o["language"], true, out var l) ? l : d.Language,
                 Enum.TryParse<UiThemeMode>((string?)o["theme"], true, out var t) ? t : d.Theme,
                 o["closeToTray"] is JsonValue c && c.TryGetValue(out bool close) ? close : d.CloseToTray,
@@ -191,12 +191,38 @@ public sealed class AppPreferencesStore
                 o["reducedMotion"] is JsonValue rm && rm.TryGetValue(out bool reduced) && reduced,
                 PreferenceSections.ReadOptional(o["material"], AppearanceMaterial.Default, m => m.Sanitized()),
                 o["pluginsView"] is JsonValue pv && pv.TryGetValue(out string? view) && view == "list"); // вид страницы «Плагины» (Phase 4F)
+            return version < 6 ? Modernize(read) : read;
         }
         catch (Exception ex) when (ex is JsonException or InvalidOperationException or FormatException)
         {
             return null;
         }
     }
+
+    /// <summary>
+    /// v6: оформление по умолчанию стало общим для семьи Space. Прежнее умолчание, которого пользователь не касался (палитра
+    /// Emerald вместе с одним из <see cref="AppearanceMaterial.Previous"/>), неотличимо от «не выбирали» и заменяется новым;
+    /// любое изменённое сочетание остаётся. Отдельно — прежние цвета рисования и рамок.
+    /// </summary>
+    private static AppPreferences Modernize(AppPreferences p)
+    {
+        if (p.ColorTheme == UiPalettes.EmeraldId && (p.Material is null || AppearanceMaterial.Previous.Contains(p.Material)))
+        {
+            p = p with { ColorTheme = UiPalettes.DefaultId, Material = null };
+        }
+
+        const string emerald = "#31C99A";
+        return p with
+        {
+            Draw = p.Draw is { } d && d.Color == new ThemeColor(0x00, 0xFF, 0x9C) ? d with { Color = DrawSettings.Default.Color } : p.Draw,
+            Lens = p.Lens is { } l && l.BorderColor == ThemeColor.Parse(emerald) ? l with { BorderColor = LensSettings.Default.BorderColor } : p.Lens,
+            Focus = p.Focus is { Preset: not FocusPreset.Emerald } f && f.BorderColor == emerald ? f with { BorderColor = FocusSettings.Default.BorderColor } : p.Focus,
+            CursorZoom = p.CursorZoom is { } z && z.BorderColor == emerald ? z with { BorderColor = CursorZoomSettings.Default.BorderColor } : p.CursorZoom,
+        };
+    }
+
+    /// <summary>Записать прочитанное в текущем формате (после разовой миграции, чтобы она не повторялась при следующем запуске).</summary>
+    public void Rewrite() => Save();
 
     /// <summary>
     /// app.json v1–v3 хранил пять прежних действий отдельно (<c>hotkeys</c>). В v4 это команды реестра:
@@ -242,7 +268,7 @@ public sealed class AppPreferencesStore
         return new JsonObject
         {
             ["format"] = Format,
-            ["formatVersion"] = 5,
+            ["formatVersion"] = 6,
             ["language"] = p.Language.ToString().ToLowerInvariant(),
             ["theme"] = p.Theme.ToString().ToLowerInvariant(),
             ["closeToTray"] = p.CloseToTray,

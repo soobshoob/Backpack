@@ -29,7 +29,7 @@ internal static class LensShots
             var stage = Stage(monitor);
             var settings = FocusSettings.Default with
             {
-                Mode = FocusMode.Lens, ShowSource = true, Shadow = true, Glow = true, BorderWidth = 5, BorderColor = "#31C99A", Radius = 16, AppearMs = 0, Zoom = 1.5,
+                Mode = FocusMode.Lens, ShowSource = true, Shadow = true, Glow = true, BorderWidth = 5, BorderColor = "#568CFF", Radius = 16, AppearMs = 0, Zoom = 1.5,
             };
             var f = new FocusController(() => settings, () => monitors);
             var b = monitor.Work;

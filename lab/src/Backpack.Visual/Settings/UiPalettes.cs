@@ -7,7 +7,9 @@ namespace Backpack.Visual.Settings;
 /// </summary>
 public static class UiPalettes
 {
-    public const string DefaultId = "emerald";
+    /// <summary>Палитра чистой установки и сброса — «Сапфир», общий синий семьи Space (0.5.0; прежде Emerald).</summary>
+    public const string DefaultId = "sapphire";
+    public const string EmeraldId = "emerald";
     public const string ClassicId = "classic";
 
     /// <summary>Базовые токены Backpack Emerald из референса палитры (значения заданы текстом, не взяты с образца на снимке).</summary>
@@ -20,19 +22,28 @@ public static class UiPalettes
         public const uint Text = 0xF2F5F3;
     }
 
+    /// <summary>Синий семьи Space: акцент с белым текстом, свечение и контуры, нейтральная (не синеватая) тёмная основа.</summary>
+    public static class Sapphire
+    {
+        public const uint Accent = 0x2C62E8;
+        public const uint Glow = 0x6EA8FF;
+        public const uint Background = 0x1B1C1F;
+        public const uint Card = 0x26272B;
+    }
+
     public sealed record Palette(string Id, string NameKey, IReadOnlyDictionary<string, uint> Light, IReadOnlyDictionary<string, uint> Dark);
 
-    private static readonly Palette[] All = [BuildEmerald(), BuildClassic(), BuildAccented("sapphire", "Theme.Sapphire", 0x2457C5, 0x1D47A3, 0x173A85, 0x6EA1FF, 0x101318, 0x1E232B),
+    private static readonly Palette[] All = [BuildEmerald(), BuildClassic(), BuildAccented(DefaultId, "Theme.Sapphire", Sapphire.Accent, 0x2453CB, 0x1D45AB, Sapphire.Glow, Sapphire.Background, Sapphire.Card),
         BuildAccented("amber", "Theme.Amber", 0x9A5B00, 0x7F4B00, 0x663C00, 0xF5B43C, 0x15130F, 0x27231D)];
 
     public static IReadOnlyList<Palette> List => All;
 
     public static bool Exists(string? id) => All.Any(p => p.Id == id);
 
-    public static Palette Get(string? id) => All.FirstOrDefault(p => p.Id == id) ?? All[0];
+    public static Palette Get(string? id) => All.FirstOrDefault(p => p.Id == id) ?? All.First(p => p.Id == DefaultId);
 
     /// <summary>Темы, названные драгоценными камнями (у них есть свечение акцентов): изумруд, сапфир, янтарь.</summary>
-    public static bool IsGem(string? id) => id is DefaultId or "sapphire" or "amber";
+    public static bool IsGem(string? id) => id is EmeraldId or DefaultId or "amber";
 
     /// <summary>
     /// Цвет контурного логотипа: в цветных темах — акцент (на тёмном фоне — светлый вариант акцента, чтобы контур читался);
@@ -40,8 +51,8 @@ public static class UiPalettes
     /// </summary>
     public static uint LogoColor(string? id, bool dark) => Get(id).Id switch
     {
-        DefaultId => dark ? Emerald.Glow : Emerald.Accent,
-        "sapphire" => dark ? 0x6EA1FFu : 0x2457C5u,
+        EmeraldId => dark ? Emerald.Glow : Emerald.Accent,
+        DefaultId => dark ? Sapphire.Glow : Sapphire.Accent,
         "amber" => dark ? 0xF5B43Cu : 0x9A5B00u,
         _ => dark ? 0xF2F2F4u : 0x111113u,
     };
@@ -125,7 +136,7 @@ public static class UiPalettes
         dark["Ko.LinkBrush"] = Emerald.Glow;
         dark["Ko.GlowBrush"] = Emerald.Glow;
         dark["Ko.TextBrush"] = Emerald.Text;
-        return new Palette(DefaultId, "Theme.Emerald", light, dark);
+        return new Palette(EmeraldId, "Theme.Emerald", light, dark);
     }
 
     /// <summary>Прежнее оформление Backpack 0.3 (нейтральное, чёрно-белый акцент) — для возврата после миграции.</summary>

@@ -122,7 +122,7 @@ public sealed class HomeDemo : ClipBorder, IDisposable
             CornerRadius = new CornerRadius(16),
             BorderThickness = new Thickness(2),
             Background = _lensBrush,
-            Effect = new DropShadowEffect { Color = Color.FromRgb(0x31, 0xC9, 0x9A), BlurRadius = 18, ShadowDepth = 0, Opacity = 0.7 },
+            Effect = new DropShadowEffect { Color = Color.FromRgb(0x56, 0x8C, 0xFF), BlurRadius = 18, ShadowDepth = 0, Opacity = 0.7 },
             Visibility = Visibility.Collapsed,
         };
         _lens.SetResourceReference(BorderBrushProperty, "Ko.LogoBrush");

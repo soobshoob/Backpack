@@ -113,7 +113,7 @@ public static class Capabilities
 public static class ToolDefaults
 {
     /// <summary>Цвет рамки по умолчанию (#RRGGBB).</summary>
-    public const string BorderColor = "#31C99A";
+    public const string BorderColor = "#568CFF";
 }
 
 /// <summary>
@@ -131,7 +131,7 @@ public static class ToolDefaults
 /// <param name="AfterShot">keep, clear, exit.</param>
 public sealed record DrawRequest(
     string Tool = "smartpen",
-    string Color = "#00FF9C",
+    string Color = "#3D9BFF",
     double Thickness = 4,
     string Dash = "solid",
     int FadeSec = 0,

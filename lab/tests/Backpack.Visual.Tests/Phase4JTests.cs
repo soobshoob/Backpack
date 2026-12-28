@@ -141,23 +141,24 @@ public class Phase4JTests : IDisposable
     }
 
     [Fact]
-    public void Clean_install_uses_Backpack_Neon_Emerald_with_Spectral()
+    public void Clean_install_uses_the_look_of_the_Space_family()
     {
         var prefs = AppPreferencesStore.Load(Path.Combine(_root, "app.json")).Current;
         Assert.Equal(UiThemeMode.System, prefs.Theme);                    // «как у системы»
-        Assert.Equal("emerald", prefs.ColorTheme);
-        Assert.Equal(SurfaceStyle.Neon, prefs.MaterialOrDefault.Surface);
-        Assert.Equal(WindowMaterial.Acrylic, prefs.MaterialOrDefault.Material); // 0.4.0-preview.8: Acrylic, 25 %
-        Assert.Equal(0.25, prefs.MaterialOrDefault.Intensity, 6);
+        Assert.Equal("sapphire", prefs.ColorTheme);
+        Assert.Equal(SurfaceStyle.LiquidGlass, prefs.MaterialOrDefault.Surface);
+        Assert.Equal(WindowMaterial.Acrylic, prefs.MaterialOrDefault.Material);
+        Assert.False(prefs.MaterialOrDefault.Glow);
+        Assert.Equal(0.45, prefs.MaterialOrDefault.Intensity, 6);
 
         var s = SettingsStore.Load(Path.Combine(_root, "settings.json")).Current;
-        Assert.Equal(FontSettings.Spectral, s.FontsOrDefault.Ui);
-        Assert.Equal(FontSettings.Spectral, s.FontsOrDefault.Keycap);
+        Assert.Null(s.FontsOrDefault.Ui);
+        Assert.Null(s.FontsOrDefault.Keycap);
         Assert.Equal(KeycapRenderer.Neon, s.Appearance.Renderer);
-        Assert.Equal(BrandStyles.KeycapId, s.Appearance.KeycapStyleId);
+        Assert.Equal(BrandStyles.SpaceKeycapId, s.Appearance.KeycapStyleId);
         Assert.Equal(MouseRenderer.Neon, s.Appearance.MouseLook.Renderer);
-        Assert.Equal(BrandStyles.MouseId, s.Appearance.MouseLook.StyleId);
-        Assert.Equal(BrandStyles.Mouse.ClickColor, s.Appearance.MouseLook.ClickColor); // круг щелчка — изумрудный, как мышь
+        Assert.Equal(BrandStyles.SpaceMouseId, s.Appearance.MouseLook.StyleId);
+        Assert.Equal(BrandStyles.SpaceMouse.ClickColor, s.Appearance.MouseLook.ClickColor); // круг щелчка — синий, как мышь
         Assert.Equal(SecondaryLabelMode.ActiveLayout, s.LabelsOrDefault.Mode);
     }
 
@@ -189,15 +190,15 @@ public class Phase4JTests : IDisposable
     }
 
     /// <summary>
-    /// 0.4.0-preview.8: плагины от создателя — изумрудные рамки «Линзы» и «Фокуса» и сочетания по умолчанию (таймер —
+    /// 0.4.0-preview.8: плагины от создателя — рамки «Линзы» и «Фокуса» цвета семьи Space (0.5.0) и сочетания по умолчанию (таймер —
     /// Ctrl+Alt+Shift+T); версии подняты, иначе обновлённые манифесты не доставляются уже установленным.
     /// </summary>
     [Theory]
-    [InlineData("Lens", "1.0.2", "start", "Ctrl+Alt+Shift+X", "#31C99A")]
-    [InlineData("Focus", "1.0.2", "start", "Ctrl+Alt+Shift+F", "#31C99A")]
-    [InlineData("PresentationTimer", "2.0.2", "toggle", "Ctrl+Alt+Shift+T", null)]
-    [InlineData("CursorZoom", "1.0.2", "hold", "Ctrl+Alt+Shift+Z", "#31C99A")]
-    public void Creator_plugins_have_emerald_frames_and_default_hotkeys(string folder, string version, string command, string hotkey, string? color)
+    [InlineData("Lens", "1.0.3", "start", "Ctrl+Alt+Shift+X", "#568CFF")]
+    [InlineData("Focus", "1.0.3", "start", "Ctrl+Alt+Shift+F", "#568CFF")]
+    [InlineData("PresentationTimer", "2.0.3", "toggle", "Ctrl+Alt+Shift+T", null)]
+    [InlineData("CursorZoom", "1.0.3", "hold", "Ctrl+Alt+Shift+Z", "#568CFF")]
+    public void Creator_plugins_have_blue_frames_and_default_hotkeys(string folder, string version, string command, string hotkey, string? color)
     {
         var m = System.Text.Json.Nodes.JsonNode.Parse(File.ReadAllText(Repo.PathOf("lab", "samples", folder, "manifest.json")))!;
         Assert.Equal(version, (string?)m["version"]);
@@ -210,6 +211,49 @@ public class Phase4JTests : IDisposable
         }
     }
 
+    /// <summary>0.5.0: прежнее оформление по умолчанию заменяется видом семьи Space, но только нетронутое и только в файлах до v6.</summary>
+    [Fact]
+    public void Untouched_old_default_look_becomes_the_family_look_once_and_choices_stay()
+    {
+        static AppPreferences Read(AppPreferences p, int version)
+        {
+            var o = System.Text.Json.Nodes.JsonNode.Parse(AppPreferencesStore.Write(p))!.AsObject();
+            o["formatVersion"] = version;
+            return AppPreferencesStore.Parse(o.ToJsonString())!;
+        }
+
+        foreach (var old in AppearanceMaterial.Previous)
+        {
+            var emerald = AppPreferences.Default with { ColorTheme = "emerald", Material = old, Draw = DrawSettings.Default with { Color = new ThemeColor(0x00, 0xFF, 0x9C) } };
+            var next = Read(emerald, 5);
+            Assert.Equal(UiPalettes.DefaultId, next.ColorTheme);
+            Assert.Equal(AppearanceMaterial.Default, next.MaterialOrDefault);
+            Assert.Equal(DrawSettings.Default.Color, next.DrawOrDefault.Color);
+
+            var chosenLater = Read(emerald, 6);                                  // записано новой версией — сознательный выбор
+            Assert.Equal("emerald", chosenLater.ColorTheme);
+            Assert.Equal(old, chosenLater.Material);
+
+            var changed = Read(emerald with { Material = old with { Intensity = 0.6 } }, 5); // одно изменённое поле — всё остаётся
+            Assert.Equal("emerald", changed.ColorTheme);
+            Assert.Equal(0.6, changed.MaterialOrDefault.Intensity, 6);
+        }
+
+        Assert.Equal("amber", Read(AppPreferences.Default with { ColorTheme = "amber", Material = AppearanceMaterial.Previous[1] }, 5).ColorTheme);
+
+        var before = StyleOps.Apply(StyleOps.Apply(LabSettings.Default, BuiltInStyles.Find(BrandStyles.KeycapId)!), BuiltInStyles.Find(BrandStyles.MouseId)!) with { Fonts = BrandStyles.PreviousFonts };
+        before = before with { Appearance = before.Appearance with { Size = 61 } };
+        var after = BrandStyles.Modernize(before);
+        Assert.Equal(BrandStyles.SpaceKeycapId, after.Appearance.KeycapStyleId);
+        Assert.Equal(BrandStyles.SpaceMouseId, after.Appearance.MouseLook.StyleId);
+        Assert.Equal(FontSettings.Default, after.FontsOrDefault);
+        Assert.Equal(61, after.Appearance.Size);
+
+        var own = before with { Appearance = before.Appearance with { Glow = 0.2 }, Fonts = new FontSettings(null, FontSettings.Spectral) };
+        Assert.Equal(BrandStyles.KeycapId, BrandStyles.Modernize(own).Appearance.KeycapStyleId);
+        Assert.Equal(FontSettings.Spectral, BrandStyles.Modernize(own).FontsOrDefault.Keycap);
+    }
+
     [Fact]
     public void Foreign_format_files_get_new_defaults_and_are_kept_as_backups()
     {
@@ -219,13 +263,13 @@ public class Phase4JTests : IDisposable
 
         var prefs = AppPreferencesStore.Load(appPath);
         Assert.True(prefs.Unreadable);
-        Assert.Equal(SurfaceStyle.Neon, prefs.Current.MaterialOrDefault.Surface);
+        Assert.Equal(SurfaceStyle.LiquidGlass, prefs.Current.MaterialOrDefault.Surface);
         prefs.Update(p => p with { HomeAnimation = false });
         Assert.Equal("{\"format\":\"other-app\",\"formatVersion\":5}", File.ReadAllText(Path.Combine(_root, "app.unreadable.bak.json")));
 
         var store = SettingsStore.Load(settingsPath);
-        Assert.Equal(FontSettings.Spectral, store.Current.FontsOrDefault.Ui); // как при чистой установке
-        Assert.Equal(BrandStyles.KeycapId, store.Current.Appearance.KeycapStyleId);
+        Assert.Null(store.Current.FontsOrDefault.Ui); // как при чистой установке
+        Assert.Equal(BrandStyles.SpaceKeycapId, store.Current.Appearance.KeycapStyleId);
         store.Update(x => x with { Keys = x.Keys with { LingerMs = x.Keys.LingerMs + 100 } });
         store.Flush();
         Assert.Equal("{\"format\":\"other-settings\",\"formatVersion\":9}", File.ReadAllText(Path.Combine(_root, "settings.unreadable.bak.json")));

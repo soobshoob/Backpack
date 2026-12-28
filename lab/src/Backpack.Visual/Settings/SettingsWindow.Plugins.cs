@@ -120,7 +120,7 @@ public sealed partial class SettingsWindow
                 PluginSettingType.Number => _ui.Number(Num(), (f.Min, f.Max), f.Step, f.Unit ?? "", v => Set(JsonValue.Create(v))),
                 PluginSettingType.Choice => _ui.Segmented(Math.Max(0, f.Choices.ToList().IndexOf(Str())),
                     f.Choices.Select((c, i) => f.ChoiceTitles is { } t && i < t.Count ? t[i].For(Loc.Code) : c).ToArray(), i => Set(JsonValue.Create(f.Choices[i]))),
-                PluginSettingType.Color => _ui.Color(ThemeColor.TryParse(Str(), out var col) ? col : new ThemeColor(0x31, 0xC9, 0x9A), false, c => Set(JsonValue.Create(c.ToString()))),
+                PluginSettingType.Color => _ui.Color(ThemeColor.TryParse(Str(), out var col) ? col : new ThemeColor(0x56, 0x8C, 0xFF), false, c => Set(JsonValue.Create(c.ToString()))),
                 _ => PluginText(Str(), v => Set(JsonValue.Create(v))),
             };
             string group = f.Group?.For(Loc.Code) ?? Loc.T("Plugins.Settings.Title");

@@ -106,12 +106,12 @@ public sealed partial class DrawingWindow : InteractiveOverlayWindow
     ];
 
     /// <summary>
-    /// Неоновые цвета (по умолчанию — неоновый изумрудный): яркие, насыщенные; линии этих цветов рисуются с мягким свечением
+    /// Неоновые цвета (по умолчанию — первый, синий): яркие, насыщенные; линии этих цветов рисуются с мягким свечением
     /// своего цвета, поэтому заметны и на тёмном, и на светлом фоне.
     /// </summary>
     public static readonly ThemeColor[] NeonPalette =
     [
-        new(0x00, 0xFF, 0x9C), new(0x00, 0xE5, 0xFF), new(0xFF, 0x2E, 0x97), new(0xB1, 0x4C, 0xFF), new(0xEA, 0xFF, 0x00), new(0xFF, 0x6B, 0x1A),
+        new(0x3D, 0x9B, 0xFF), new(0x00, 0xFF, 0x9C), new(0x00, 0xE5, 0xFF), new(0xFF, 0x2E, 0x97), new(0xB1, 0x4C, 0xFF), new(0xEA, 0xFF, 0x00), new(0xFF, 0x6B, 0x1A),
     ];
 
     /// <summary>Все готовые цвета (неоновые, затем классические) — для радиального меню и «следующего цвета».</summary>

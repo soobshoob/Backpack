@@ -113,7 +113,7 @@ public sealed class DrawingPlugin : BackpackPlugin
         var s = Context.Settings;
         static double? Pos(double v) => v < 0 ? null : v;
         return new DrawRequest(
-            s.Text("tool", "smartpen"), s.Text("color", "#00FF9C"), s.Number("thickness", 4), s.Text("dash", "solid"), (int)s.Number("fadeSec", 0),
+            s.Text("tool", "smartpen"), s.Text("color", "#3D9BFF"), s.Number("thickness", 4), s.Text("dash", "solid"), (int)s.Number("fadeSec", 0),
             s.Number("textSize", 28), s.Number("cornerRadius", 16), (int)s.Number("polygonSides", 6),
             s.Text("toolbar", "docked"), s.Text("autoHideEdge", "top"), s.Flag("compact", false), Pos(s.Number("toolbarX", -1)), Pos(s.Number("toolbarY", -1)),
             s.Text("shotAction", "save"), s.Text("afterShot", "keep"), (int)s.Number("markerStart", 1), s.Number("markerSize", 36),

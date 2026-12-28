@@ -560,7 +560,7 @@ public sealed partial class SettingsWindow
         Canvas.SetLeft(text, w * 0.48);
         Canvas.SetTop(text, h * 0.44);
         canvas.Children.Add(text);
-        var marker = new Border { Width = 52 * k, Height = 52 * k, CornerRadius = new CornerRadius(26 * k), Background = new SolidColorBrush(Color.FromRgb(0x31, 0xC9, 0x9A)), Child = new TextBlock { Text = "1", Foreground = Brushes.Black, FontWeight = FontWeights.Bold, FontSize = 28 * k, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center } };
+        var marker = new Border { Width = 52 * k, Height = 52 * k, CornerRadius = new CornerRadius(26 * k), Background = new SolidColorBrush(Color.FromRgb(0x56, 0x8C, 0xFF)), Child = new TextBlock { Text = "1", Foreground = Brushes.Black, FontWeight = FontWeights.Bold, FontSize = 28 * k, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center } };
         Canvas.SetLeft(marker, w * 0.2);
         Canvas.SetTop(marker, h * 0.72);
         canvas.Children.Add(marker);

@@ -93,7 +93,7 @@ public sealed class FocusGrip : NoActivateWindow
 
     private static readonly Brush Idle = Frozen(Color.FromArgb(0xD9, 0x17, 0x1B, 0x1A));
     private static readonly Brush Hover = Frozen(Color.FromArgb(0xF2, 0x0F, 0x7A, 0x5A));
-    private static readonly Brush Active = Frozen(Color.FromArgb(0xFF, 0x31, 0xC9, 0x9A));
+    private static readonly Brush Active = Frozen(Color.FromArgb(0xFF, 0x56, 0x8C, 0xFF));
 
     public FocusGripKind Kind { get; }
 

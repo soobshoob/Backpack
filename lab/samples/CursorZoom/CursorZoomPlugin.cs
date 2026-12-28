@@ -115,7 +115,7 @@ public sealed class CursorZoomPlugin : BackpackPlugin
         double size = s.Number("size", 220);
         bool round = s.Text("shape", "circle") == "circle";
         return new MagnifierRequest(mode, s.Number("zoom", 1.5), size, size, round, round ? size / 2 : s.Number("radius", 18),
-            s.Number("borderWidth", 2), s.Text("borderColor", "#31C99A"), s.Flag("shadow", true), Glow: false, ShowSource: false,
+            s.Number("borderWidth", 2), s.Text("borderColor", "#568CFF"), s.Flag("shadow", true), Glow: false, ShowSource: false,
             SmoothingMs: (int)s.Number("smoothing", 50), HideMouseIcon: s.Text("icon", "keep-beside") == "auto-hide");
     }
 }
