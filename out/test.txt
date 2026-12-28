@@ -1,0 +1,22 @@
+  Determining projects to restore...
+  Restored D:\a\Backpack\Backpack\lab\src\Backpack.Core\Backpack.Core.csproj (in 87 ms).
+  Restored D:\a\Backpack\Backpack\lab\src\Backpack.App\Backpack.App.csproj (in 91 ms).
+  Restored D:\a\Backpack\Backpack\lab\src\Backpack.Win32\Backpack.Win32.csproj (in 3 ms).
+  Restored D:\a\Backpack\Backpack\lab\src\Backpack.Visual\Backpack.Visual.csproj (in 3 ms).
+  Restored D:\a\Backpack\Backpack\lab\tests\Backpack.Core.Tests\Backpack.Core.Tests.csproj (in 4.81 sec).
+  Restored D:\a\Backpack\Backpack\lab\tests\Backpack.Visual.Tests\Backpack.Visual.Tests.csproj (in 4.77 sec).
+  2 of 8 projects are up-to-date for restore.
+  Backpack.Core -> D:\a\Backpack\Backpack\lab\src\Backpack.Core\bin\Release\net10.0\Backpack.Core.dll
+  Backpack.Sdk -> D:\a\Backpack\Backpack\lab\sdk\Backpack.Sdk\bin\Release\net10.0\Backpack.Sdk.dll
+  Backpack.Core.Tests -> D:\a\Backpack\Backpack\lab\tests\Backpack.Core.Tests\bin\Release\net10.0\Backpack.Core.Tests.dll
+Test run for D:\a\Backpack\Backpack\lab\tests\Backpack.Core.Tests\bin\Release\net10.0\Backpack.Core.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+  Backpack.Visual -> D:\a\Backpack\Backpack\lab\src\Backpack.Visual\bin\Release\net10.0-windows\Backpack.Visual.dll
+  SnapshotOverlay -> D:\a\Backpack\Backpack\lab\samples\SnapshotOverlay\bin\Debug\net10.0\SnapshotOverlay.dll
+  Backpack.Visual.Tests -> D:\a\Backpack\Backpack\lab\tests\Backpack.Visual.Tests\bin\Release\net10.0-windows\Backpack.Visual.Tests.dll
+Test run for D:\a\Backpack\Backpack\lab\tests\Backpack.Visual.Tests\bin\Release\net10.0-windows\Backpack.Visual.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:   125, Skipped:     0, Total:   125, Duration: 1 s - Backpack.Core.Tests.dll (net10.0)
+
+Passed!  - Failed:     0, Passed:   704, Skipped:     0, Total:   704, Duration: 49 s - Backpack.Visual.Tests.dll (net10.0)
